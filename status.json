@@ -1,7 +1,7 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-11-30T09:30-05:00",
+ "generated_at": "2026-11-30T09:40-05:00",
  "mode": "paper",
  "paused": false,
  "market_open": true,
@@ -332,16 +332,187 @@
    "exit_reason": "מעבר למסחר יומי"
   }
  ],
- "candidates": [],
+ "candidates": [
+  {
+   "symbol": "WDC",
+   "name": "Western Digital",
+   "group": "US",
+   "price": 317.71,
+   "chg": 0.08786166752268443,
+   "rs": 0.08514509643907431,
+   "or_high": 319.3,
+   "or_low": 308.51,
+   "vwap": 315.64,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "AAOI",
+   "name": "Applied Optoelectronics",
+   "group": "US",
+   "price": 44.34,
+   "chg": 0.08463796477495111,
+   "rs": 0.081921393691341,
+   "or_high": 44.77,
+   "or_low": 41.82,
+   "vwap": 43.89,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "BE",
+   "name": "Bloom Energy",
+   "group": "US",
+   "price": 176.25,
+   "chg": 0.08055913187419517,
+   "rs": 0.07784256079058505,
+   "or_high": 176.43,
+   "or_low": 167.82,
+   "vwap": 173.25,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "COHR",
+   "name": "Coherent",
+   "group": "US",
+   "price": 241.68,
+   "chg": 0.07839900049083037,
+   "rs": 0.07568242940722025,
+   "or_high": 243.89,
+   "or_low": 231,
+   "vwap": 239.75,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "MU",
+   "name": "Micron Technology",
+   "group": "US",
+   "price": 689.11,
+   "chg": 0.06911691696661304,
+   "rs": 0.06640034588300292,
+   "or_high": 691.69,
+   "or_low": 670,
+   "vwap": 684.39,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "PANW",
+   "name": "Palo Alto Networks",
+   "group": "US",
+   "price": 388.75,
+   "chg": 0.059812982197868125,
+   "rs": 0.057096411114258006,
+   "or_high": 393.25,
+   "or_low": 378.45,
+   "vwap": 387.04,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "LITE",
+   "name": "Lumentum",
+   "group": "US",
+   "price": 545,
+   "chg": 0.05956917334162837,
+   "rs": 0.05685260225801825,
+   "or_high": 554.62,
+   "or_low": 531.44,
+   "vwap": 547.02,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "SIMO",
+   "name": "Silicon Motion",
+   "group": "US",
+   "price": 158.9,
+   "chg": 0.05672674070625794,
+   "rs": 0.05401016962264782,
+   "or_high": 159.63,
+   "or_low": 156.98,
+   "vwap": 158.61,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "SMTC",
+   "name": "Semtech",
+   "group": "US",
+   "price": 102.84,
+   "chg": 0.05304116321933239,
+   "rs": 0.05032459213572227,
+   "or_high": 102.99,
+   "or_low": 100.66,
+   "vwap": 102.44,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "ANET",
+   "name": "Arista Networks",
+   "group": "US",
+   "price": 183.14,
+   "chg": 0.048311390955924516,
+   "rs": 0.045594819872314396,
+   "or_high": 183.44,
+   "or_low": 178.82,
+   "vwap": 181.49,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "AVGO",
+   "name": "Broadcom",
+   "group": "US",
+   "price": 326.58,
+   "chg": 0.04652951355508561,
+   "rs": 0.04381294247147549,
+   "or_high": 328,
+   "or_low": 318.96,
+   "vwap": 324.66,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "FORM",
+   "name": "FormFactor",
+   "group": "US",
+   "price": 77.67,
+   "chg": 0.046268857758620774,
+   "rs": 0.043552286675010654,
+   "or_high": 77.67,
+   "or_low": 76.64,
+   "vwap": 77.24,
+   "breakout": false,
+   "signal": false
+  }
+ ],
  "actions": [],
  "diag": [
   {
    "date": "2026-11-30",
    "entries": 0,
-   "market_runs": 1,
+   "market_runs": 2,
    "first_run": "09:30",
-   "last_run": "09:30",
-   "runs": 0
+   "last_run": "09:40",
+   "runs": 1,
+   "last": "09:40",
+   "spy_chg": 0.0027,
+   "spy_vs_vwap": -0.0013,
+   "max_signals": 0,
+   "funnel": {
+    "liquid": 168,
+    "with_data": 164,
+    "breakout": 0,
+    "above_vwap": 0,
+    "stronger": 0,
+    "not_chasing": 0,
+    "signals": 0
+   },
+   "block": "30 הדקות הראשונות – עדיין לא נכנסים"
   },
   {
    "date": "2026-11-27",
@@ -430,12 +601,12 @@
   "eval_days": 60
  },
  "last_run": {
-  "at": "2026-11-30T09:30-05:00",
+  "at": "2026-11-30T09:40-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-11-30 09:30 NY | equity $106,338.69 cash $106,338.69 | open positions 0 | market OPEN",
-   "Opening range still forming (0 min since open).",
-   "Daily filter: 168 liquid stocks ≥ $10"
+   "2026-11-30 09:40 NY | equity $106,338.69 cash $106,338.69 | open positions 0 | market OPEN",
+   "Opening range still forming (10 min since open).",
+   "Funnel: liquid 168, with_data 164, breakout 0, above_vwap 0, stronger 0, not_chasing 0, signals 0"
   ]
  }
 }
