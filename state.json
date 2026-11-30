@@ -326,15 +326,15 @@
   },
   {
    "d": "2026-11-30",
-   "eq": 107450.2
+   "eq": 107475.53
   }
  ],
  "last_run": {
-  "at": "2026-11-30T14:00-05:00",
+  "at": "2026-11-30T14:10-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-11-30 14:00 NY | equity $107,433.80 cash $5,408.16 | open positions 5 | market OPEN",
-   "Funnel: liquid 168, with_data 168, breakout 48, above_vwap 44, stronger 35, not_chasing 30, signals 26"
+   "2026-11-30 14:10 NY | equity $107,475.53 cash $5,408.16 | open positions 5 | market OPEN",
+   "Funnel: liquid 168, with_data 168, breakout 48, above_vwap 45, stronger 37, not_chasing 30, signals 26"
   ]
  },
  "swing_trades": [
@@ -596,20 +596,21 @@
     "13:30",
     "13:40",
     "13:50",
-    "14:00"
+    "14:00",
+    "14:10"
    ],
    "diag": {
-    "runs": 27,
-    "last": "14:00",
-    "spy_chg": 0.0052,
-    "spy_vs_vwap": 0.0007,
+    "runs": 28,
+    "last": "14:10",
+    "spy_chg": 0.0062,
+    "spy_vs_vwap": 0.0017,
     "max_signals": 39,
     "funnel": {
      "liquid": 168,
      "with_data": 168,
      "breakout": 48,
-     "above_vwap": 44,
-     "stronger": 35,
+     "above_vwap": 45,
+     "stronger": 37,
      "not_chasing": 30,
      "signals": 26
     },
