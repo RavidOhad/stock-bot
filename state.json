@@ -300,15 +300,18 @@
   },
   {
    "d": "2026-11-30",
-   "eq": 106338.69
+   "eq": 106337.11
   }
  ],
  "last_run": {
-  "at": "2026-11-30T10:00-05:00",
+  "at": "2026-11-30T10:10-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-11-30 10:00 NY | equity $106,338.69 cash $106,338.69 | open positions 0 | market OPEN",
-   "Funnel: liquid 168, with_data 168, breakout 0, above_vwap 0, stronger 0, not_chasing 0, signals 0"
+   "2026-11-30 10:10 NY | equity $106,338.69 cash $106,338.69 | open positions 0 | market OPEN",
+   "Funnel: liquid 168, with_data 168, breakout 9, above_vwap 9, stronger 3, not_chasing 3, signals 3",
+   "BUY BWA x417 @~50.93 stop 50.60 target 51.59",
+   "BUY MTCH x498 @~42.67 stop 42.22 target 43.57",
+   "BUY EAT x100 @~211.08 stop 210.02 target 213.19"
   ]
  },
  "swing_trades": [
@@ -413,7 +416,35 @@
   }
  ],
  "archived_swing": true,
- "open": {},
+ "open": {
+  "BWA": {
+   "date": "2026-11-30",
+   "time": "10:10",
+   "entry": 50.93,
+   "qty": 417,
+   "stop": 50.6,
+   "target": 51.59,
+   "why": "פריצה מעל טווח הפתיחה $50.85, חזקה מה-S&P ב-0.6%"
+  },
+  "MTCH": {
+   "date": "2026-11-30",
+   "time": "10:10",
+   "entry": 42.67,
+   "qty": 498,
+   "stop": 42.22,
+   "target": 43.57,
+   "why": "פריצה מעל טווח הפתיחה $42.48, חזקה מה-S&P ב-0.1%"
+  },
+  "EAT": {
+   "date": "2026-11-30",
+   "time": "10:10",
+   "entry": 211.08,
+   "qty": 100,
+   "stop": 210.02,
+   "target": 213.19,
+   "why": "פריצה מעל טווח הפתיחה $211.02, חזקה מה-S&P ב-0.0%"
+  }
+ },
  "days": {
   "2026-11-18": {
    "start_equity": 106531.15,
@@ -486,30 +517,36 @@
   },
   "2026-11-30": {
    "start_equity": 106338.69,
-   "entries": 0,
-   "symbols": [],
+   "entries": 3,
+   "symbols": [
+    "BWA",
+    "MTCH",
+    "EAT"
+   ],
    "market_runs": [
     "09:30",
     "09:40",
     "09:50",
-    "10:00"
+    "10:00",
+    "10:10"
    ],
    "diag": {
-    "runs": 3,
-    "last": "10:00",
+    "runs": 4,
+    "last": "10:10",
     "spy_chg": 0.0027,
-    "spy_vs_vwap": -0.0014,
-    "max_signals": 0,
+    "spy_vs_vwap": -0.0012,
+    "max_signals": 3,
     "funnel": {
      "liquid": 168,
      "with_data": 168,
-     "breakout": 0,
-     "above_vwap": 0,
-     "stronger": 0,
-     "not_chasing": 0,
-     "signals": 0
+     "breakout": 9,
+     "above_vwap": 9,
+     "stronger": 3,
+     "not_chasing": 3,
+     "signals": 3
     },
-    "block": ""
+    "block": "",
+    "first_signal": "10:10"
    }
   }
  },

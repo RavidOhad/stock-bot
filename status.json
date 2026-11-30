@@ -1,14 +1,14 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-11-30T10:00-05:00",
+ "generated_at": "2026-11-30T10:10-05:00",
  "mode": "paper",
  "paused": false,
  "market_open": true,
  "next_open": "2026-12-01T09:30:00-05:00",
  "account": {
-  "equity": 106338.69,
-  "cash": 106338.69,
+  "equity": 106337.11,
+  "cash": 98318.61,
   "last_equity": 106338.69
  },
  "start": {
@@ -17,8 +17,8 @@
  },
  "eval_date": "2027-01-17",
  "perf": {
-  "total": -0.00015025198235296688,
-  "day": 0.0
+  "total": -0.00016510793555180037,
+  "day": -1.4858185670707513e-05
  },
  "stats": {
   "trades": 0,
@@ -29,9 +29,40 @@
   "avg_loss": null,
   "today_realized": 0,
   "today_trades": 0,
-  "today_entries": 0
+  "today_entries": 3
  },
- "positions": [],
+ "positions": [
+  {
+   "symbol": "BWA",
+   "name": "BorgWarner",
+   "group": "US",
+   "qty": 158.0,
+   "avg": 50.76,
+   "price": 50.75,
+   "value": 8018.5,
+   "pl": -1.58,
+   "pl_pct": -0.0002,
+   "stop": 50.6,
+   "target": 51.59,
+   "since": "10:10",
+   "why": "פריצה מעל טווח הפתיחה $50.85, חזקה מה-S&P ב-0.6%"
+  },
+  {
+   "symbol": "EAT",
+   "name": "Brinker International",
+   "group": "US",
+   "qty": 100.0,
+   "avg": 211.88,
+   "price": 211.58,
+   "value": 21158.0,
+   "pl": -30.0,
+   "pl_pct": -0.00142,
+   "stop": 210.02,
+   "target": 213.19,
+   "since": "10:10",
+   "why": "פריצה מעל טווח הפתיחה $211.02, חזקה מה-S&P ב-0.0%"
+  }
+ ],
  "history": [
   {
    "d": "2026-11-18",
@@ -67,7 +98,7 @@
   },
   {
    "d": "2026-11-30",
-   "eq": 106338.69
+   "eq": 106337.11
   }
  ],
  "trades": [
@@ -334,15 +365,54 @@
  ],
  "candidates": [
   {
+   "symbol": "BWA",
+   "name": "BorgWarner",
+   "group": "US",
+   "price": 50.93,
+   "chg": 0.008714596949890963,
+   "rs": 0.005970585754325297,
+   "or_high": 50.85,
+   "or_low": 50.35,
+   "vwap": 50.77,
+   "breakout": true,
+   "signal": true
+  },
+  {
+   "symbol": "MTCH",
+   "name": "Match Group",
+   "group": "US",
+   "price": 42.67,
+   "chg": 0.003409758965314591,
+   "rs": 0.0006657477697489256,
+   "or_high": 42.48,
+   "or_low": 41.96,
+   "vwap": 42.3,
+   "breakout": true,
+   "signal": true
+  },
+  {
+   "symbol": "EAT",
+   "name": "Brinker International",
+   "group": "US",
+   "price": 211.08,
+   "chg": 0.0030412469112337526,
+   "rs": 0.00029723571566808715,
+   "or_high": 211.02,
+   "or_low": 209.33,
+   "vwap": 210.52,
+   "breakout": true,
+   "signal": true
+  },
+  {
    "symbol": "WDC",
    "name": "Western Digital",
    "group": "US",
-   "price": 319.39,
-   "chg": 0.09363122752953257,
-   "rs": 0.09091465644592245,
+   "price": 319.92,
+   "chg": 0.09542886492039027,
+   "rs": 0.0926848537248246,
    "or_high": 321.77,
    "or_low": 308.51,
-   "vwap": 318.0,
+   "vwap": 318.41,
    "breakout": false,
    "signal": false
   },
@@ -350,12 +420,12 @@
    "symbol": "BE",
    "name": "Bloom Energy",
    "group": "US",
-   "price": 177.65,
-   "chg": 0.08914229660964978,
-   "rs": 0.08642572552603967,
+   "price": 175.88,
+   "chg": 0.07829072405125359,
+   "rs": 0.07554671285568793,
    "or_high": 179.63,
    "or_low": 167.82,
-   "vwap": 175.63,
+   "vwap": 175.78,
    "breakout": false,
    "signal": false
   },
@@ -363,12 +433,12 @@
    "symbol": "APLD",
    "name": "Applied Digital",
    "group": "US",
-   "price": 14.05,
-   "chg": 0.08198614318706698,
-   "rs": 0.07926957210345686,
+   "price": 13.95,
+   "chg": 0.0735180908391071,
+   "rs": 0.07077407964354143,
    "or_high": 14.15,
    "or_low": 12.98,
-   "vwap": 13.76,
+   "vwap": 13.84,
    "breakout": false,
    "signal": false
   },
@@ -376,25 +446,12 @@
    "symbol": "CRWV",
    "name": "CoreWeave",
    "group": "US",
-   "price": 47.58,
-   "chg": 0.07744565217391308,
-   "rs": 0.07472908109030296,
+   "price": 47.3,
+   "chg": 0.07110507246376807,
+   "rs": 0.0683610612682024,
    "or_high": 48.97,
    "or_low": 43.23,
-   "vwap": 47.03,
-   "breakout": false,
-   "signal": false
-  },
-  {
-   "symbol": "MU",
-   "name": "Micron Technology",
-   "group": "US",
-   "price": 687.67,
-   "chg": 0.0668828348020356,
-   "rs": 0.06416626371842549,
-   "or_high": 692.75,
-   "or_low": 670,
-   "vwap": 686.04,
+   "vwap": 47.14,
    "breakout": false,
    "signal": false
   },
@@ -402,51 +459,25 @@
    "symbol": "PANW",
    "name": "Palo Alto Networks",
    "group": "US",
-   "price": 389.56,
-   "chg": 0.06203484092581979,
-   "rs": 0.05931826984220967,
+   "price": 391.63,
+   "chg": 0.06766445843897384,
+   "rs": 0.06492044724340817,
    "or_high": 394.4,
    "or_low": 378.45,
-   "vwap": 390.18,
+   "vwap": 390.33,
    "breakout": false,
    "signal": false
   },
   {
-   "symbol": "SMTC",
-   "name": "Semtech",
+   "symbol": "MU",
+   "name": "Micron Technology",
    "group": "US",
-   "price": 103.5,
-   "chg": 0.059799303706737694,
-   "rs": 0.057082732623127574,
-   "or_high": 103.53,
-   "or_low": 100.66,
-   "vwap": 102.65,
-   "breakout": false,
-   "signal": false
-  },
-  {
-   "symbol": "COHR",
-   "name": "Coherent",
-   "group": "US",
-   "price": 237.12,
-   "chg": 0.05805184953817322,
-   "rs": 0.0553352784545631,
-   "or_high": 243.89,
-   "or_low": 231,
-   "vwap": 239.73,
-   "breakout": false,
-   "signal": false
-  },
-  {
-   "symbol": "FORM",
-   "name": "FormFactor",
-   "group": "US",
-   "price": 78.52,
-   "chg": 0.057583512931034475,
-   "rs": 0.054866941847424355,
-   "or_high": 78.92,
-   "or_low": 76.64,
-   "vwap": 78.25,
+   "price": 687.28,
+   "chg": 0.06627777088246245,
+   "rs": 0.06353375968689678,
+   "or_high": 692.75,
+   "or_low": 670,
+   "vwap": 686.12,
    "breakout": false,
    "signal": false
   },
@@ -454,65 +485,70 @@
    "symbol": "SIMO",
    "name": "Silicon Motion",
    "group": "US",
-   "price": 159.01,
-   "chg": 0.05745826960164924,
-   "rs": 0.05474169851803912,
+   "price": 159.66,
+   "chg": 0.06181419166057056,
+   "rs": 0.059070180465004896,
    "or_high": 160.99,
    "or_low": 156.98,
-   "vwap": 159.2,
+   "vwap": 159.26,
    "breakout": false,
    "signal": false
   },
   {
-   "symbol": "MTSI",
-   "name": "MACOM Technology",
+   "symbol": "COHR",
+   "name": "Coherent",
    "group": "US",
-   "price": 221.74,
-   "chg": 0.05628334603658547,
-   "rs": 0.05356677495297535,
-   "or_high": 223.22,
-   "or_low": 214.2,
-   "vwap": 219.21,
+   "price": 237.54,
+   "chg": 0.05992592923118112,
+   "rs": 0.05718191803561545,
+   "or_high": 243.89,
+   "or_low": 231,
+   "vwap": 239.44,
    "breakout": false,
    "signal": false
   },
   {
-   "symbol": "AAOI",
-   "name": "Applied Optoelectronics",
+   "symbol": "FORM",
+   "name": "FormFactor",
    "group": "US",
-   "price": 43.07,
-   "chg": 0.0535714285714286,
-   "rs": 0.05085485748781848,
-   "or_high": 44.77,
-   "or_low": 41.82,
-   "vwap": 43.85,
+   "price": 78.47,
+   "chg": 0.05697737068965525,
+   "rs": 0.054233359494089584,
+   "or_high": 78.92,
+   "or_low": 76.64,
+   "vwap": 78.28,
    "breakout": false,
    "signal": false
   }
  ],
- "actions": [],
+ "actions": [
+  "קנייה BWA 417 מניות ~$50.93 | סטופ $50.60 | יעד $51.59",
+  "קנייה MTCH 498 מניות ~$42.67 | סטופ $42.22 | יעד $43.57",
+  "קנייה EAT 100 מניות ~$211.08 | סטופ $210.02 | יעד $213.19"
+ ],
  "diag": [
   {
    "date": "2026-11-30",
-   "entries": 0,
-   "market_runs": 4,
+   "entries": 3,
+   "market_runs": 5,
    "first_run": "09:30",
-   "last_run": "10:00",
-   "runs": 3,
-   "last": "10:00",
+   "last_run": "10:10",
+   "runs": 4,
+   "last": "10:10",
    "spy_chg": 0.0027,
-   "spy_vs_vwap": -0.0014,
-   "max_signals": 0,
+   "spy_vs_vwap": -0.0012,
+   "max_signals": 3,
    "funnel": {
     "liquid": 168,
     "with_data": 168,
-    "breakout": 0,
-    "above_vwap": 0,
-    "stronger": 0,
-    "not_chasing": 0,
-    "signals": 0
+    "breakout": 9,
+    "above_vwap": 9,
+    "stronger": 3,
+    "not_chasing": 3,
+    "signals": 3
    },
-   "block": ""
+   "block": "",
+   "first_signal": "10:10"
   },
   {
    "date": "2026-11-27",
@@ -601,11 +637,14 @@
   "eval_days": 60
  },
  "last_run": {
-  "at": "2026-11-30T10:00-05:00",
+  "at": "2026-11-30T10:10-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-11-30 10:00 NY | equity $106,338.69 cash $106,338.69 | open positions 0 | market OPEN",
-   "Funnel: liquid 168, with_data 168, breakout 0, above_vwap 0, stronger 0, not_chasing 0, signals 0"
+   "2026-11-30 10:10 NY | equity $106,338.69 cash $106,338.69 | open positions 0 | market OPEN",
+   "Funnel: liquid 168, with_data 168, breakout 9, above_vwap 9, stronger 3, not_chasing 3, signals 3",
+   "BUY BWA x417 @~50.93 stop 50.60 target 51.59",
+   "BUY MTCH x498 @~42.67 stop 42.22 target 43.57",
+   "BUY EAT x100 @~211.08 stop 210.02 target 213.19"
   ]
  }
 }
