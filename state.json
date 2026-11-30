@@ -263,6 +263,19 @@
    "pl_pct": 0.3976,
    "why": "פוזיציה קודמת",
    "exit_reason": "מעבר למסחר יומי"
+  },
+  {
+   "date": "2026-11-30",
+   "in": "10:10",
+   "symbol": "BWA",
+   "name": "BorgWarner",
+   "qty": 417.0,
+   "entry": 50.76,
+   "exit": 50.56,
+   "pl": -83.4,
+   "pl_pct": -0.0039,
+   "why": "פריצה מעל טווח הפתיחה $50.85, חזקה מה-S&P ב-0.6%",
+   "exit_reason": "סטופ-לוס"
   }
  ],
  "history": [
@@ -300,18 +313,19 @@
   },
   {
    "d": "2026-11-30",
-   "eq": 106337.11
+   "eq": 106180.96
   }
  ],
  "last_run": {
-  "at": "2026-11-30T10:10-05:00",
+  "at": "2026-11-30T10:20-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-11-30 10:10 NY | equity $106,338.69 cash $106,338.69 | open positions 0 | market OPEN",
-   "Funnel: liquid 168, with_data 168, breakout 9, above_vwap 9, stronger 3, not_chasing 3, signals 3",
-   "BUY BWA x417 @~50.93 stop 50.60 target 51.59",
-   "BUY MTCH x498 @~42.67 stop 42.22 target 43.57",
-   "BUY EAT x100 @~211.08 stop 210.02 target 213.19"
+   "2026-11-30 10:20 NY | equity $106,180.96 cash $63,802.69 | open positions 2 | market OPEN",
+   "CLOSED BWA 417 @ 50.56 (in 50.76) P/L -83.40 | סטופ-לוס",
+   "Funnel: liquid 168, with_data 168, breakout 15, above_vwap 15, stronger 7, not_chasing 7, signals 6",
+   "BUY PANW x53 @~395.07 stop 386.43 target 412.35",
+   "BUY FORM x268 @~79.13 stop 77.78 target 81.83",
+   "BUY ENTG x113 @~144.19 stop 141.12 target 150.34"
   ]
  },
  "swing_trades": [
@@ -417,15 +431,6 @@
  ],
  "archived_swing": true,
  "open": {
-  "BWA": {
-   "date": "2026-11-30",
-   "time": "10:10",
-   "entry": 50.93,
-   "qty": 417,
-   "stop": 50.6,
-   "target": 51.59,
-   "why": "פריצה מעל טווח הפתיחה $50.85, חזקה מה-S&P ב-0.6%"
-  },
   "MTCH": {
    "date": "2026-11-30",
    "time": "10:10",
@@ -443,6 +448,33 @@
    "stop": 210.02,
    "target": 213.19,
    "why": "פריצה מעל טווח הפתיחה $211.02, חזקה מה-S&P ב-0.0%"
+  },
+  "PANW": {
+   "date": "2026-11-30",
+   "time": "10:20",
+   "entry": 395.07,
+   "qty": 53,
+   "stop": 386.43,
+   "target": 412.35,
+   "why": "פריצה מעל טווח הפתיחה $394.40, חזקה מה-S&P ב-7.4%"
+  },
+  "FORM": {
+   "date": "2026-11-30",
+   "time": "10:20",
+   "entry": 79.13,
+   "qty": 268,
+   "stop": 77.78,
+   "target": 81.83,
+   "why": "פריצה מעל טווח הפתיחה $78.92, חזקה מה-S&P ב-6.3%"
+  },
+  "ENTG": {
+   "date": "2026-11-30",
+   "time": "10:20",
+   "entry": 144.19,
+   "qty": 113,
+   "stop": 141.12,
+   "target": 150.34,
+   "why": "פריצה מעל טווח הפתיחה $143.09, חזקה מה-S&P ב-5.4%"
   }
  },
  "days": {
@@ -517,33 +549,37 @@
   },
   "2026-11-30": {
    "start_equity": 106338.69,
-   "entries": 3,
+   "entries": 6,
    "symbols": [
     "BWA",
     "MTCH",
-    "EAT"
+    "EAT",
+    "PANW",
+    "FORM",
+    "ENTG"
    ],
    "market_runs": [
     "09:30",
     "09:40",
     "09:50",
     "10:00",
-    "10:10"
+    "10:10",
+    "10:20"
    ],
    "diag": {
-    "runs": 4,
-    "last": "10:10",
-    "spy_chg": 0.0027,
-    "spy_vs_vwap": -0.0012,
-    "max_signals": 3,
+    "runs": 5,
+    "last": "10:20",
+    "spy_chg": 0.003,
+    "spy_vs_vwap": -0.0007,
+    "max_signals": 6,
     "funnel": {
      "liquid": 168,
      "with_data": 168,
-     "breakout": 9,
-     "above_vwap": 9,
-     "stronger": 3,
-     "not_chasing": 3,
-     "signals": 3
+     "breakout": 15,
+     "above_vwap": 15,
+     "stronger": 7,
+     "not_chasing": 7,
+     "signals": 6
     },
     "block": "",
     "first_signal": "10:10"
