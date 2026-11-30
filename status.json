@@ -1,13 +1,13 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-11-30T15:30-05:00",
+ "generated_at": "2026-11-30T15:40-05:00",
  "mode": "paper",
  "paused": false,
  "market_open": true,
  "next_open": "2026-12-01T09:30:00-05:00",
  "account": {
-  "equity": 107226.36,
+  "equity": 107381.46,
   "cash": 26433.72,
   "last_equity": 106338.69
  },
@@ -17,8 +17,8 @@
  },
  "eval_date": "2027-01-17",
  "perf": {
-  "total": 0.00819606698981823,
-  "day": 0.008347573211594073
+  "total": 0.009654395053832587,
+  "day": 0.009806120425218667
  },
  "stats": {
   "trades": 3,
@@ -38,10 +38,10 @@
    "group": "US",
    "qty": 113.0,
    "avg": 144.33469,
-   "price": 145.48,
-   "value": 16439.24,
-   "pl": 129.42003,
-   "pl_pct": 0.00794,
+   "price": 145.59,
+   "value": 16451.67,
+   "pl": 141.85003,
+   "pl_pct": 0.0087,
    "stop": 141.12,
    "target": 150.34,
    "since": "10:20",
@@ -53,10 +53,10 @@
    "group": "US",
    "qty": 268.0,
    "avg": 79.07,
-   "price": 80.11,
-   "value": 21469.48,
-   "pl": 278.72,
-   "pl_pct": 0.01315,
+   "price": 80.315,
+   "value": 21524.42,
+   "pl": 333.66,
+   "pl_pct": 0.01575,
    "stop": 77.78,
    "target": 81.83,
    "since": "10:20",
@@ -68,10 +68,10 @@
    "group": "US",
    "qty": 53.0,
    "avg": 395.060566,
-   "price": 408.305,
-   "value": 21640.165,
-   "pl": 701.955002,
-   "pl_pct": 0.03353,
+   "price": 409.07,
+   "value": 21680.71,
+   "pl": 742.500002,
+   "pl_pct": 0.03546,
    "stop": 386.43,
    "target": 412.35,
    "since": "10:20",
@@ -83,10 +83,10 @@
    "group": "US",
    "qty": 66.0,
    "avg": 322.39,
-   "price": 321.875,
-   "value": 21243.75,
-   "pl": -33.99,
-   "pl_pct": -0.0016,
+   "price": 322.59,
+   "value": 21290.94,
+   "pl": 13.2,
+   "pl_pct": 0.00062,
    "stop": 315.14,
    "target": 336.41,
    "since": "13:00",
@@ -128,7 +128,7 @@
   },
   {
    "d": "2026-11-30",
-   "eq": 107226.36
+   "eq": 107381.46
   }
  ],
  "trades": [
@@ -432,172 +432,20 @@
    "exit_reason": "מעבר למסחר יומי"
   }
  ],
- "candidates": [
-  {
-   "symbol": "SIMO",
-   "name": "Silicon Motion",
-   "group": "US",
-   "price": 164.06,
-   "chg": 0.09104209616279846,
-   "rs": 0.0847445904689752,
-   "or_high": 160.99,
-   "or_low": 156.98,
-   "vwap": 161.84,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "MU",
-   "name": "Micron Technology",
-   "group": "US",
-   "price": 696.0,
-   "chg": 0.07979862231599855,
-   "rs": 0.07350111662217529,
-   "or_high": 692.75,
-   "or_low": 670,
-   "vwap": 691.54,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "MTSI",
-   "name": "MACOM Technology",
-   "group": "US",
-   "price": 223.62,
-   "chg": 0.06526295731707332,
-   "rs": 0.058965451623250065,
-   "or_high": 223.22,
-   "or_low": 214.2,
-   "vwap": 222.66,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "APH",
-   "name": "Amphenol",
-   "group": "US",
-   "price": 79.16,
-   "chg": 0.05203003521828675,
-   "rs": 0.045732529524463494,
-   "or_high": 77.83,
-   "or_low": 76.32,
-   "vwap": 78.8,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "NTRA",
-   "name": "Natera",
-   "group": "US",
-   "price": 319.92,
-   "chg": 0.051745676901834514,
-   "rs": 0.04544817120801126,
-   "or_high": 318.37,
-   "or_low": 310.03,
-   "vwap": 316.57,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "NVMI",
-   "name": "Nova",
-   "group": "IL",
-   "price": 322.12,
-   "chg": 0.050516909630499374,
-   "rs": 0.044219403936676116,
-   "or_high": 319.55,
-   "or_low": 314.15,
-   "vwap": 321.49,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "NVT",
-   "name": "nVent Electric",
-   "group": "US",
-   "price": 112.88,
-   "chg": 0.04907063197026029,
-   "rs": 0.042773126276437035,
-   "or_high": 112.36,
-   "or_low": 110.82,
-   "vwap": 112.37,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "AVAV",
-   "name": "AeroVironment",
-   "group": "US",
-   "price": 99.56,
-   "chg": 0.039899728431167736,
-   "rs": 0.03360222273734448,
-   "or_high": 97.98,
-   "or_low": 95.36,
-   "vwap": 98.6,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "DOCN",
-   "name": "DigitalOcean",
-   "group": "US",
-   "price": 76.39,
-   "chg": 0.03946383615703897,
-   "rs": 0.03316633046321571,
-   "or_high": 75.92,
-   "or_low": 73.8,
-   "vwap": 76.11,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "ON",
-   "name": "ON Semiconductor",
-   "group": "US",
-   "price": 68.78,
-   "chg": 0.03756222658017783,
-   "rs": 0.03126472088635457,
-   "or_high": 68.5,
-   "or_low": 67.18,
-   "vwap": 68.74,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "MPWR",
-   "name": "Monolithic Power Systems",
-   "group": "US",
-   "price": 1316.51,
-   "chg": 0.03476436004653061,
-   "rs": 0.02846685435270735,
-   "or_high": 1314.25,
-   "or_low": 1288.39,
-   "vwap": 1315.3,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "KVYO",
-   "name": "Klaviyo",
-   "group": "US",
-   "price": 24.45,
-   "chg": 0.027964676198486194,
-   "rs": 0.021667170504662936,
-   "or_high": 23.98,
-   "or_low": 23.43,
-   "vwap": 24.1,
-   "breakout": true,
-   "signal": true
-  }
+ "candidates": [],
+ "actions": [
+  "מכירה ENTG – סגירת סוף יום",
+  "מכירה FORM – סגירת סוף יום",
+  "מכירה PANW – סגירת סוף יום",
+  "מכירה WDC – סגירת סוף יום"
  ],
- "actions": [],
  "diag": [
   {
    "date": "2026-11-30",
    "entries": 7,
-   "market_runs": 37,
+   "market_runs": 38,
    "first_run": "09:30",
-   "last_run": "15:30",
+   "last_run": "15:40",
    "runs": 36,
    "last": "15:30",
    "spy_chg": 0.0063,
@@ -702,12 +550,14 @@
   "eval_days": 60
  },
  "last_run": {
-  "at": "2026-11-30T15:30-05:00",
+  "at": "2026-11-30T15:40-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-11-30 15:30 NY | equity $107,226.36 cash $26,433.72 | open positions 4 | market OPEN",
-   "Too close to the close for new entries.",
-   "Funnel: liquid 168, with_data 168, breakout 43, above_vwap 39, stronger 28, not_chasing 23, signals 21"
+   "2026-11-30 15:40 NY | equity $107,381.46 cash $26,433.72 | open positions 4 | market OPEN",
+   "CLOSE ENTG | סגירת סוף יום",
+   "CLOSE FORM | סגירת סוף יום",
+   "CLOSE PANW | סגירת סוף יום",
+   "CLOSE WDC | סגירת סוף יום"
   ]
  }
 }
