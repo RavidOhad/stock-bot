@@ -421,19 +421,15 @@
   },
   {
    "d": "2026-12-01",
-   "eq": 106888.82
+   "eq": 106686.49
   }
  ],
  "last_run": {
-  "at": "2026-12-01T10:20-05:00",
+  "at": "2026-12-01T10:30-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-01 10:20 NY | equity $106,895.45 cash $47,767.35 | open positions 3 | market OPEN",
-   "CLOSED AVAV 207 @ 102.35 (in 103.60) P/L -258.75 | סטופ-לוס",
-   "CLOSED DIOD 250 @ 85.00 (in 85.98) P/L -245.50 | סטופ-לוס",
-   "Funnel: liquid 168, with_data 165, breakout 14, above_vwap 13, stronger 9, not_chasing 9, signals 6",
-   "BUY APP x49 @~432.90 stop 422.08 target 454.54",
-   "BUY DDOG x121 @~174.33 stop 172.66 target 177.66"
+   "2026-12-01 10:30 NY | equity $106,690.17 cash $5,420.12 | open positions 5 | market OPEN",
+   "Funnel: liquid 168, with_data 165, breakout 21, above_vwap 20, stronger 19, not_chasing 19, signals 14"
   ]
  },
  "swing_trades": [
@@ -745,22 +741,23 @@
     "09:50",
     "10:00",
     "10:10",
-    "10:20"
+    "10:20",
+    "10:30"
    ],
    "diag": {
-    "runs": 5,
-    "last": "10:20",
-    "spy_chg": 0.0036,
-    "spy_vs_vwap": -0.002,
-    "max_signals": 12,
+    "runs": 6,
+    "last": "10:30",
+    "spy_chg": 0.0042,
+    "spy_vs_vwap": -0.0012,
+    "max_signals": 14,
     "funnel": {
      "liquid": 168,
      "with_data": 165,
-     "breakout": 14,
-     "above_vwap": 13,
-     "stronger": 9,
-     "not_chasing": 9,
-     "signals": 6
+     "breakout": 21,
+     "above_vwap": 20,
+     "stronger": 19,
+     "not_chasing": 19,
+     "signals": 14
     },
     "block": "",
     "first_signal": "10:10"
