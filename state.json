@@ -473,17 +473,16 @@
   },
   {
    "d": "2026-12-01",
-   "eq": 105802.36
+   "eq": 105885.24
   }
  ],
  "last_run": {
-  "at": "2026-12-01T14:30-05:00",
+  "at": "2026-12-01T14:40-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-01 14:30 NY | equity $105,804.40 cash $63,715.78 | open positions 2 | market OPEN",
-   "CLOSED DKS 105 @ 151.86 (in 154.26) P/L -252.00 | סטופ-לוס",
+   "2026-12-01 14:40 NY | equity $105,885.24 cash $63,715.78 | open positions 2 | market OPEN",
    "Too close to the close for new entries.",
-   "Funnel: liquid 168, with_data 165, breakout 79, above_vwap 75, stronger 63, not_chasing 36, signals 34"
+   "Funnel: liquid 168, with_data 165, breakout 77, above_vwap 74, stronger 65, not_chasing 37, signals 36"
   ]
  },
  "swing_trades": [
@@ -794,22 +793,23 @@
     "14:00",
     "14:10",
     "14:20",
-    "14:30"
+    "14:30",
+    "14:40"
    ],
    "diag": {
-    "runs": 30,
-    "last": "14:30",
-    "spy_chg": 0.0093,
-    "spy_vs_vwap": 0.002,
+    "runs": 31,
+    "last": "14:40",
+    "spy_chg": 0.0094,
+    "spy_vs_vwap": 0.0021,
     "max_signals": 52,
     "funnel": {
      "liquid": 168,
      "with_data": 165,
-     "breakout": 79,
-     "above_vwap": 75,
-     "stronger": 63,
-     "not_chasing": 36,
-     "signals": 34
+     "breakout": 77,
+     "above_vwap": 74,
+     "stronger": 65,
+     "not_chasing": 37,
+     "signals": 36
     },
     "block": "שעה וחצי אחרונה – בלי כניסות חדשות",
     "first_signal": "10:10"
