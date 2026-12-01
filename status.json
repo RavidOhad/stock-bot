@@ -1,15 +1,15 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-11-30T22:24-05:00",
+ "generated_at": "2026-12-01T08:00-05:00",
  "mode": "paper",
  "paused": false,
  "market_open": false,
  "next_open": "2026-12-01T09:30:00-05:00",
  "account": {
-  "equity": 107336.21,
-  "cash": 107336.21,
-  "last_equity": 106338.69
+  "equity": 107333.22,
+  "cash": 107333.22,
+  "last_equity": 107333.22
  },
  "start": {
   "date": "2026-11-18",
@@ -17,8 +17,8 @@
  },
  "eval_date": "2027-01-17",
  "perf": {
-  "total": 0.009228931837219845,
-  "day": 0.009380593272307669
+  "total": 0.009200818356166263,
+  "day": 0.0
  },
  "stats": {
   "trades": 7,
@@ -27,9 +27,9 @@
   "realized": 997.52,
   "avg_win": 263.99,
   "avg_loss": -161.22,
-  "today_realized": 997.52,
-  "today_trades": 7,
-  "today_entries": 7
+  "today_realized": 0,
+  "today_trades": 0,
+  "today_entries": 0
  },
  "positions": [],
  "history": [
@@ -68,6 +68,10 @@
   {
    "d": "2026-11-30",
    "eq": 107336.21
+  },
+  {
+   "d": "2026-12-01",
+   "eq": 107333.22
   }
  ],
  "trades": [
@@ -427,6 +431,14 @@
  "actions": [],
  "diag": [
   {
+   "date": "2026-12-01",
+   "entries": 0,
+   "market_runs": 0,
+   "first_run": "",
+   "last_run": "",
+   "runs": 0
+  },
+  {
    "date": "2026-11-30",
    "entries": 7,
    "market_runs": 39,
@@ -503,14 +515,6 @@
    "first_run": "",
    "last_run": "",
    "runs": 0
-  },
-  {
-   "date": "2026-11-20",
-   "entries": 0,
-   "market_runs": 0,
-   "first_run": "",
-   "last_run": "",
-   "runs": 0
   }
  ],
  "rules": {
@@ -536,10 +540,10 @@
   "eval_days": 60
  },
  "last_run": {
-  "at": "2026-11-30T22:24-05:00",
+  "at": "2026-12-01T08:00-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-11-30 22:24 NY | equity $107,336.21 cash $107,336.21 | open positions 0 | market closed",
+   "2026-12-01 08:00 NY | equity $107,333.22 cash $107,333.22 | open positions 0 | market closed",
    "Market closed – snapshot only."
   ]
  }
