@@ -434,17 +434,16 @@
   },
   {
    "d": "2026-12-01",
-   "eq": 106851.84
+   "eq": 106874.76
   }
  ],
  "last_run": {
-  "at": "2026-12-01T12:40-05:00",
+  "at": "2026-12-01T12:50-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-01 12:40 NY | equity $106,882.88 cash $26,918.19 | open positions 4 | market OPEN",
-   "CLOSED DDOG 121 @ 177.67 (in 174.63) P/L +367.84 | הגיעה ליעד – רווח",
-   "Funnel: liquid 168, with_data 165, breakout 76, above_vwap 76, stronger 60, not_chasing 47, signals 44",
-   "BUY HOOD x283 @~75.30 stop 73.48 target 78.93"
+   "2026-12-01 12:50 NY | equity $106,874.43 cash $5,607.80 | open positions 5 | market OPEN",
+   "Max trades for today reached.",
+   "Funnel: liquid 168, with_data 165, breakout 81, above_vwap 81, stronger 63, not_chasing 47, signals 44"
   ]
  },
  "swing_trades": [
@@ -771,24 +770,25 @@
     "12:10",
     "12:20",
     "12:30",
-    "12:40"
+    "12:40",
+    "12:50"
    ],
    "diag": {
-    "runs": 19,
-    "last": "12:40",
-    "spy_chg": 0.0086,
-    "spy_vs_vwap": 0.0019,
+    "runs": 20,
+    "last": "12:50",
+    "spy_chg": 0.0091,
+    "spy_vs_vwap": 0.0023,
     "max_signals": 52,
     "funnel": {
      "liquid": 168,
      "with_data": 165,
-     "breakout": 76,
-     "above_vwap": 76,
-     "stronger": 60,
+     "breakout": 81,
+     "above_vwap": 81,
+     "stronger": 63,
      "not_chasing": 47,
      "signals": 44
     },
-    "block": "",
+    "block": "הגיע למספר העסקאות המקסימלי היום",
     "first_signal": "10:10"
    }
   }
