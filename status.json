@@ -1,7 +1,7 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-01T09:30-05:00",
+ "generated_at": "2026-12-01T09:40-05:00",
  "mode": "paper",
  "paused": false,
  "market_open": true,
@@ -427,16 +427,187 @@
    "exit_reason": "מעבר למסחר יומי"
   }
  ],
- "candidates": [],
+ "candidates": [
+  {
+   "symbol": "BE",
+   "name": "Bloom Energy",
+   "group": "US",
+   "price": 219.21,
+   "chg": 0.13304388277252288,
+   "rs": 0.12928771924965132,
+   "or_high": 221.71,
+   "or_low": 209.63,
+   "vwap": 216.85,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "HOOD",
+   "name": "Robinhood",
+   "group": "US",
+   "price": 72.79,
+   "chg": 0.05020920502092063,
+   "rs": 0.046453041498049075,
+   "or_high": 73.57,
+   "or_low": 72.13,
+   "vwap": 72.97,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "DOCN",
+   "name": "DigitalOcean",
+   "group": "US",
+   "price": 80.63,
+   "chg": 0.04755099389372486,
+   "rs": 0.0437948303708533,
+   "or_high": 80.96,
+   "or_low": 79.35,
+   "vwap": 80.42,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "APLD",
+   "name": "Applied Digital",
+   "group": "US",
+   "price": 14.5,
+   "chg": 0.045421773612112526,
+   "rs": 0.04166561008924097,
+   "or_high": 14.68,
+   "or_low": 14.31,
+   "vwap": 14.53,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "PLTR",
+   "name": "Palantir",
+   "group": "US",
+   "price": 174,
+   "chg": 0.03325415676959609,
+   "rs": 0.02949799324672453,
+   "or_high": 175.23,
+   "or_low": 170.81,
+   "vwap": 173.38,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "NVT",
+   "name": "nVent Electric",
+   "group": "US",
+   "price": 116.14,
+   "chg": 0.03143872113676727,
+   "rs": 0.02768255761389571,
+   "or_high": 116.44,
+   "or_low": 115.9,
+   "vwap": 116.12,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "XYZ",
+   "name": "Block",
+   "group": "US",
+   "price": 79.37,
+   "chg": 0.03057845874180365,
+   "rs": 0.02682229521893209,
+   "or_high": 79.41,
+   "or_low": 77.36,
+   "vwap": 78.42,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "VG",
+   "name": "Venture Global",
+   "group": "US",
+   "price": 12.63,
+   "chg": 0.029747351263243793,
+   "rs": 0.025991187740372235,
+   "or_high": 12.71,
+   "or_low": 12.58,
+   "vwap": 12.65,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "ETN",
+   "name": "Eaton",
+   "group": "US",
+   "price": 339.99,
+   "chg": 0.02865182137238298,
+   "rs": 0.02489565784951142,
+   "or_high": 340.38,
+   "or_low": 337.27,
+   "vwap": 339.36,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "NVDA",
+   "name": "NVIDIA",
+   "group": "US",
+   "price": 156.71,
+   "chg": 0.02831550626681567,
+   "rs": 0.024559342743944113,
+   "or_high": 158.68,
+   "or_low": 156.28,
+   "vwap": 157.63,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "HAL",
+   "name": "Halliburton",
+   "group": "US",
+   "price": 33.27,
+   "chg": 0.025585696670777036,
+   "rs": 0.021829533147905478,
+   "or_high": 33.34,
+   "or_low": 32.95,
+   "vwap": 33.19,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "SMTC",
+   "name": "Semtech",
+   "group": "US",
+   "price": 105.2,
+   "chg": 0.024193155819500545,
+   "rs": 0.020436992296628986,
+   "or_high": 106.59,
+   "or_low": 104.6,
+   "vwap": 105.19,
+   "breakout": false,
+   "signal": false
+  }
+ ],
  "actions": [],
  "diag": [
   {
    "date": "2026-12-01",
    "entries": 0,
-   "market_runs": 1,
+   "market_runs": 2,
    "first_run": "09:30",
-   "last_run": "09:30",
-   "runs": 0
+   "last_run": "09:40",
+   "runs": 1,
+   "last": "09:40",
+   "spy_chg": 0.0038,
+   "spy_vs_vwap": -0.0008,
+   "max_signals": 0,
+   "funnel": {
+    "liquid": 168,
+    "with_data": 156,
+    "breakout": 0,
+    "above_vwap": 0,
+    "stronger": 0,
+    "not_chasing": 0,
+    "signals": 0
+   },
+   "block": "30 הדקות הראשונות – עדיין לא נכנסים"
   },
   {
    "date": "2026-11-30",
@@ -540,12 +711,12 @@
   "eval_days": 60
  },
  "last_run": {
-  "at": "2026-12-01T09:30-05:00",
+  "at": "2026-12-01T09:40-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-01 09:30 NY | equity $107,333.22 cash $107,333.22 | open positions 0 | market OPEN",
-   "Opening range still forming (0 min since open).",
-   "Daily filter: 168 liquid stocks ≥ $10"
+   "2026-12-01 09:40 NY | equity $107,333.22 cash $107,333.22 | open positions 0 | market OPEN",
+   "Opening range still forming (10 min since open).",
+   "Funnel: liquid 168, with_data 156, breakout 0, above_vwap 0, stronger 0, not_chasing 0, signals 0"
   ]
  }
 }
