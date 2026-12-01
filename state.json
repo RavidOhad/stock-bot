@@ -473,16 +473,16 @@
   },
   {
    "d": "2026-12-01",
-   "eq": 105565.87
+   "eq": 105656.01
   }
  ],
  "last_run": {
-  "at": "2026-12-01T15:30-05:00",
+  "at": "2026-12-01T15:40-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-01 15:30 NY | equity $105,589.14 cash $63,715.78 | open positions 2 | market OPEN",
-   "Too close to the close for new entries.",
-   "Funnel: liquid 168, with_data 165, breakout 82, above_vwap 79, stronger 65, not_chasing 36, signals 36"
+   "2026-12-01 15:40 NY | equity $105,656.01 cash $63,715.78 | open positions 2 | market OPEN",
+   "CLOSE APP | סגירת סוף יום",
+   "CLOSE HOOD | סגירת סוף יום"
   ]
  },
  "swing_trades": [
@@ -595,7 +595,8 @@
    "qty": 49,
    "stop": 422.08,
    "target": 454.54,
-   "why": "פריצה מעל טווח הפתיחה $432.03, חזקה מה-S&P ב-5.5%"
+   "why": "פריצה מעל טווח הפתיחה $432.03, חזקה מה-S&P ב-5.5%",
+   "exit_reason": "סגירת סוף יום"
   },
   "HOOD": {
    "date": "2026-12-01",
@@ -604,7 +605,8 @@
    "qty": 283,
    "stop": 73.48,
    "target": 78.93,
-   "why": "פריצה מעל טווח הפתיחה $74.83, חזקה מה-S&P ב-7.8%"
+   "why": "פריצה מעל טווח הפתיחה $74.83, חזקה מה-S&P ב-7.8%",
+   "exit_reason": "סגירת סוף יום"
   }
  },
  "days": {
@@ -799,7 +801,8 @@
     "15:00",
     "15:10",
     "15:20",
-    "15:30"
+    "15:30",
+    "15:40"
    ],
    "diag": {
     "runs": 36,

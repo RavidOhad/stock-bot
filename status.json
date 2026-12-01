@@ -1,13 +1,13 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-01T15:30-05:00",
+ "generated_at": "2026-12-01T15:40-05:00",
  "mode": "paper",
  "paused": false,
  "market_open": true,
  "next_open": "2026-12-02T09:30:00-05:00",
  "account": {
-  "equity": 105565.87,
+  "equity": 105656.01,
   "cash": 63715.78,
   "last_equity": 107333.22
  },
@@ -17,8 +17,8 @@
  },
  "eval_date": "2027-01-17",
  "perf": {
-  "total": -0.007416693596999591,
-  "day": -0.01646601117529134
+  "total": -0.0065691520645027035,
+  "day": -0.015626196623934385
  },
  "stats": {
   "trades": 13,
@@ -38,10 +38,10 @@
    "group": "US",
    "qty": 49.0,
    "avg": 433.0,
-   "price": 428.255,
-   "value": 20984.495,
-   "pl": -232.505,
-   "pl_pct": -0.01096,
+   "price": 429.055,
+   "value": 21023.695,
+   "pl": -193.305,
+   "pl_pct": -0.00911,
    "stop": 422.08,
    "target": 454.54,
    "since": "10:20",
@@ -53,10 +53,10 @@
    "group": "US",
    "qty": 283.0,
    "avg": 75.301732,
-   "price": 73.73,
-   "value": 20865.59,
-   "pl": -444.800156,
-   "pl_pct": -0.02087,
+   "price": 73.91,
+   "value": 20916.53,
+   "pl": -393.860156,
+   "pl_pct": -0.01848,
    "stop": 73.48,
    "target": 78.93,
    "since": "12:40",
@@ -102,7 +102,7 @@
   },
   {
    "d": "2026-12-01",
-   "eq": 105565.87
+   "eq": 105656.01
   }
  ],
  "trades": [
@@ -536,172 +536,18 @@
    "exit_reason": "מעבר למסחר יומי"
   }
  ],
- "candidates": [
-  {
-   "symbol": "BE",
-   "name": "Bloom Energy",
-   "group": "US",
-   "price": 231.46,
-   "chg": 0.19636119294981147,
-   "rs": 0.1866156559550154,
-   "or_high": 229.8,
-   "or_low": 209.63,
-   "vwap": 223.65,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "OKLO",
-   "name": "Oklo",
-   "group": "US",
-   "price": 23.27,
-   "chg": 0.07530607530607525,
-   "rs": 0.06556053831127917,
-   "or_high": 23.11,
-   "or_low": 21.85,
-   "vwap": 22.98,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "CRWV",
-   "name": "CoreWeave",
-   "group": "US",
-   "price": 51.49,
-   "chg": 0.0723732167031137,
-   "rs": 0.06262767970831762,
-   "or_high": 51.14,
-   "or_low": 47.96,
-   "vwap": 51.09,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "MTSI",
-   "name": "MACOM Technology",
-   "group": "US",
-   "price": 238.36,
-   "chg": 0.06617762172075237,
-   "rs": 0.05643208472595629,
-   "or_high": 234.36,
-   "or_low": 227.33,
-   "vwap": 235.12,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "MRVL",
-   "name": "Marvell Technology",
-   "group": "US",
-   "price": 154.27,
-   "chg": 0.06495927102029553,
-   "rs": 0.05521373402549945,
-   "or_high": 153.01,
-   "or_low": 146.83,
-   "vwap": 151.61,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "LITE",
-   "name": "Lumentum",
-   "group": "US",
-   "price": 585.05,
-   "chg": 0.06269299233479853,
-   "rs": 0.05294745534000245,
-   "or_high": 581.47,
-   "or_low": 555.66,
-   "vwap": 574.73,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "NVT",
-   "name": "nVent Electric",
-   "group": "US",
-   "price": 119.37,
-   "chg": 0.06012433392539984,
-   "rs": 0.050378796930603764,
-   "or_high": 117.38,
-   "or_low": 115.9,
-   "vwap": 117.91,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "VG",
-   "name": "Venture Global",
-   "group": "US",
-   "price": 12.96,
-   "chg": 0.05664221678891601,
-   "rs": 0.04689667979411993,
-   "or_high": 12.74,
-   "or_low": 12.57,
-   "vwap": 12.76,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "ENTG",
-   "name": "Entegris",
-   "group": "US",
-   "price": 154.61,
-   "chg": 0.056584432447208455,
-   "rs": 0.04683889545241238,
-   "or_high": 151.81,
-   "or_low": 148.34,
-   "vwap": 152.42,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "ON",
-   "name": "ON Semiconductor",
-   "group": "US",
-   "price": 72.1,
-   "chg": 0.05641025641025643,
-   "rs": 0.046664719415460354,
-   "or_high": 70.96,
-   "or_low": 69.44,
-   "vwap": 71.12,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "ALAB",
-   "name": "Astera Labs",
-   "group": "US",
-   "price": 229.32,
-   "chg": 0.0462633451957295,
-   "rs": 0.03651780820093342,
-   "or_high": 228.15,
-   "or_low": 218.66,
-   "vwap": 226.96,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "LRCX",
-   "name": "Lam Research",
-   "group": "US",
-   "price": 207.28,
-   "chg": 0.04618179982839554,
-   "rs": 0.036436262833599464,
-   "or_high": 204.21,
-   "or_low": 198.86,
-   "vwap": 203.83,
-   "breakout": true,
-   "signal": true
-  }
+ "candidates": [],
+ "actions": [
+  "מכירה APP – סגירת סוף יום",
+  "מכירה HOOD – סגירת סוף יום"
  ],
- "actions": [],
  "diag": [
   {
    "date": "2026-12-01",
    "entries": 8,
-   "market_runs": 37,
+   "market_runs": 38,
    "first_run": "09:30",
-   "last_run": "15:30",
+   "last_run": "15:40",
    "runs": 36,
    "last": "15:30",
    "spy_chg": 0.0097,
@@ -821,12 +667,12 @@
   "eval_days": 60
  },
  "last_run": {
-  "at": "2026-12-01T15:30-05:00",
+  "at": "2026-12-01T15:40-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-01 15:30 NY | equity $105,589.14 cash $63,715.78 | open positions 2 | market OPEN",
-   "Too close to the close for new entries.",
-   "Funnel: liquid 168, with_data 165, breakout 82, above_vwap 79, stronger 65, not_chasing 36, signals 36"
+   "2026-12-01 15:40 NY | equity $105,656.01 cash $63,715.78 | open positions 2 | market OPEN",
+   "CLOSE APP | סגירת סוף יום",
+   "CLOSE HOOD | סגירת סוף יום"
   ]
  }
 }
