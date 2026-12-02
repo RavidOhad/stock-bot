@@ -1,13 +1,13 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-02T15:30-05:00",
+ "generated_at": "2026-12-02T15:40-05:00",
  "mode": "paper",
  "paused": false,
  "market_open": true,
  "next_open": "2026-12-03T09:30:00-05:00",
  "account": {
-  "equity": 103528.99,
+  "equity": 103627.38,
   "cash": 41444.27,
   "last_equity": 105651.38
  },
@@ -17,8 +17,8 @@
  },
  "eval_date": "2027-01-17",
  "perf": {
-  "total": -0.026568461920854047,
-  "day": -0.02008861597453815
+  "total": -0.025643349746654276,
+  "day": -0.019157345602111353
  },
  "stats": {
   "trades": 20,
@@ -38,10 +38,10 @@
    "group": "US",
    "qty": 31.0,
    "avg": 674.0,
-   "price": 674.7,
-   "value": 20915.7,
-   "pl": 21.7,
-   "pl_pct": 0.00104,
+   "price": 676.4275,
+   "value": 20969.2525,
+   "pl": 75.2525,
+   "pl_pct": 0.0036,
    "stop": 653.21,
    "target": 697.01,
    "since": "10:10",
@@ -53,10 +53,10 @@
    "group": "US",
    "qty": 118.0,
    "avg": 176.21,
-   "price": 175.58,
-   "value": 20718.44,
-   "pl": -74.34,
-   "pl_pct": -0.00358,
+   "price": 175.52,
+   "value": 20711.36,
+   "pl": -81.42,
+   "pl_pct": -0.00392,
    "stop": 172.34,
    "target": 182.5,
    "since": "10:30",
@@ -68,10 +68,10 @@
    "group": "US",
    "qty": 118.0,
    "avg": 173.26,
-   "price": 173.35,
-   "value": 20455.3,
-   "pl": 10.62,
-   "pl_pct": 0.00052,
+   "price": 173.75,
+   "value": 20502.5,
+   "pl": 57.82,
+   "pl_pct": 0.00283,
    "stop": 169.25,
    "target": 180.38,
    "since": "10:30",
@@ -121,7 +121,7 @@
   },
   {
    "d": "2026-12-02",
-   "eq": 103528.99
+   "eq": 103627.38
   }
  ],
  "trades": [
@@ -646,172 +646,19 @@
    "exit_reason": "מעבר למסחר יומי"
   }
  ],
- "candidates": [
-  {
-   "symbol": "CEG",
-   "name": "Constellation Energy",
-   "group": "US",
-   "price": 261.47,
-   "chg": 0.031745092236361794,
-   "rs": 0.03010809889256616,
-   "or_high": 258.58,
-   "or_low": 251.84,
-   "vwap": 258.89,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "VST",
-   "name": "Vistra",
-   "group": "US",
-   "price": 135,
-   "chg": 0.03053435114503822,
-   "rs": 0.028897357801242585,
-   "or_high": 134.52,
-   "or_low": 130.93,
-   "vwap": 134.16,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "TT",
-   "name": "Trane Technologies",
-   "group": "US",
-   "price": 428.13,
-   "chg": 0.02800955662540683,
-   "rs": 0.026372563281611194,
-   "or_high": 428.06,
-   "or_low": 415.96,
-   "vwap": 425.73,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "TXRH",
-   "name": "Texas Roadhouse",
-   "group": "US",
-   "price": 191.55,
-   "chg": 0.025483162910220125,
-   "rs": 0.02384616956642449,
-   "or_high": 189.27,
-   "or_low": 186.44,
-   "vwap": 189.79,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "TMUS",
-   "name": "T-Mobile US",
-   "group": "US",
-   "price": 174.19,
-   "chg": 0.02320253759398483,
-   "rs": 0.021565544250189195,
-   "or_high": 171.77,
-   "or_low": 170.66,
-   "vwap": 172.52,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "GEV",
-   "name": "GE Vernova",
-   "group": "US",
-   "price": 820.56,
-   "chg": 0.022695830996447786,
-   "rs": 0.02105883765265215,
-   "or_high": 819.48,
-   "or_low": 788.01,
-   "vwap": 810.01,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "APLD",
-   "name": "Applied Digital",
-   "group": "US",
-   "price": 15.63,
-   "chg": 0.021902582543314786,
-   "rs": 0.02026558919951915,
-   "or_high": 15.57,
-   "or_low": 14.88,
-   "vwap": 15.46,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "PGY",
-   "name": "Pagaya Technologies",
-   "group": "IL",
-   "price": 15.45,
-   "chg": 0.020819563780568373,
-   "rs": 0.01918257043677274,
-   "or_high": 15.34,
-   "or_low": 14.85,
-   "vwap": 15.28,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "NOC",
-   "name": "Northrop Grumman",
-   "group": "US",
-   "price": 566.33,
-   "chg": 0.020570718037897784,
-   "rs": 0.01893372469410215,
-   "or_high": 564.19,
-   "or_low": 557.96,
-   "vwap": 565.29,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "HTO",
-   "name": "H2O America",
-   "group": "US",
-   "price": 59.68,
-   "chg": 0.020083753525339754,
-   "rs": 0.01844676018154412,
-   "or_high": 59,
-   "or_low": 58.28,
-   "vwap": 58.99,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "AEP",
-   "name": "American Electric Power",
-   "group": "US",
-   "price": 130.49,
-   "chg": 0.019692115339532856,
-   "rs": 0.018055121995737222,
-   "or_high": 129.27,
-   "or_low": 128.54,
-   "vwap": 130.01,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "V",
-   "name": "Visa",
-   "group": "US",
-   "price": 433.55,
-   "chg": 0.019637817497648147,
-   "rs": 0.018000824153852513,
-   "or_high": 432.33,
-   "or_low": 426.64,
-   "vwap": 432.0,
-   "breakout": true,
-   "signal": true
-  }
+ "candidates": [],
+ "actions": [
+  "מכירה CACI – סגירת סוף יום",
+  "מכירה DASH – סגירת סוף יום",
+  "מכירה NBIX – סגירת סוף יום"
  ],
- "actions": [],
  "diag": [
   {
    "date": "2026-12-02",
    "entries": 8,
-   "market_runs": 37,
+   "market_runs": 38,
    "first_run": "09:30",
-   "last_run": "15:30",
+   "last_run": "15:40",
    "runs": 36,
    "last": "15:30",
    "spy_chg": 0.0016,
@@ -946,12 +793,13 @@
   "eval_days": 60
  },
  "last_run": {
-  "at": "2026-12-02T15:30-05:00",
+  "at": "2026-12-02T15:40-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-02 15:30 NY | equity $103,533.71 cash $41,444.27 | open positions 3 | market OPEN",
-   "Too close to the close for new entries.",
-   "Funnel: liquid 167, with_data 167, breakout 56, above_vwap 50, stronger 45, not_chasing 39, signals 36"
+   "2026-12-02 15:40 NY | equity $103,627.38 cash $41,444.27 | open positions 3 | market OPEN",
+   "CLOSE CACI | סגירת סוף יום",
+   "CLOSE DASH | סגירת סוף יום",
+   "CLOSE NBIX | סגירת סוף יום"
   ]
  }
 }
