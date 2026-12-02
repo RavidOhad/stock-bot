@@ -555,16 +555,16 @@
   },
   {
    "d": "2026-12-02",
-   "eq": 103477.54
+   "eq": 103543.75
   }
  ],
  "last_run": {
-  "at": "2026-12-02T11:50-05:00",
+  "at": "2026-12-02T12:00-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-02 11:50 NY | equity $103,477.54 cash $21,357.23 | open positions 4 | market OPEN",
-   "Daily loss limit reached (-2.06%) – no new entries today.",
-   "Funnel: liquid 167, with_data 167, breakout 30, above_vwap 28, stronger 24, not_chasing 24, signals 21"
+   "2026-12-02 12:00 NY | equity $103,543.75 cash $21,357.23 | open positions 4 | market OPEN",
+   "Max trades for today reached.",
+   "Funnel: liquid 167, with_data 167, breakout 28, above_vwap 27, stronger 23, not_chasing 23, signals 20"
   ]
  },
  "swing_trades": [
@@ -950,24 +950,25 @@
     "11:20",
     "11:30",
     "11:40",
-    "11:50"
+    "11:50",
+    "12:00"
    ],
    "diag": {
-    "runs": 14,
-    "last": "11:50",
-    "spy_chg": -0.0003,
-    "spy_vs_vwap": 0.0,
+    "runs": 15,
+    "last": "12:00",
+    "spy_chg": -0.0,
+    "spy_vs_vwap": 0.0002,
     "max_signals": 27,
     "funnel": {
      "liquid": 167,
      "with_data": 167,
-     "breakout": 30,
-     "above_vwap": 28,
-     "stronger": 24,
-     "not_chasing": 24,
-     "signals": 21
+     "breakout": 28,
+     "above_vwap": 27,
+     "stronger": 23,
+     "not_chasing": 23,
+     "signals": 20
     },
-    "block": "הגיע להפסד היומי המקסימלי – עצר כניסות",
+    "block": "הגיע למספר העסקאות המקסימלי היום",
     "first_signal": "10:10"
    }
   }
