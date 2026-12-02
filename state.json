@@ -555,16 +555,16 @@
   },
   {
    "d": "2026-12-02",
-   "eq": 103543.75
+   "eq": 103547.78
   }
  ],
  "last_run": {
-  "at": "2026-12-02T12:00-05:00",
+  "at": "2026-12-02T12:10-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-02 12:00 NY | equity $103,543.75 cash $21,357.23 | open positions 4 | market OPEN",
+   "2026-12-02 12:10 NY | equity $103,551.32 cash $21,357.23 | open positions 4 | market OPEN",
    "Max trades for today reached.",
-   "Funnel: liquid 167, with_data 167, breakout 28, above_vwap 27, stronger 23, not_chasing 23, signals 20"
+   "Funnel: liquid 167, with_data 167, breakout 30, above_vwap 29, stronger 24, not_chasing 24, signals 21"
   ]
  },
  "swing_trades": [
@@ -951,22 +951,23 @@
     "11:30",
     "11:40",
     "11:50",
-    "12:00"
+    "12:00",
+    "12:10"
    ],
    "diag": {
-    "runs": 15,
-    "last": "12:00",
-    "spy_chg": -0.0,
+    "runs": 16,
+    "last": "12:10",
+    "spy_chg": -0.0001,
     "spy_vs_vwap": 0.0002,
     "max_signals": 27,
     "funnel": {
      "liquid": 167,
      "with_data": 167,
-     "breakout": 28,
-     "above_vwap": 27,
-     "stronger": 23,
-     "not_chasing": 23,
-     "signals": 20
+     "breakout": 30,
+     "above_vwap": 29,
+     "stronger": 24,
+     "not_chasing": 24,
+     "signals": 21
     },
     "block": "הגיע למספר העסקאות המקסימלי היום",
     "first_signal": "10:10"
