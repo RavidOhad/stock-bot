@@ -1,15 +1,15 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-01T15:50-05:00",
+ "generated_at": "2026-12-02T06:29-05:00",
  "mode": "paper",
  "paused": false,
- "market_open": true,
+ "market_open": false,
  "next_open": "2026-12-02T09:30:00-05:00",
  "account": {
-  "equity": 105654.78,
-  "cash": 105654.78,
-  "last_equity": 107333.22
+  "equity": 105651.38,
+  "cash": 105651.38,
+  "last_equity": 105651.38
  },
  "start": {
   "date": "2026-11-18",
@@ -17,8 +17,8 @@
  },
  "eval_date": "2027-01-17",
  "perf": {
-  "total": -0.006580717141992931,
-  "day": -0.015637656263363775
+  "total": -0.006612685648876515,
+  "day": 0.0
  },
  "stats": {
   "trades": 15,
@@ -27,9 +27,9 @@
   "realized": -680.92,
   "avg_win": 281.3,
   "avg_loss": -263.19,
-  "today_realized": -1678.44,
-  "today_trades": 8,
-  "today_entries": 8
+  "today_realized": 0,
+  "today_trades": 0,
+  "today_entries": 0
  },
  "positions": [],
  "history": [
@@ -72,6 +72,10 @@
   {
    "d": "2026-12-01",
    "eq": 105654.78
+  },
+  {
+   "d": "2026-12-02",
+   "eq": 105651.38
   }
  ],
  "trades": [
@@ -532,11 +536,16 @@
   }
  ],
  "candidates": [],
- "actions": [
-  "הפסד APP: $-195 (סגירת סוף יום)",
-  "הפסד HOOD: $-394 (סגירת סוף יום)"
- ],
+ "actions": [],
  "diag": [
+  {
+   "date": "2026-12-02",
+   "entries": 0,
+   "market_runs": 0,
+   "first_run": "",
+   "last_run": "",
+   "runs": 0
+  },
   {
    "date": "2026-12-01",
    "entries": 8,
@@ -629,14 +638,6 @@
    "first_run": "",
    "last_run": "",
    "runs": 0
-  },
-  {
-   "date": "2026-11-23",
-   "entries": 0,
-   "market_runs": 0,
-   "first_run": "",
-   "last_run": "",
-   "runs": 0
   }
  ],
  "rules": {
@@ -662,13 +663,11 @@
   "eval_days": 60
  },
  "last_run": {
-  "at": "2026-12-01T15:50-05:00",
+  "at": "2026-12-02T06:29-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-01 15:50 NY | equity $105,654.78 cash $105,654.78 | open positions 0 | market OPEN",
-   "CLOSED APP 49 @ 429.03 (in 433.00) P/L -194.53 | סגירת סוף יום",
-   "CLOSED HOOD 283 @ 73.91 (in 75.30) P/L -393.86 | סגירת סוף יום",
-   "End of day – already flat."
+   "2026-12-02 06:29 NY | equity $105,651.38 cash $105,651.38 | open positions 0 | market closed",
+   "Market closed – snapshot only."
   ]
  }
 }

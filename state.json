@@ -500,16 +500,18 @@
   {
    "d": "2026-12-01",
    "eq": 105654.78
+  },
+  {
+   "d": "2026-12-02",
+   "eq": 105651.38
   }
  ],
  "last_run": {
-  "at": "2026-12-01T15:50-05:00",
+  "at": "2026-12-02T06:29-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-01 15:50 NY | equity $105,654.78 cash $105,654.78 | open positions 0 | market OPEN",
-   "CLOSED APP 49 @ 429.03 (in 433.00) P/L -194.53 | סגירת סוף יום",
-   "CLOSED HOOD 283 @ 73.91 (in 75.30) P/L -393.86 | סגירת סוף יום",
-   "End of day – already flat."
+   "2026-12-02 06:29 NY | equity $105,651.38 cash $105,651.38 | open positions 0 | market closed",
+   "Market closed – snapshot only."
   ]
  },
  "swing_trades": [
@@ -829,6 +831,11 @@
     "block": "שעה וחצי אחרונה – בלי כניסות חדשות",
     "first_signal": "10:10"
    }
+  },
+  "2026-12-02": {
+   "start_equity": 105651.38,
+   "entries": 0,
+   "symbols": []
   }
  },
  "daytrade_since": "2026-11-18",
