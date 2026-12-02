@@ -510,6 +510,19 @@
    "pl_pct": -0.0187,
    "why": "פריצה מעל טווח הפתיחה $31.46, חזקה מה-S&P ב-3.6%",
    "exit_reason": "סטופ-לוס"
+  },
+  {
+   "date": "2026-12-02",
+   "in": "10:40",
+   "symbol": "EAT",
+   "name": "Brinker International",
+   "qty": 96.0,
+   "entry": 213.71,
+   "exit": 209.24,
+   "pl": -429.12,
+   "pl_pct": -0.0209,
+   "why": "פריצה מעל טווח הפתיחה $212.65, חזקה מה-S&P ב-3.1%",
+   "exit_reason": "סטופ-לוס"
   }
  ],
  "history": [
@@ -555,16 +568,17 @@
   },
   {
    "d": "2026-12-02",
-   "eq": 103547.78
+   "eq": 103557.15
   }
  ],
  "last_run": {
-  "at": "2026-12-02T12:10-05:00",
+  "at": "2026-12-02T12:20-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-02 12:10 NY | equity $103,551.32 cash $21,357.23 | open positions 4 | market OPEN",
+   "2026-12-02 12:20 NY | equity $103,557.15 cash $41,444.27 | open positions 3 | market OPEN",
+   "CLOSED EAT 96 @ 209.24 (in 213.71) P/L -429.12 | סטופ-לוס",
    "Max trades for today reached.",
-   "Funnel: liquid 167, with_data 167, breakout 30, above_vwap 29, stronger 24, not_chasing 24, signals 21"
+   "Funnel: liquid 167, with_data 167, breakout 31, above_vwap 29, stronger 25, not_chasing 25, signals 22"
   ]
  },
  "swing_trades": [
@@ -696,15 +710,6 @@
    "stop": 169.25,
    "target": 180.38,
    "why": "פריצה מעל טווח הפתיחה $170.70, חזקה מה-S&P ב-3.9%"
-  },
-  "EAT": {
-   "date": "2026-12-02",
-   "time": "10:40",
-   "entry": 213.69,
-   "qty": 96,
-   "stop": 209.35,
-   "target": 222.37,
-   "why": "פריצה מעל טווח הפתיחה $212.65, חזקה מה-S&P ב-3.1%"
   }
  },
  "days": {
@@ -952,22 +957,23 @@
     "11:40",
     "11:50",
     "12:00",
-    "12:10"
+    "12:10",
+    "12:20"
    ],
    "diag": {
-    "runs": 16,
-    "last": "12:10",
-    "spy_chg": -0.0001,
-    "spy_vs_vwap": 0.0002,
+    "runs": 17,
+    "last": "12:20",
+    "spy_chg": -0.0004,
+    "spy_vs_vwap": -0.0002,
     "max_signals": 27,
     "funnel": {
      "liquid": 167,
      "with_data": 167,
-     "breakout": 30,
+     "breakout": 31,
      "above_vwap": 29,
-     "stronger": 24,
-     "not_chasing": 24,
-     "signals": 21
+     "stronger": 25,
+     "not_chasing": 25,
+     "signals": 22
     },
     "block": "הגיע למספר העסקאות המקסימלי היום",
     "first_signal": "10:10"
