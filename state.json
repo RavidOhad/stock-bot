@@ -458,6 +458,32 @@
    "pl_pct": -0.0185,
    "why": "פריצה מעל טווח הפתיחה $74.83, חזקה מה-S&P ב-7.8%",
    "exit_reason": "סגירת סוף יום"
+  },
+  {
+   "date": "2026-12-02",
+   "in": "10:10",
+   "symbol": "URGN",
+   "name": "UroGen Pharma",
+   "qty": 672.0,
+   "entry": 31.47,
+   "exit": 30.78,
+   "pl": -463.68,
+   "pl_pct": -0.0219,
+   "why": "פריצה מעל טווח הפתיחה $30.99, חזקה מה-S&P ב-4.0%",
+   "exit_reason": "סטופ-לוס"
+  },
+  {
+   "date": "2026-12-02",
+   "in": "10:10",
+   "symbol": "GPN",
+   "name": "Global Payments",
+   "qty": 217.0,
+   "entry": 97.51,
+   "exit": 96.21,
+   "pl": -282.1,
+   "pl_pct": -0.0133,
+   "why": "פריצה מעל טווח הפתיחה $97.00, חזקה מה-S&P ב-4.0%",
+   "exit_reason": "סטופ-לוס"
   }
  ],
  "history": [
@@ -503,15 +529,19 @@
   },
   {
    "d": "2026-12-02",
-   "eq": 104855.58
+   "eq": 104288.79
   }
  ],
  "last_run": {
-  "at": "2026-12-02T10:20-05:00",
+  "at": "2026-12-02T10:30-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-02 10:20 NY | equity $104,848.80 cash $4,953.05 | open positions 5 | market OPEN",
-   "Funnel: liquid 167, with_data 167, breakout 25, above_vwap 24, stronger 23, not_chasing 23, signals 19"
+   "2026-12-02 10:30 NY | equity $104,297.61 cash $46,514.78 | open positions 3 | market OPEN",
+   "CLOSED URGN 672 @ 30.78 (in 31.47) P/L -463.68 | סטופ-לוס",
+   "CLOSED GPN 217 @ 96.21 (in 97.51) P/L -282.10 | סטופ-לוס",
+   "Funnel: liquid 167, with_data 167, breakout 26, above_vwap 26, stronger 24, not_chasing 24, signals 21",
+   "BUY DASH x118 @~175.72 stop 172.34 target 182.50",
+   "BUY NBIX x118 @~172.96 stop 169.25 target 180.38"
   ]
  },
  "swing_trades": [
@@ -635,24 +665,6 @@
    "target": 65.32,
    "why": "פריצה מעל טווח הפתיחה $61.16, חזקה מה-S&P ב-5.8%"
   },
-  "URGN": {
-   "date": "2026-12-02",
-   "time": "10:10",
-   "entry": 31.41,
-   "qty": 672,
-   "stop": 30.92,
-   "target": 32.39,
-   "why": "פריצה מעל טווח הפתיחה $30.99, חזקה מה-S&P ב-4.0%"
-  },
-  "GPN": {
-   "date": "2026-12-02",
-   "time": "10:10",
-   "entry": 97.31,
-   "qty": 217,
-   "stop": 96.3,
-   "target": 99.32,
-   "why": "פריצה מעל טווח הפתיחה $97.00, חזקה מה-S&P ב-4.0%"
-  },
   "SUPN": {
    "date": "2026-12-02",
    "time": "10:10",
@@ -661,6 +673,24 @@
    "stop": 30.94,
    "target": 32.57,
    "why": "פריצה מעל טווח הפתיחה $31.46, חזקה מה-S&P ב-3.6%"
+  },
+  "DASH": {
+   "date": "2026-12-02",
+   "time": "10:30",
+   "entry": 175.72,
+   "qty": 118,
+   "stop": 172.34,
+   "target": 182.5,
+   "why": "פריצה מעל טווח הפתיחה $174.61, חזקה מה-S&P ב-4.1%"
+  },
+  "NBIX": {
+   "date": "2026-12-02",
+   "time": "10:30",
+   "entry": 172.96,
+   "qty": 118,
+   "stop": 169.25,
+   "target": 180.38,
+   "why": "פריצה מעל טווח הפתיחה $170.70, חזקה מה-S&P ב-3.9%"
   }
  },
  "days": {
@@ -880,13 +910,15 @@
   },
   "2026-12-02": {
    "start_equity": 105651.38,
-   "entries": 5,
+   "entries": 7,
    "symbols": [
     "CACI",
     "LQDA",
     "URGN",
     "GPN",
-    "SUPN"
+    "SUPN",
+    "DASH",
+    "NBIX"
    ],
    "market_runs": [
     "09:30",
@@ -894,22 +926,23 @@
     "09:50",
     "10:00",
     "10:10",
-    "10:20"
+    "10:20",
+    "10:30"
    ],
    "diag": {
-    "runs": 5,
-    "last": "10:20",
-    "spy_chg": -0.0011,
-    "spy_vs_vwap": -0.0016,
+    "runs": 6,
+    "last": "10:30",
+    "spy_chg": -0.0026,
+    "spy_vs_vwap": -0.0027,
     "max_signals": 27,
     "funnel": {
      "liquid": 167,
      "with_data": 167,
-     "breakout": 25,
-     "above_vwap": 24,
-     "stronger": 23,
-     "not_chasing": 23,
-     "signals": 19
+     "breakout": 26,
+     "above_vwap": 26,
+     "stronger": 24,
+     "not_chasing": 24,
+     "signals": 21
     },
     "block": "",
     "first_signal": "10:10"
