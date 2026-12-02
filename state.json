@@ -503,15 +503,20 @@
   },
   {
    "d": "2026-12-02",
-   "eq": 105651.38
+   "eq": 105342.14
   }
  ],
  "last_run": {
-  "at": "2026-12-02T10:00-05:00",
+  "at": "2026-12-02T10:10-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-02 10:00 NY | equity $105,651.38 cash $105,651.38 | open positions 0 | market OPEN",
-   "Funnel: liquid 167, with_data 167, breakout 0, above_vwap 0, stronger 0, not_chasing 0, signals 0"
+   "2026-12-02 10:10 NY | equity $105,651.38 cash $105,651.38 | open positions 0 | market OPEN",
+   "Funnel: liquid 167, with_data 167, breakout 28, above_vwap 28, stronger 27, not_chasing 27, signals 27",
+   "BUY CACI x31 @~667.81 stop 653.21 target 697.01",
+   "BUY LQDA x339 @~62.21 stop 60.65 target 65.32",
+   "BUY URGN x672 @~31.41 stop 30.92 target 32.39",
+   "BUY GPN x217 @~97.31 stop 96.30 target 99.32",
+   "BUY SUPN x519 @~31.48 stop 30.94 target 32.57"
   ]
  },
  "swing_trades": [
@@ -616,7 +621,53 @@
   }
  ],
  "archived_swing": true,
- "open": {},
+ "open": {
+  "CACI": {
+   "date": "2026-12-02",
+   "time": "10:10",
+   "entry": 667.81,
+   "qty": 31,
+   "stop": 653.21,
+   "target": 697.01,
+   "why": "פריצה מעל טווח הפתיחה $662.54, חזקה מה-S&P ב-5.9%"
+  },
+  "LQDA": {
+   "date": "2026-12-02",
+   "time": "10:10",
+   "entry": 62.21,
+   "qty": 339,
+   "stop": 60.65,
+   "target": 65.32,
+   "why": "פריצה מעל טווח הפתיחה $61.16, חזקה מה-S&P ב-5.8%"
+  },
+  "URGN": {
+   "date": "2026-12-02",
+   "time": "10:10",
+   "entry": 31.41,
+   "qty": 672,
+   "stop": 30.92,
+   "target": 32.39,
+   "why": "פריצה מעל טווח הפתיחה $30.99, חזקה מה-S&P ב-4.0%"
+  },
+  "GPN": {
+   "date": "2026-12-02",
+   "time": "10:10",
+   "entry": 97.31,
+   "qty": 217,
+   "stop": 96.3,
+   "target": 99.32,
+   "why": "פריצה מעל טווח הפתיחה $97.00, חזקה מה-S&P ב-4.0%"
+  },
+  "SUPN": {
+   "date": "2026-12-02",
+   "time": "10:10",
+   "entry": 31.48,
+   "qty": 519,
+   "stop": 30.94,
+   "target": 32.57,
+   "why": "פריצה מעל טווח הפתיחה $31.46, חזקה מה-S&P ב-3.6%"
+  }
+ },
  "days": {
   "2026-11-18": {
    "start_equity": 106531.15,
@@ -834,30 +885,38 @@
   },
   "2026-12-02": {
    "start_equity": 105651.38,
-   "entries": 0,
-   "symbols": [],
+   "entries": 5,
+   "symbols": [
+    "CACI",
+    "LQDA",
+    "URGN",
+    "GPN",
+    "SUPN"
+   ],
    "market_runs": [
     "09:30",
     "09:40",
     "09:50",
-    "10:00"
+    "10:00",
+    "10:10"
    ],
    "diag": {
-    "runs": 3,
-    "last": "10:00",
-    "spy_chg": 0.001,
-    "spy_vs_vwap": 0.0005,
-    "max_signals": 0,
+    "runs": 4,
+    "last": "10:10",
+    "spy_chg": 0.0006,
+    "spy_vs_vwap": -0.0,
+    "max_signals": 27,
     "funnel": {
      "liquid": 167,
      "with_data": 167,
-     "breakout": 0,
-     "above_vwap": 0,
-     "stronger": 0,
-     "not_chasing": 0,
-     "signals": 0
+     "breakout": 28,
+     "above_vwap": 28,
+     "stronger": 27,
+     "not_chasing": 27,
+     "signals": 27
     },
-    "block": ""
+    "block": "",
+    "first_signal": "10:10"
    }
   }
  },

@@ -1,14 +1,14 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-02T10:00-05:00",
+ "generated_at": "2026-12-02T10:10-05:00",
  "mode": "paper",
  "paused": false,
  "market_open": true,
  "next_open": "2026-12-03T09:30:00-05:00",
  "account": {
-  "equity": 105651.38,
-  "cash": 105651.38,
+  "equity": 105342.14,
+  "cash": 57924.63,
   "last_equity": 105651.38
  },
  "start": {
@@ -17,8 +17,8 @@
  },
  "eval_date": "2027-01-17",
  "perf": {
-  "total": -0.006612685648876515,
-  "day": 0.0
+  "total": -0.009520315374961896,
+  "day": -0.0029269849575084272
  },
  "stats": {
   "trades": 15,
@@ -29,9 +29,70 @@
   "avg_loss": -263.19,
   "today_realized": 0,
   "today_trades": 0,
-  "today_entries": 0
+  "today_entries": 5
  },
- "positions": [],
+ "positions": [
+  {
+   "symbol": "CACI",
+   "name": "CACI International",
+   "group": "US",
+   "qty": 31.0,
+   "avg": 674.0,
+   "price": 669.11,
+   "value": 20742.41,
+   "pl": -151.59,
+   "pl_pct": -0.00726,
+   "stop": 653.21,
+   "target": 697.01,
+   "since": "10:10",
+   "why": "פריצה מעל טווח הפתיחה $662.54, חזקה מה-S&P ב-5.9%"
+  },
+  {
+   "symbol": "GPN",
+   "name": "Global Payments",
+   "group": "US",
+   "qty": 80.0,
+   "avg": 97.51,
+   "price": 97.56,
+   "value": 7804.8,
+   "pl": 4.0,
+   "pl_pct": 0.00051,
+   "stop": 96.3,
+   "target": 99.32,
+   "since": "10:10",
+   "why": "פריצה מעל טווח הפתיחה $97.00, חזקה מה-S&P ב-4.0%"
+  },
+  {
+   "symbol": "LQDA",
+   "name": "Liquidia",
+   "group": "US",
+   "qty": 156.0,
+   "avg": 62.37,
+   "price": 62.21,
+   "value": 9704.76,
+   "pl": -24.96,
+   "pl_pct": -0.00257,
+   "stop": 60.65,
+   "target": 65.32,
+   "since": "10:10",
+   "why": "פריצה מעל טווח הפתיחה $61.16, חזקה מה-S&P ב-5.8%"
+  },
+  {
+   "symbol": "URGN",
+   "name": "UroGen Pharma",
+   "group": "IL",
+   "qty": 595.0,
+   "avg": 31.47,
+   "price": 31.24,
+   "value": 18587.8,
+   "pl": -136.85,
+   "pl_pct": -0.00731,
+   "stop": 30.92,
+   "target": 32.39,
+   "since": "10:10",
+   "why": "פריצה מעל טווח הפתיחה $30.99, חזקה מה-S&P ב-4.0%"
+  }
+ ],
  "history": [
   {
    "d": "2026-11-18",
@@ -75,7 +136,7 @@
   },
   {
    "d": "2026-12-02",
-   "eq": 105651.38
+   "eq": 105342.14
   }
  ],
  "trades": [
@@ -540,182 +601,189 @@
    "symbol": "CACI",
    "name": "CACI International",
    "group": "US",
-   "price": 661.73,
-   "chg": 0.0503237992444685,
-   "rs": 0.04927531177220268,
+   "price": 667.81,
+   "chg": 0.059982222786578054,
+   "rs": 0.059373423609133225,
    "or_high": 662.54,
    "or_low": 643.88,
-   "vwap": 655.34,
-   "breakout": false,
-   "signal": false
-  },
-  {
-   "symbol": "EGO",
-   "name": "Eldorado Gold",
-   "group": "US",
-   "price": 31.01,
-   "chg": 0.042528155992603844,
-   "rs": 0.04147966852033802,
-   "or_high": 31.16,
-   "or_low": 30.29,
-   "vwap": 30.74,
-   "breakout": false,
-   "signal": false
+   "vwap": 655.92,
+   "breakout": true,
+   "signal": true
   },
   {
    "symbol": "LQDA",
    "name": "Liquidia",
    "group": "US",
-   "price": 61.08,
-   "chg": 0.03965957446808499,
-   "rs": 0.038611086995819166,
+   "price": 62.21,
+   "chg": 0.0588936170212766,
+   "rs": 0.05828481784383177,
    "or_high": 61.16,
    "or_low": 58.53,
-   "vwap": 60.33,
-   "breakout": false,
-   "signal": false
+   "vwap": 61.11,
+   "breakout": true,
+   "signal": true
+  },
+  {
+   "symbol": "URGN",
+   "name": "UroGen Pharma",
+   "group": "IL",
+   "price": 31.41,
+   "chg": 0.04110043089161408,
+   "rs": 0.04049163171416925,
+   "or_high": 30.99,
+   "or_low": 30.85,
+   "vwap": 31.06,
+   "breakout": true,
+   "signal": true
   },
   {
    "symbol": "GPN",
    "name": "Global Payments",
    "group": "US",
-   "price": 97,
-   "chg": 0.037211291702309746,
-   "rs": 0.03616280423004392,
+   "price": 97.31,
+   "chg": 0.04052609067579138,
+   "rs": 0.03991729149834655,
    "or_high": 97,
    "or_low": 95.61,
-   "vwap": 96.01,
-   "breakout": false,
-   "signal": false
+   "vwap": 96.27,
+   "breakout": true,
+   "signal": true
   },
   {
    "symbol": "SUPN",
    "name": "Supernus Pharmaceuticals",
    "group": "US",
-   "price": 31.43,
-   "chg": 0.03507327515231351,
-   "rs": 0.034024787680047686,
+   "price": 31.48,
+   "chg": 0.036884571052198334,
+   "rs": 0.036275771874753504,
    "or_high": 31.46,
    "or_low": 30.42,
-   "vwap": 31.14,
-   "breakout": false,
-   "signal": false
-  },
-  {
-   "symbol": "CRWV",
-   "name": "CoreWeave",
-   "group": "US",
-   "price": 52.85,
-   "chg": 0.03505679592636102,
-   "rs": 0.03400830845409519,
-   "or_high": 53.9,
-   "or_low": 49.09,
-   "vwap": 51.83,
-   "breakout": false,
-   "signal": false
-  },
-  {
-   "symbol": "REGN",
-   "name": "Regeneron",
-   "group": "US",
-   "price": 1009.05,
-   "chg": 0.03145316269370735,
-   "rs": 0.030404675221441524,
-   "or_high": 1012.96,
-   "or_low": 998.92,
-   "vwap": 1007.92,
-   "breakout": false,
-   "signal": false
-  },
-  {
-   "symbol": "DASH",
-   "name": "DoorDash",
-   "group": "US",
-   "price": 174.4,
-   "chg": 0.030916560754293165,
-   "rs": 0.02986807328202734,
-   "or_high": 174.61,
-   "or_low": 170.06,
-   "vwap": 173.08,
-   "breakout": false,
-   "signal": false
-  },
-  {
-   "symbol": "GH",
-   "name": "Guardant Health",
-   "group": "US",
-   "price": 165.19,
-   "chg": 0.03063389069129019,
-   "rs": 0.029585403219024364,
-   "or_high": 166.72,
-   "or_low": 160.44,
-   "vwap": 165.14,
-   "breakout": false,
-   "signal": false
-  },
-  {
-   "symbol": "SN",
-   "name": "SharkNinja",
-   "group": "US",
-   "price": 247.72,
-   "chg": 0.03055705786911833,
-   "rs": 0.029508570396852507,
-   "or_high": 247.96,
-   "or_low": 239.51,
-   "vwap": 243.89,
-   "breakout": false,
-   "signal": false
-  },
-  {
-   "symbol": "XYZ",
-   "name": "Block",
-   "group": "US",
-   "price": 81.9,
-   "chg": 0.030059112061376014,
-   "rs": 0.02901062458911019,
-   "or_high": 82.14,
-   "or_low": 79.98,
-   "vwap": 81.03,
-   "breakout": false,
-   "signal": false
+   "vwap": 31.26,
+   "breakout": true,
+   "signal": true
   },
   {
    "symbol": "VG",
    "name": "Venture Global",
    "group": "US",
-   "price": 13.2,
-   "chg": 0.02844894777864382,
-   "rs": 0.027400460306377994,
+   "price": 13.29,
+   "chg": 0.03585346843335935,
+   "rs": 0.03524466925591452,
    "or_high": 13.21,
    "or_low": 13,
-   "vwap": 13.13,
-   "breakout": false,
-   "signal": false
+   "vwap": 13.15,
+   "breakout": true,
+   "signal": true
+  },
+  {
+   "symbol": "DASH",
+   "name": "DoorDash",
+   "group": "US",
+   "price": 175.16,
+   "chg": 0.03543877279579122,
+   "rs": 0.03482997361834639,
+   "or_high": 174.61,
+   "or_low": 170.06,
+   "vwap": 173.32,
+   "breakout": true,
+   "signal": true
+  },
+  {
+   "symbol": "NBIX",
+   "name": "Neurocrine Biosciences",
+   "group": "US",
+   "price": 171.25,
+   "chg": 0.026063511084481794,
+   "rs": 0.025454711907036964,
+   "or_high": 170.7,
+   "or_low": 167.8,
+   "vwap": 171.05,
+   "breakout": true,
+   "signal": true
+  },
+  {
+   "symbol": "EAT",
+   "name": "Brinker International",
+   "group": "US",
+   "price": 212.76,
+   "chg": 0.024263431542461023,
+   "rs": 0.023654632365016193,
+   "or_high": 212.65,
+   "or_low": 206.05,
+   "vwap": 211.01,
+   "breakout": true,
+   "signal": true
+  },
+  {
+   "symbol": "HWM",
+   "name": "Howmet Aerospace",
+   "group": "US",
+   "price": 230.35,
+   "chg": 0.022686911738589943,
+   "rs": 0.022078112561145113,
+   "or_high": 229.53,
+   "or_low": 225.59,
+   "vwap": 228.14,
+   "breakout": true,
+   "signal": true
+  },
+  {
+   "symbol": "NOC",
+   "name": "Northrop Grumman",
+   "group": "US",
+   "price": 565.7,
+   "chg": 0.019435409026607786,
+   "rs": 0.018826609849162956,
+   "or_high": 564.19,
+   "or_low": 557.96,
+   "vwap": 563.19,
+   "breakout": true,
+   "signal": true
+  },
+  {
+   "symbol": "CVX",
+   "name": "Chevron",
+   "group": "US",
+   "price": 217.59,
+   "chg": 0.01870405917880058,
+   "rs": 0.01809526000135575,
+   "or_high": 216.8,
+   "or_low": 215.27,
+   "vwap": 216.28,
+   "breakout": true,
+   "signal": true
   }
  ],
- "actions": [],
+ "actions": [
+  "קנייה CACI 31 מניות ~$667.81 | סטופ $653.21 | יעד $697.01",
+  "קנייה LQDA 339 מניות ~$62.21 | סטופ $60.65 | יעד $65.32",
+  "קנייה URGN 672 מניות ~$31.41 | סטופ $30.92 | יעד $32.39",
+  "קנייה GPN 217 מניות ~$97.31 | סטופ $96.30 | יעד $99.32",
+  "קנייה SUPN 519 מניות ~$31.48 | סטופ $30.94 | יעד $32.57"
+ ],
  "diag": [
   {
    "date": "2026-12-02",
-   "entries": 0,
-   "market_runs": 4,
+   "entries": 5,
+   "market_runs": 5,
    "first_run": "09:30",
-   "last_run": "10:00",
-   "runs": 3,
-   "last": "10:00",
-   "spy_chg": 0.001,
-   "spy_vs_vwap": 0.0005,
-   "max_signals": 0,
+   "last_run": "10:10",
+   "runs": 4,
+   "last": "10:10",
+   "spy_chg": 0.0006,
+   "spy_vs_vwap": -0.0,
+   "max_signals": 27,
    "funnel": {
     "liquid": 167,
     "with_data": 167,
-    "breakout": 0,
-    "above_vwap": 0,
-    "stronger": 0,
-    "not_chasing": 0,
-    "signals": 0
+    "breakout": 28,
+    "above_vwap": 28,
+    "stronger": 27,
+    "not_chasing": 27,
+    "signals": 27
    },
-   "block": ""
+   "block": "",
+   "first_signal": "10:10"
   },
   {
    "date": "2026-12-01",
@@ -834,11 +902,16 @@
   "eval_days": 60
  },
  "last_run": {
-  "at": "2026-12-02T10:00-05:00",
+  "at": "2026-12-02T10:10-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-02 10:00 NY | equity $105,651.38 cash $105,651.38 | open positions 0 | market OPEN",
-   "Funnel: liquid 167, with_data 167, breakout 0, above_vwap 0, stronger 0, not_chasing 0, signals 0"
+   "2026-12-02 10:10 NY | equity $105,651.38 cash $105,651.38 | open positions 0 | market OPEN",
+   "Funnel: liquid 167, with_data 167, breakout 28, above_vwap 28, stronger 27, not_chasing 27, signals 27",
+   "BUY CACI x31 @~667.81 stop 653.21 target 697.01",
+   "BUY LQDA x339 @~62.21 stop 60.65 target 65.32",
+   "BUY URGN x672 @~31.41 stop 30.92 target 32.39",
+   "BUY GPN x217 @~97.31 stop 96.30 target 99.32",
+   "BUY SUPN x519 @~31.48 stop 30.94 target 32.57"
   ]
  }
 }
