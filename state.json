@@ -484,6 +484,19 @@
    "pl_pct": -0.0133,
    "why": "פריצה מעל טווח הפתיחה $97.00, חזקה מה-S&P ב-4.0%",
    "exit_reason": "סטופ-לוס"
+  },
+  {
+   "date": "2026-12-02",
+   "in": "10:10",
+   "symbol": "LQDA",
+   "name": "Liquidia",
+   "qty": 339.0,
+   "entry": 62.35,
+   "exit": 60.6,
+   "pl": -594.54,
+   "pl_pct": -0.0281,
+   "why": "פריצה מעל טווח הפתיחה $61.16, חזקה מה-S&P ב-5.8%",
+   "exit_reason": "סטופ-לוס"
   }
  ],
  "history": [
@@ -529,19 +542,17 @@
   },
   {
    "d": "2026-12-02",
-   "eq": 104288.79
+   "eq": 103847.92
   }
  ],
  "last_run": {
-  "at": "2026-12-02T10:30-05:00",
+  "at": "2026-12-02T10:40-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-02 10:30 NY | equity $104,297.61 cash $46,514.78 | open positions 3 | market OPEN",
-   "CLOSED URGN 672 @ 30.78 (in 31.47) P/L -463.68 | סטופ-לוס",
-   "CLOSED GPN 217 @ 96.21 (in 97.51) P/L -282.10 | סטופ-לוס",
-   "Funnel: liquid 167, with_data 167, breakout 26, above_vwap 26, stronger 24, not_chasing 24, signals 21",
-   "BUY DASH x118 @~175.72 stop 172.34 target 182.50",
-   "BUY NBIX x118 @~172.96 stop 169.25 target 180.38"
+   "2026-12-02 10:40 NY | equity $103,847.92 cash $25,820.72 | open positions 4 | market OPEN",
+   "CLOSED LQDA 339 @ 60.60 (in 62.35) P/L -594.54 | סטופ-לוס",
+   "Funnel: liquid 167, with_data 167, breakout 23, above_vwap 22, stronger 22, not_chasing 22, signals 19",
+   "BUY EAT x96 @~213.69 stop 209.35 target 222.37"
   ]
  },
  "swing_trades": [
@@ -656,15 +667,6 @@
    "target": 697.01,
    "why": "פריצה מעל טווח הפתיחה $662.54, חזקה מה-S&P ב-5.9%"
   },
-  "LQDA": {
-   "date": "2026-12-02",
-   "time": "10:10",
-   "entry": 62.21,
-   "qty": 339,
-   "stop": 60.65,
-   "target": 65.32,
-   "why": "פריצה מעל טווח הפתיחה $61.16, חזקה מה-S&P ב-5.8%"
-  },
   "SUPN": {
    "date": "2026-12-02",
    "time": "10:10",
@@ -691,6 +693,15 @@
    "stop": 169.25,
    "target": 180.38,
    "why": "פריצה מעל טווח הפתיחה $170.70, חזקה מה-S&P ב-3.9%"
+  },
+  "EAT": {
+   "date": "2026-12-02",
+   "time": "10:40",
+   "entry": 213.69,
+   "qty": 96,
+   "stop": 209.35,
+   "target": 222.37,
+   "why": "פריצה מעל טווח הפתיחה $212.65, חזקה מה-S&P ב-3.1%"
   }
  },
  "days": {
@@ -910,7 +921,7 @@
   },
   "2026-12-02": {
    "start_equity": 105651.38,
-   "entries": 7,
+   "entries": 8,
    "symbols": [
     "CACI",
     "LQDA",
@@ -918,7 +929,8 @@
     "GPN",
     "SUPN",
     "DASH",
-    "NBIX"
+    "NBIX",
+    "EAT"
    ],
    "market_runs": [
     "09:30",
@@ -927,22 +939,23 @@
     "10:00",
     "10:10",
     "10:20",
-    "10:30"
+    "10:30",
+    "10:40"
    ],
    "diag": {
-    "runs": 6,
-    "last": "10:30",
-    "spy_chg": -0.0026,
-    "spy_vs_vwap": -0.0027,
+    "runs": 7,
+    "last": "10:40",
+    "spy_chg": -0.0024,
+    "spy_vs_vwap": -0.0022,
     "max_signals": 27,
     "funnel": {
      "liquid": 167,
      "with_data": 167,
-     "breakout": 26,
-     "above_vwap": 26,
-     "stronger": 24,
-     "not_chasing": 24,
-     "signals": 21
+     "breakout": 23,
+     "above_vwap": 22,
+     "stronger": 22,
+     "not_chasing": 22,
+     "signals": 19
     },
     "block": "",
     "first_signal": "10:10"
