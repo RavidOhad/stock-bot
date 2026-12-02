@@ -503,20 +503,15 @@
   },
   {
    "d": "2026-12-02",
-   "eq": 105342.14
+   "eq": 104855.58
   }
  ],
  "last_run": {
-  "at": "2026-12-02T10:10-05:00",
+  "at": "2026-12-02T10:20-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-02 10:10 NY | equity $105,651.38 cash $105,651.38 | open positions 0 | market OPEN",
-   "Funnel: liquid 167, with_data 167, breakout 28, above_vwap 28, stronger 27, not_chasing 27, signals 27",
-   "BUY CACI x31 @~667.81 stop 653.21 target 697.01",
-   "BUY LQDA x339 @~62.21 stop 60.65 target 65.32",
-   "BUY URGN x672 @~31.41 stop 30.92 target 32.39",
-   "BUY GPN x217 @~97.31 stop 96.30 target 99.32",
-   "BUY SUPN x519 @~31.48 stop 30.94 target 32.57"
+   "2026-12-02 10:20 NY | equity $104,848.80 cash $4,953.05 | open positions 5 | market OPEN",
+   "Funnel: liquid 167, with_data 167, breakout 25, above_vwap 24, stronger 23, not_chasing 23, signals 19"
   ]
  },
  "swing_trades": [
@@ -898,22 +893,23 @@
     "09:40",
     "09:50",
     "10:00",
-    "10:10"
+    "10:10",
+    "10:20"
    ],
    "diag": {
-    "runs": 4,
-    "last": "10:10",
-    "spy_chg": 0.0006,
-    "spy_vs_vwap": -0.0,
+    "runs": 5,
+    "last": "10:20",
+    "spy_chg": -0.0011,
+    "spy_vs_vwap": -0.0016,
     "max_signals": 27,
     "funnel": {
      "liquid": 167,
      "with_data": 167,
-     "breakout": 28,
-     "above_vwap": 28,
-     "stronger": 27,
-     "not_chasing": 27,
-     "signals": 27
+     "breakout": 25,
+     "above_vwap": 24,
+     "stronger": 23,
+     "not_chasing": 23,
+     "signals": 19
     },
     "block": "",
     "first_signal": "10:10"
