@@ -611,20 +611,15 @@
   },
   {
    "d": "2026-12-03",
-   "eq": 103518.82
+   "eq": 104500.13
   }
  ],
  "last_run": {
-  "at": "2026-12-03T10:10-05:00",
+  "at": "2026-12-03T10:20-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-03 10:10 NY | equity $103,600.42 cash $103,600.42 | open positions 0 | market OPEN",
-   "Funnel: liquid 167, with_data 167, breakout 29, above_vwap 29, stronger 24, not_chasing 24, signals 24",
-   "BUY RSI x1586 @~13.06 stop 12.73 target 13.71",
-   "BUY BIIB x69 @~296.70 stop 289.28 target 311.54",
-   "BUY SMTC x185 @~111.89 stop 110.44 target 114.79",
-   "BUY ENTG x129 @~160.12 stop 157.86 target 164.64",
-   "BUY MTSI x65 @~243.49 stop 240.93 target 248.62"
+   "2026-12-03 10:20 NY | equity $104,500.13 cash $5,238.39 | open positions 5 | market OPEN",
+   "Funnel: liquid 167, with_data 167, breakout 53, above_vwap 52, stronger 46, not_chasing 46, signals 41"
   ]
  },
  "swing_trades": [
@@ -1079,22 +1074,23 @@
     "09:40",
     "09:50",
     "10:00",
-    "10:10"
+    "10:10",
+    "10:20"
    ],
    "diag": {
-    "runs": 4,
-    "last": "10:10",
-    "spy_chg": -0.0038,
+    "runs": 5,
+    "last": "10:20",
+    "spy_chg": -0.0037,
     "spy_vs_vwap": 0.0017,
-    "max_signals": 24,
+    "max_signals": 41,
     "funnel": {
      "liquid": 167,
      "with_data": 167,
-     "breakout": 29,
-     "above_vwap": 29,
-     "stronger": 24,
-     "not_chasing": 24,
-     "signals": 24
+     "breakout": 53,
+     "above_vwap": 52,
+     "stronger": 46,
+     "not_chasing": 46,
+     "signals": 41
     },
     "block": "",
     "first_signal": "10:10"
