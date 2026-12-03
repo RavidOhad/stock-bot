@@ -611,15 +611,20 @@
   },
   {
    "d": "2026-12-03",
-   "eq": 103600.42
+   "eq": 103518.82
   }
  ],
  "last_run": {
-  "at": "2026-12-03T10:00-05:00",
+  "at": "2026-12-03T10:10-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-03 10:00 NY | equity $103,600.42 cash $103,600.42 | open positions 0 | market OPEN",
-   "Funnel: liquid 167, with_data 167, breakout 0, above_vwap 0, stronger 0, not_chasing 0, signals 0"
+   "2026-12-03 10:10 NY | equity $103,600.42 cash $103,600.42 | open positions 0 | market OPEN",
+   "Funnel: liquid 167, with_data 167, breakout 29, above_vwap 29, stronger 24, not_chasing 24, signals 24",
+   "BUY RSI x1586 @~13.06 stop 12.73 target 13.71",
+   "BUY BIIB x69 @~296.70 stop 289.28 target 311.54",
+   "BUY SMTC x185 @~111.89 stop 110.44 target 114.79",
+   "BUY ENTG x129 @~160.12 stop 157.86 target 164.64",
+   "BUY MTSI x65 @~243.49 stop 240.93 target 248.62"
   ]
  },
  "swing_trades": [
@@ -724,7 +729,53 @@
   }
  ],
  "archived_swing": true,
- "open": {},
+ "open": {
+  "RSI": {
+   "date": "2026-12-03",
+   "time": "10:10",
+   "entry": 13.06,
+   "qty": 1586,
+   "stop": 12.73,
+   "target": 13.71,
+   "why": "פריצה מעל טווח הפתיחה $13.04, חזקה מה-S&P ב-19.7%"
+  },
+  "BIIB": {
+   "date": "2026-12-03",
+   "time": "10:10",
+   "entry": 296.7,
+   "qty": 69,
+   "stop": 289.28,
+   "target": 311.54,
+   "why": "פריצה מעל טווח הפתיחה $296.00, חזקה מה-S&P ב-14.6%"
+  },
+  "SMTC": {
+   "date": "2026-12-03",
+   "time": "10:10",
+   "entry": 111.89,
+   "qty": 185,
+   "stop": 110.44,
+   "target": 114.79,
+   "why": "פריצה מעל טווח הפתיחה $111.41, חזקה מה-S&P ב-5.0%"
+  },
+  "ENTG": {
+   "date": "2026-12-03",
+   "time": "10:10",
+   "entry": 160.12,
+   "qty": 129,
+   "stop": 157.86,
+   "target": 164.64,
+   "why": "פריצה מעל טווח הפתיחה $159.66, חזקה מה-S&P ב-4.6%"
+  },
+  "MTSI": {
+   "date": "2026-12-03",
+   "time": "10:10",
+   "entry": 243.49,
+   "qty": 65,
+   "stop": 240.93,
+   "target": 248.62,
+   "why": "פריצה מעל טווח הפתיחה $242.74, חזקה מה-S&P ב-4.2%"
+  }
+ },
  "days": {
   "2026-11-18": {
    "start_equity": 106531.15,
@@ -1015,30 +1066,38 @@
   },
   "2026-12-03": {
    "start_equity": 103600.42,
-   "entries": 0,
-   "symbols": [],
+   "entries": 5,
+   "symbols": [
+    "RSI",
+    "BIIB",
+    "SMTC",
+    "ENTG",
+    "MTSI"
+   ],
    "market_runs": [
     "09:30",
     "09:40",
     "09:50",
-    "10:00"
+    "10:00",
+    "10:10"
    ],
    "diag": {
-    "runs": 3,
-    "last": "10:00",
-    "spy_chg": -0.0044,
-    "spy_vs_vwap": 0.0014,
-    "max_signals": 0,
+    "runs": 4,
+    "last": "10:10",
+    "spy_chg": -0.0038,
+    "spy_vs_vwap": 0.0017,
+    "max_signals": 24,
     "funnel": {
      "liquid": 167,
      "with_data": 167,
-     "breakout": 0,
-     "above_vwap": 0,
-     "stronger": 0,
-     "not_chasing": 0,
-     "signals": 0
+     "breakout": 29,
+     "above_vwap": 29,
+     "stronger": 24,
+     "not_chasing": 24,
+     "signals": 24
     },
-    "block": ""
+    "block": "",
+    "first_signal": "10:10"
    }
   }
  },
