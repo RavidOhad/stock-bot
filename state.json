@@ -562,6 +562,19 @@
    "pl_pct": 0.0024,
    "why": "פריצה מעל טווח הפתיחה $170.70, חזקה מה-S&P ב-3.9%",
    "exit_reason": "סגירת סוף יום"
+  },
+  {
+   "date": "2026-12-03",
+   "in": "10:10",
+   "symbol": "ENTG",
+   "name": "Entegris",
+   "qty": 129.0,
+   "entry": 160.16,
+   "exit": 164.65,
+   "pl": 579.35,
+   "pl_pct": 0.028,
+   "why": "פריצה מעל טווח הפתיחה $159.66, חזקה מה-S&P ב-4.6%",
+   "exit_reason": "הגיעה ליעד – רווח"
   }
  ],
  "history": [
@@ -611,15 +624,17 @@
   },
   {
    "d": "2026-12-03",
-   "eq": 104899.24
+   "eq": 105381.44
   }
  ],
  "last_run": {
-  "at": "2026-12-03T10:50-05:00",
+  "at": "2026-12-03T11:00-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-03 10:50 NY | equity $104,899.24 cash $5,238.39 | open positions 5 | market OPEN",
-   "Funnel: liquid 167, with_data 167, breakout 57, above_vwap 57, stronger 50, not_chasing 41, signals 38"
+   "2026-12-03 11:00 NY | equity $105,381.41 cash $26,478.38 | open positions 4 | market OPEN",
+   "CLOSED ENTG 129 @ 164.65 (in 160.16) P/L +579.35 | הגיעה ליעד – רווח",
+   "Funnel: liquid 167, with_data 167, breakout 72, above_vwap 71, stronger 59, not_chasing 43, signals 41",
+   "BUY PANW x44 @~468.70 stop 457.01 target 492.07"
   ]
  },
  "swing_trades": [
@@ -752,15 +767,6 @@
    "target": 114.79,
    "why": "פריצה מעל טווח הפתיחה $111.41, חזקה מה-S&P ב-5.0%"
   },
-  "ENTG": {
-   "date": "2026-12-03",
-   "time": "10:10",
-   "entry": 160.12,
-   "qty": 129,
-   "stop": 157.86,
-   "target": 164.64,
-   "why": "פריצה מעל טווח הפתיחה $159.66, חזקה מה-S&P ב-4.6%"
-  },
   "MTSI": {
    "date": "2026-12-03",
    "time": "10:10",
@@ -769,6 +775,15 @@
    "stop": 240.93,
    "target": 248.62,
    "why": "פריצה מעל טווח הפתיחה $242.74, חזקה מה-S&P ב-4.2%"
+  },
+  "PANW": {
+   "date": "2026-12-03",
+   "time": "11:00",
+   "entry": 468.7,
+   "qty": 44,
+   "stop": 457.01,
+   "target": 492.07,
+   "why": "פריצה מעל טווח הפתיחה $468.08, חזקה מה-S&P ב-16.1%"
   }
  },
  "days": {
@@ -1061,13 +1076,14 @@
   },
   "2026-12-03": {
    "start_equity": 103600.42,
-   "entries": 5,
+   "entries": 6,
    "symbols": [
     "RSI",
     "BIIB",
     "SMTC",
     "ENTG",
-    "MTSI"
+    "MTSI",
+    "PANW"
    ],
    "market_runs": [
     "09:30",
@@ -1079,22 +1095,23 @@
     "10:26",
     "10:30",
     "10:40",
-    "10:50"
+    "10:50",
+    "11:00"
    ],
    "diag": {
-    "runs": 9,
-    "last": "10:50",
-    "spy_chg": -0.0043,
-    "spy_vs_vwap": 0.0006,
+    "runs": 10,
+    "last": "11:00",
+    "spy_chg": -0.0028,
+    "spy_vs_vwap": 0.002,
     "max_signals": 44,
     "funnel": {
      "liquid": 167,
      "with_data": 167,
-     "breakout": 57,
-     "above_vwap": 57,
-     "stronger": 50,
-     "not_chasing": 41,
-     "signals": 38
+     "breakout": 72,
+     "above_vwap": 71,
+     "stronger": 59,
+     "not_chasing": 43,
+     "signals": 41
     },
     "block": "",
     "first_signal": "10:10"
