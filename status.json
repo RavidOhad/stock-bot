@@ -1,7 +1,7 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-03T09:30-05:00",
+ "generated_at": "2026-12-03T09:40-05:00",
  "mode": "paper",
  "paused": false,
  "market_open": true,
@@ -643,16 +643,187 @@
    "exit_reason": "מעבר למסחר יומי"
   }
  ],
- "candidates": [],
+ "candidates": [
+  {
+   "symbol": "PANW",
+   "name": "Palo Alto Networks",
+   "group": "US",
+   "price": 463.52,
+   "chg": 0.14569430026200014,
+   "rs": 0.15115552690628964,
+   "or_high": 465.02,
+   "or_low": 445.95,
+   "vwap": 456.31,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "CRWD",
+   "name": "CrowdStrike",
+   "group": "US",
+   "price": 271.56,
+   "chg": 0.13497304300580937,
+   "rs": 0.14043426965009886,
+   "or_high": 273.51,
+   "or_low": 260.12,
+   "vwap": 266.61,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "NET",
+   "name": "Cloudflare",
+   "group": "US",
+   "price": 372.24,
+   "chg": 0.12779494637338673,
+   "rs": 0.13325617301767623,
+   "or_high": 377.79,
+   "or_low": 366.74,
+   "vwap": 372.32,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "RSI",
+   "name": "Rush Street Interactive",
+   "group": "US",
+   "price": 12.19,
+   "chg": 0.11324200913242022,
+   "rs": 0.11870323577670971,
+   "or_high": 12.32,
+   "or_low": 11.98,
+   "vwap": 12.17,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "BIIB",
+   "name": "Biogen",
+   "group": "US",
+   "price": 286.01,
+   "chg": 0.10118199668886918,
+   "rs": 0.10664322333315868,
+   "or_high": 296,
+   "or_low": 276.99,
+   "vwap": 289.09,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "RBRK",
+   "name": "Rubrik",
+   "group": "US",
+   "price": 111.36,
+   "chg": 0.09165768061954704,
+   "rs": 0.09711890726383654,
+   "or_high": 111.75,
+   "or_low": 106.5,
+   "vwap": 110.42,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "LITE",
+   "name": "Lumentum",
+   "group": "US",
+   "price": 619.92,
+   "chg": 0.05587443793432345,
+   "rs": 0.06133566457861295,
+   "or_high": 620.51,
+   "or_low": 594.28,
+   "vwap": 612.6,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "CHKP",
+   "name": "Check Point Software",
+   "group": "IL",
+   "price": 171.02,
+   "chg": 0.04984653161448738,
+   "rs": 0.05530775825877687,
+   "or_high": 171.02,
+   "or_low": 165.88,
+   "vwap": 169.35,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "AKAM",
+   "name": "Akamai",
+   "group": "US",
+   "price": 99.32,
+   "chg": 0.04580393808571115,
+   "rs": 0.051265164730000645,
+   "or_high": 100.46,
+   "or_low": 97.25,
+   "vwap": 99.16,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "MRVL",
+   "name": "Marvell Technology",
+   "group": "US",
+   "price": 160.79,
+   "chg": 0.04483722139190327,
+   "rs": 0.05029844803619277,
+   "or_high": 161.08,
+   "or_low": 155.72,
+   "vwap": 159.02,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "AU",
+   "name": "AngloGold Ashanti",
+   "group": "US",
+   "price": 82.57,
+   "chg": 0.04287969687401327,
+   "rs": 0.04834092351830277,
+   "or_high": 82.83,
+   "or_low": 82.14,
+   "vwap": 82.52,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "MCHP",
+   "name": "Microchip Technology",
+   "group": "US",
+   "price": 64.33,
+   "chg": 0.04068262698155922,
+   "rs": 0.04614385362584872,
+   "or_high": 64.66,
+   "or_low": 62.87,
+   "vwap": 64.1,
+   "breakout": false,
+   "signal": false
+  }
+ ],
  "actions": [],
  "diag": [
   {
    "date": "2026-12-03",
    "entries": 0,
-   "market_runs": 1,
+   "market_runs": 2,
    "first_run": "09:30",
-   "last_run": "09:30",
-   "runs": 0
+   "last_run": "09:40",
+   "runs": 1,
+   "last": "09:40",
+   "spy_chg": -0.0055,
+   "spy_vs_vwap": 0.0011,
+   "max_signals": 0,
+   "funnel": {
+    "liquid": 167,
+    "with_data": 161,
+    "breakout": 0,
+    "above_vwap": 0,
+    "stronger": 0,
+    "not_chasing": 0,
+    "signals": 0
+   },
+   "block": "30 הדקות הראשונות – עדיין לא נכנסים"
   },
   {
    "date": "2026-12-02",
@@ -786,12 +957,12 @@
   "eval_days": 60
  },
  "last_run": {
-  "at": "2026-12-03T09:30-05:00",
+  "at": "2026-12-03T09:40-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-03 09:30 NY | equity $103,600.42 cash $103,600.42 | open positions 0 | market OPEN",
-   "Opening range still forming (1 min since open).",
-   "Daily filter: 167 liquid stocks ≥ $10"
+   "2026-12-03 09:40 NY | equity $103,600.42 cash $103,600.42 | open positions 0 | market OPEN",
+   "Opening range still forming (10 min since open).",
+   "Funnel: liquid 167, with_data 161, breakout 0, above_vwap 0, stronger 0, not_chasing 0, signals 0"
   ]
  }
 }

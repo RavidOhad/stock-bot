@@ -615,12 +615,12 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-03T09:30-05:00",
+  "at": "2026-12-03T09:40-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-03 09:30 NY | equity $103,600.42 cash $103,600.42 | open positions 0 | market OPEN",
-   "Opening range still forming (1 min since open).",
-   "Daily filter: 167 liquid stocks ≥ $10"
+   "2026-12-03 09:40 NY | equity $103,600.42 cash $103,600.42 | open positions 0 | market OPEN",
+   "Opening range still forming (10 min since open).",
+   "Funnel: liquid 167, with_data 161, breakout 0, above_vwap 0, stronger 0, not_chasing 0, signals 0"
   ]
  },
  "swing_trades": [
@@ -1019,8 +1019,26 @@
    "entries": 0,
    "symbols": [],
    "market_runs": [
-    "09:30"
-   ]
+    "09:30",
+    "09:40"
+   ],
+   "diag": {
+    "runs": 1,
+    "last": "09:40",
+    "spy_chg": -0.0055,
+    "spy_vs_vwap": 0.0011,
+    "max_signals": 0,
+    "funnel": {
+     "liquid": 167,
+     "with_data": 161,
+     "breakout": 0,
+     "above_vwap": 0,
+     "stronger": 0,
+     "not_chasing": 0,
+     "signals": 0
+    },
+    "block": "30 הדקות הראשונות – עדיין לא נכנסים"
+   }
   }
  },
  "daytrade_since": "2026-11-18",
