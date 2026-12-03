@@ -608,17 +608,18 @@
   {
    "d": "2026-12-02",
    "eq": 103603.75
+  },
+  {
+   "d": "2026-12-03",
+   "eq": 103600.42
   }
  ],
  "last_run": {
-  "at": "2026-12-02T15:50-05:00",
+  "at": "2026-12-03T08:00-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-02 15:50 NY | equity $103,603.75 cash $103,603.75 | open positions 0 | market OPEN",
-   "CLOSED CACI 31 @ 676.16 (in 674.00) P/L +66.96 | סגירת סוף יום",
-   "CLOSED DASH 118 @ 175.47 (in 176.21) P/L -87.32 | סגירת סוף יום",
-   "CLOSED NBIX 118 @ 173.67 (in 173.26) P/L +48.38 | סגירת סוף יום",
-   "End of day – already flat."
+   "2026-12-03 08:00 NY | equity $103,600.42 cash $103,600.42 | open positions 0 | market closed",
+   "Market closed – snapshot only."
   ]
  },
  "swing_trades": [
@@ -1011,6 +1012,11 @@
     "block": "שעה וחצי אחרונה – בלי כניסות חדשות",
     "first_signal": "10:10"
    }
+  },
+  "2026-12-03": {
+   "start_equity": 103600.42,
+   "entries": 0,
+   "symbols": []
   }
  },
  "daytrade_since": "2026-11-18",

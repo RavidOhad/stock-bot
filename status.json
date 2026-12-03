@@ -1,15 +1,15 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-02T15:50-05:00",
+ "generated_at": "2026-12-03T08:00-05:00",
  "mode": "paper",
  "paused": false,
- "market_open": true,
+ "market_open": false,
  "next_open": "2026-12-03T09:30:00-05:00",
  "account": {
-  "equity": 103603.75,
-  "cash": 103603.75,
-  "last_equity": 105651.38
+  "equity": 103600.42,
+  "cash": 103600.42,
+  "last_equity": 103600.42
  },
  "start": {
   "date": "2026-11-18",
@@ -17,8 +17,8 @@
  },
  "eval_date": "2027-01-17",
  "perf": {
-  "total": -0.02586553086949539,
-  "day": -0.0193810057189977
+  "total": -0.025896841201237364,
+  "day": 0.0
  },
  "stats": {
   "trades": 23,
@@ -27,9 +27,9 @@
   "realized": -2728.55,
   "avg_win": 225.39,
   "avg_loss": -302.11,
-  "today_realized": -2047.63,
-  "today_trades": 8,
-  "today_entries": 8
+  "today_realized": 0,
+  "today_trades": 0,
+  "today_entries": 0
  },
  "positions": [],
  "history": [
@@ -76,6 +76,10 @@
   {
    "d": "2026-12-02",
    "eq": 103603.75
+  },
+  {
+   "d": "2026-12-03",
+   "eq": 103600.42
   }
  ],
  "trades": [
@@ -640,12 +644,16 @@
   }
  ],
  "candidates": [],
- "actions": [
-  "רווח CACI: $67 (סגירת סוף יום)",
-  "הפסד DASH: $-87 (סגירת סוף יום)",
-  "רווח NBIX: $48 (סגירת סוף יום)"
- ],
+ "actions": [],
  "diag": [
+  {
+   "date": "2026-12-03",
+   "entries": 0,
+   "market_runs": 0,
+   "first_run": "",
+   "last_run": "",
+   "runs": 0
+  },
   {
    "date": "2026-12-02",
    "entries": 8,
@@ -753,14 +761,6 @@
    "first_run": "",
    "last_run": "",
    "runs": 0
-  },
-  {
-   "date": "2026-11-24",
-   "entries": 0,
-   "market_runs": 0,
-   "first_run": "",
-   "last_run": "",
-   "runs": 0
   }
  ],
  "rules": {
@@ -786,14 +786,11 @@
   "eval_days": 60
  },
  "last_run": {
-  "at": "2026-12-02T15:50-05:00",
+  "at": "2026-12-03T08:00-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-02 15:50 NY | equity $103,603.75 cash $103,603.75 | open positions 0 | market OPEN",
-   "CLOSED CACI 31 @ 676.16 (in 674.00) P/L +66.96 | סגירת סוף יום",
-   "CLOSED DASH 118 @ 175.47 (in 176.21) P/L -87.32 | סגירת סוף יום",
-   "CLOSED NBIX 118 @ 173.67 (in 173.26) P/L +48.38 | סגירת סוף יום",
-   "End of day – already flat."
+   "2026-12-03 08:00 NY | equity $103,600.42 cash $103,600.42 | open positions 0 | market closed",
+   "Market closed – snapshot only."
   ]
  }
 }
