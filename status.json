@@ -1,14 +1,14 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-03T15:40-05:00",
+ "generated_at": "2026-12-03T15:50-05:00",
  "mode": "paper",
  "paused": false,
  "market_open": true,
  "next_open": "2026-12-04T09:30:00-05:00",
  "account": {
-  "equity": 105186.95,
-  "cash": 5623.35,
+  "equity": 105110.69,
+  "cash": 105110.69,
   "last_equity": 103600.42
  },
  "start": {
@@ -17,97 +17,21 @@
  },
  "eval_date": "2027-01-17",
  "perf": {
-  "total": -0.010979489664158626,
-  "day": 0.015313934055479761
+  "total": -0.01169652446855407,
+  "day": 0.014577836653558052
  },
  "stats": {
-  "trades": 25,
-  "wins": 10,
+  "trades": 30,
+  "wins": 12,
   "win_rate": 0.4,
-  "realized": -1790.4,
-  "avg_win": 274.13,
-  "avg_loss": -302.11,
-  "today_realized": 938.15,
-  "today_trades": 2,
+  "realized": -1218.28,
+  "avg_win": 306.35,
+  "avg_loss": -271.92,
+  "today_realized": 1510.27,
+  "today_trades": 7,
   "today_entries": 7
  },
- "positions": [
-  {
-   "symbol": "BIIB",
-   "name": "Biogen",
-   "group": "US",
-   "qty": 69.0,
-   "avg": 296.99,
-   "price": 306.045,
-   "value": 21117.105,
-   "pl": 624.795,
-   "pl_pct": 0.03049,
-   "stop": 289.28,
-   "target": 311.54,
-   "since": "10:10",
-   "why": "פריצה מעל טווח הפתיחה $296.00, חזקה מה-S&P ב-14.6%"
-  },
-  {
-   "symbol": "NET",
-   "name": "Cloudflare",
-   "group": "US",
-   "qty": 43.0,
-   "avg": 382.058605,
-   "price": 378.63,
-   "value": 16281.09,
-   "pl": -147.430015,
-   "pl_pct": -0.00897,
-   "stop": 372.73,
-   "target": 401.4,
-   "since": "11:10",
-   "why": "פריצה מעל טווח הפתיחה $377.79, חזקה מה-S&P ב-15.8%"
-  },
-  {
-   "symbol": "PANW",
-   "name": "Palo Alto Networks",
-   "group": "US",
-   "qty": 44.0,
-   "avg": 468.34,
-   "price": 463.8475,
-   "value": 20409.29,
-   "pl": -197.67,
-   "pl_pct": -0.00959,
-   "stop": 457.01,
-   "target": 492.07,
-   "since": "11:00",
-   "why": "פריצה מעל טווח הפתיחה $468.08, חזקה מה-S&P ב-16.1%"
-  },
-  {
-   "symbol": "RSI",
-   "name": "Rush Street Interactive",
-   "group": "US",
-   "qty": 1586.0,
-   "avg": 13.03,
-   "price": 13.035,
-   "value": 20673.51,
-   "pl": 7.93,
-   "pl_pct": 0.00038,
-   "stop": 12.73,
-   "target": 13.71,
-   "since": "10:10",
-   "why": "פריצה מעל טווח הפתיחה $13.04, חזקה מה-S&P ב-19.7%"
-  },
-  {
-   "symbol": "SMTC",
-   "name": "Semtech",
-   "group": "US",
-   "qty": 185.0,
-   "avg": 112.01,
-   "price": 113.96,
-   "value": 21082.6,
-   "pl": 360.75,
-   "pl_pct": 0.01741,
-   "stop": 110.44,
-   "target": 114.79,
-   "since": "10:10",
-   "why": "פריצה מעל טווח הפתיחה $111.41, חזקה מה-S&P ב-5.0%"
-  }
- ],
+ "positions": [],
  "history": [
   {
    "d": "2026-11-18",
@@ -155,10 +79,75 @@
   },
   {
    "d": "2026-12-03",
-   "eq": 105186.95
+   "eq": 105110.69
   }
  ],
  "trades": [
+  {
+   "date": "2026-12-03",
+   "in": "11:10",
+   "symbol": "NET",
+   "name": "Cloudflare",
+   "qty": 43.0,
+   "entry": 382.06,
+   "exit": 378.42,
+   "pl": -156.45,
+   "pl_pct": -0.0095,
+   "why": "פריצה מעל טווח הפתיחה $377.79, חזקה מה-S&P ב-15.8%",
+   "exit_reason": "סגירת סוף יום"
+  },
+  {
+   "date": "2026-12-03",
+   "in": "11:00",
+   "symbol": "PANW",
+   "name": "Palo Alto Networks",
+   "qty": 44.0,
+   "entry": 468.34,
+   "exit": 463.65,
+   "pl": -206.36,
+   "pl_pct": -0.01,
+   "why": "פריצה מעל טווח הפתיחה $468.08, חזקה מה-S&P ב-16.1%",
+   "exit_reason": "סגירת סוף יום"
+  },
+  {
+   "date": "2026-12-03",
+   "in": "10:10",
+   "symbol": "SMTC",
+   "name": "Semtech",
+   "qty": 185.0,
+   "entry": 112.01,
+   "exit": 113.83,
+   "pl": 336.7,
+   "pl_pct": 0.0162,
+   "why": "פריצה מעל טווח הפתיחה $111.41, חזקה מה-S&P ב-5.0%",
+   "exit_reason": "סגירת סוף יום"
+  },
+  {
+   "date": "2026-12-03",
+   "in": "10:10",
+   "symbol": "BIIB",
+   "name": "Biogen",
+   "qty": 69.0,
+   "entry": 296.99,
+   "exit": 305.66,
+   "pl": 598.23,
+   "pl_pct": 0.0292,
+   "why": "פריצה מעל טווח הפתיחה $296.00, חזקה מה-S&P ב-14.6%",
+   "exit_reason": "סגירת סוף יום"
+  },
+  {
+   "date": "2026-12-03",
+   "in": "10:10",
+   "symbol": "RSI",
+   "name": "Rush Street Interactive",
+   "qty": 1586.0,
+   "entry": 13.03,
+   "exit": 13.03,
+   "pl": -0.0,
+   "pl_pct": -0.0,
+   "why": "פריצה מעל טווח הפתיחה $13.04, חזקה מה-S&P ב-19.7%",
+   "exit_reason": "סגירת סוף יום"
+  },
   {
    "date": "2026-12-03",
    "in": "10:10",
@@ -747,19 +736,19 @@
  ],
  "candidates": [],
  "actions": [
-  "מכירה BIIB – סגירת סוף יום",
-  "מכירה NET – סגירת סוף יום",
-  "מכירה PANW – סגירת סוף יום",
-  "מכירה RSI – סגירת סוף יום",
-  "מכירה SMTC – סגירת סוף יום"
+  "הפסד RSI: $-0 (סגירת סוף יום)",
+  "רווח BIIB: $598 (סגירת סוף יום)",
+  "רווח SMTC: $337 (סגירת סוף יום)",
+  "הפסד PANW: $-206 (סגירת סוף יום)",
+  "הפסד NET: $-156 (סגירת סוף יום)"
  ],
  "diag": [
   {
    "date": "2026-12-03",
    "entries": 7,
-   "market_runs": 39,
+   "market_runs": 40,
    "first_run": "09:30",
-   "last_run": "15:40",
+   "last_run": "15:50",
    "runs": 37,
    "last": "15:30",
    "spy_chg": -0.0005,
@@ -909,15 +898,16 @@
   "eval_days": 60
  },
  "last_run": {
-  "at": "2026-12-03T15:40-05:00",
+  "at": "2026-12-03T15:50-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-03 15:40 NY | equity $105,186.95 cash $5,623.35 | open positions 5 | market OPEN",
-   "CLOSE BIIB | סגירת סוף יום",
-   "CLOSE NET | סגירת סוף יום",
-   "CLOSE PANW | סגירת סוף יום",
-   "CLOSE RSI | סגירת סוף יום",
-   "CLOSE SMTC | סגירת סוף יום"
+   "2026-12-03 15:50 NY | equity $105,110.69 cash $105,110.69 | open positions 0 | market OPEN",
+   "CLOSED RSI 1586 @ 13.03 (in 13.03) P/L -0.00 | סגירת סוף יום",
+   "CLOSED BIIB 69 @ 305.66 (in 296.99) P/L +598.23 | סגירת סוף יום",
+   "CLOSED SMTC 185 @ 113.83 (in 112.01) P/L +336.70 | סגירת סוף יום",
+   "CLOSED PANW 44 @ 463.65 (in 468.34) P/L -206.36 | סגירת סוף יום",
+   "CLOSED NET 43 @ 378.42 (in 382.06) P/L -156.45 | סגירת סוף יום",
+   "End of day – already flat."
   ]
  }
 }
