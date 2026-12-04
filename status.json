@@ -1,7 +1,7 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-04T09:30-05:00",
+ "generated_at": "2026-12-04T09:40-05:00",
  "mode": "paper",
  "paused": false,
  "market_open": true,
@@ -738,16 +738,187 @@
    "exit_reason": "מעבר למסחר יומי"
   }
  ],
- "candidates": [],
+ "candidates": [
+  {
+   "symbol": "AKAM",
+   "name": "Akamai",
+   "group": "US",
+   "price": 107.1,
+   "chg": 0.0555884092253105,
+   "rs": 0.06252994069223339,
+   "or_high": 108.01,
+   "or_low": 104.94,
+   "vwap": 106.35,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "MNDY",
+   "name": "monday.com",
+   "group": "IL",
+   "price": 72.93,
+   "chg": 0.03785399174612225,
+   "rs": 0.04479552321304514,
+   "or_high": 72.98,
+   "or_low": 70.89,
+   "vwap": 72.47,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "KVYO",
+   "name": "Klaviyo",
+   "group": "US",
+   "price": 24.3,
+   "chg": 0.03513628620102205,
+   "rs": 0.04207781766794494,
+   "or_high": 24.77,
+   "or_low": 24.13,
+   "vwap": 24.49,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "CRM",
+   "name": "Salesforce",
+   "group": "US",
+   "price": 189.15,
+   "chg": 0.034397900032811846,
+   "rs": 0.041339431499734736,
+   "or_high": 189.84,
+   "or_low": 181.55,
+   "vwap": 187.95,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "META",
+   "name": "Meta Platforms",
+   "group": "US",
+   "price": 646.1,
+   "chg": 0.029805546700669483,
+   "rs": 0.03674707816759237,
+   "or_high": 651.27,
+   "or_low": 630.88,
+   "vwap": 645.56,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "FOXA",
+   "name": "Fox Corporation",
+   "group": "US",
+   "price": 68.87,
+   "chg": 0.025919856993892543,
+   "rs": 0.03286138846081543,
+   "or_high": 69.03,
+   "or_low": 68.6,
+   "vwap": 68.87,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "MHK",
+   "name": "Mohawk Industries",
+   "group": "US",
+   "price": 153.57,
+   "chg": 0.024994994326903663,
+   "rs": 0.03193652579382655,
+   "or_high": 153.57,
+   "or_low": 152.19,
+   "vwap": 153.12,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "CLBT",
+   "name": "Cellebrite",
+   "group": "IL",
+   "price": 12.04,
+   "chg": 0.022949426264343264,
+   "rs": 0.029890957731266155,
+   "or_high": 12.15,
+   "or_low": 11.78,
+   "vwap": 12.03,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "ISRG",
+   "name": "Intuitive Surgical",
+   "group": "US",
+   "price": 428.21,
+   "chg": 0.022236810694676423,
+   "rs": 0.029178342161599313,
+   "or_high": 428.68,
+   "or_low": 418.81,
+   "vwap": 425.48,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "IONS",
+   "name": "Ionis Pharmaceuticals",
+   "group": "US",
+   "price": 30.8,
+   "chg": 0.021897810218978186,
+   "rs": 0.028839341685901076,
+   "or_high": 30.91,
+   "or_low": 30.57,
+   "vwap": 30.76,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "LLY",
+   "name": "Eli Lilly",
+   "group": "US",
+   "price": 1420.72,
+   "chg": 0.021424668564691052,
+   "rs": 0.028366200031613942,
+   "or_high": 1426.47,
+   "or_low": 1412.02,
+   "vwap": 1420.06,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "BALL",
+   "name": "Ball Corporation",
+   "group": "US",
+   "price": 67.85,
+   "chg": 0.021068472535741067,
+   "rs": 0.028010004002663957,
+   "or_high": 67.86,
+   "or_low": 67.5,
+   "vwap": 67.73,
+   "breakout": false,
+   "signal": false
+  }
+ ],
  "actions": [],
  "diag": [
   {
    "date": "2026-12-04",
    "entries": 0,
-   "market_runs": 1,
+   "market_runs": 2,
    "first_run": "09:30",
-   "last_run": "09:30",
-   "runs": 0
+   "last_run": "09:40",
+   "runs": 1,
+   "last": "09:40",
+   "spy_chg": -0.0069,
+   "spy_vs_vwap": -0.0012,
+   "max_signals": 0,
+   "funnel": {
+    "liquid": 167,
+    "with_data": 158,
+    "breakout": 0,
+    "above_vwap": 0,
+    "stronger": 0,
+    "not_chasing": 0,
+    "signals": 0
+   },
+   "block": "30 הדקות הראשונות – עדיין לא נכנסים"
   },
   {
    "date": "2026-12-03",
@@ -896,12 +1067,12 @@
   "eval_days": 60
  },
  "last_run": {
-  "at": "2026-12-04T09:30-05:00",
+  "at": "2026-12-04T09:40-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-04 09:30 NY | equity $105,115.96 cash $105,115.96 | open positions 0 | market OPEN",
-   "Opening range still forming (0 min since open).",
-   "Daily filter: 167 liquid stocks ≥ $10"
+   "2026-12-04 09:40 NY | equity $105,115.96 cash $105,115.96 | open positions 0 | market OPEN",
+   "Opening range still forming (11 min since open).",
+   "Funnel: liquid 167, with_data 158, breakout 0, above_vwap 0, stronger 0, not_chasing 0, signals 0"
   ]
  }
 }
