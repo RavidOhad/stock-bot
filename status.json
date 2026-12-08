@@ -1,10 +1,10 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-08T15:50-05:00",
+ "generated_at": "2026-12-08T18:51-05:00",
  "mode": "paper",
  "paused": false,
- "market_open": true,
+ "market_open": false,
  "next_open": "2026-12-09T09:30:00-05:00",
  "account": {
   "equity": 103770.3,
@@ -851,13 +851,7 @@
   }
  ],
  "candidates": [],
- "actions": [
-  "הפסד CHKP: $-286 (סגירת סוף יום)",
-  "רווח HLT: $16 (סגירת סוף יום)",
-  "רווח CACI: $123 (סגירת סוף יום)",
-  "הפסד RBRK: $-4 (סגירת סוף יום)",
-  "הפסד ZM: $-56 (סגירת סוף יום)"
- ],
+ "actions": [],
  "diag": [
   {
    "date": "2026-12-08",
@@ -1044,16 +1038,11 @@
   "eval_days": 60
  },
  "last_run": {
-  "at": "2026-12-08T15:50-05:00",
+  "at": "2026-12-08T18:51-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-08 15:50 NY | equity $103,770.30 cash $103,770.30 | open positions 0 | market OPEN",
-   "CLOSED CHKP 114 @ 181.49 (in 184.00) P/L -286.14 | סגירת סוף יום",
-   "CLOSED HLT 56 @ 375.02 (in 374.73) P/L +16.24 | סגירת סוף יום",
-   "CLOSED CACI 28 @ 732.98 (in 728.59) P/L +122.92 | סגירת סוף יום",
-   "CLOSED RBRK 133 @ 119.42 (in 119.45) P/L -3.99 | סגירת סוף יום",
-   "CLOSED ZM 216 @ 94.65 (in 94.91) P/L -56.16 | סגירת סוף יום",
-   "End of day – already flat."
+   "2026-12-08 18:51 NY | equity $103,770.30 cash $103,770.30 | open positions 0 | market closed",
+   "Market closed – snapshot only."
   ]
  }
 }
