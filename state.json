@@ -679,6 +679,19 @@
    "pl_pct": -0.0281,
    "why": "פריצה מעל טווח הפתיחה $405.74, חזקה מה-S&P ב-5.1%",
    "exit_reason": "סטופ-לוס"
+  },
+  {
+   "date": "2026-12-08",
+   "in": "10:10",
+   "symbol": "CNM",
+   "name": "Core & Main",
+   "qty": 527.0,
+   "entry": 39.98,
+   "exit": 38.9,
+   "pl": -569.16,
+   "pl_pct": -0.027,
+   "why": "פריצה מעל טווח הפתיחה $39.76, חזקה מה-S&P ב-2.8%",
+   "exit_reason": "סטופ-לוס"
   }
  ],
  "history": [
@@ -740,15 +753,17 @@
   },
   {
    "d": "2026-12-08",
-   "eq": 104083.53
+   "eq": 103790.04
   }
  ],
  "last_run": {
-  "at": "2026-12-08T13:40-05:00",
+  "at": "2026-12-08T13:50-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-08 13:40 NY | equity $104,083.81 cash $5,228.88 | open positions 5 | market OPEN",
-   "Funnel: liquid 167, with_data 167, breakout 32, above_vwap 30, stronger 23, not_chasing 18, signals 15"
+   "2026-12-08 13:50 NY | equity $103,790.04 cash $25,729.18 | open positions 4 | market OPEN",
+   "CLOSED CNM 527 @ 38.90 (in 39.98) P/L -569.16 | סטופ-לוס",
+   "Funnel: liquid 167, with_data 167, breakout 31, above_vwap 30, stronger 24, not_chasing 20, signals 16",
+   "BUY ZM x216 @~94.83 stop 92.46 target 99.57"
   ]
  },
  "swing_trades": [
@@ -863,15 +878,6 @@
    "target": 189.82,
    "why": "פריצה מעל טווח הפתיחה $182.96, חזקה מה-S&P ב-3.0%"
   },
-  "CNM": {
-   "date": "2026-12-08",
-   "time": "10:10",
-   "entry": 39.85,
-   "qty": 527,
-   "stop": 38.95,
-   "target": 41.66,
-   "why": "פריצה מעל טווח הפתיחה $39.76, חזקה מה-S&P ב-2.8%"
-  },
   "HLT": {
    "date": "2026-12-08",
    "time": "10:10",
@@ -898,6 +904,15 @@
    "stop": 116.42,
    "target": 125.37,
    "why": "פריצה מעל טווח הפתיחה $118.81, חזקה מה-S&P ב-7.8%"
+  },
+  "ZM": {
+   "date": "2026-12-08",
+   "time": "13:50",
+   "entry": 94.83,
+   "qty": 216,
+   "stop": 92.46,
+   "target": 99.57,
+   "why": "פריצה מעל טווח הפתיחה $94.30, חזקה מה-S&P ב-6.3%"
   }
  },
  "days": {
@@ -1390,7 +1405,7 @@
   },
   "2026-12-08": {
    "start_equity": 105115.96,
-   "entries": 7,
+   "entries": 8,
    "symbols": [
     "CHKP",
     "CNM",
@@ -1398,7 +1413,8 @@
     "CACI",
     "DLR",
     "APP",
-    "RBRK"
+    "RBRK",
+    "ZM"
    ],
    "market_runs": [
     "09:30",
@@ -1426,22 +1442,23 @@
     "13:10",
     "13:20",
     "13:30",
-    "13:40"
+    "13:40",
+    "13:50"
    ],
    "diag": {
-    "runs": 25,
-    "last": "13:40",
-    "spy_chg": 0.0033,
-    "spy_vs_vwap": 0.0017,
+    "runs": 26,
+    "last": "13:50",
+    "spy_chg": 0.0037,
+    "spy_vs_vwap": 0.0021,
     "max_signals": 21,
     "funnel": {
      "liquid": 167,
      "with_data": 167,
-     "breakout": 32,
+     "breakout": 31,
      "above_vwap": 30,
-     "stronger": 23,
-     "not_chasing": 18,
-     "signals": 15
+     "stronger": 24,
+     "not_chasing": 20,
+     "signals": 16
     },
     "block": "",
     "first_signal": "10:10"
