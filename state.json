@@ -653,6 +653,19 @@
    "pl_pct": -0.0095,
    "why": "פריצה מעל טווח הפתיחה $377.79, חזקה מה-S&P ב-15.8%",
    "exit_reason": "סגירת סוף יום"
+  },
+  {
+   "date": "2026-12-08",
+   "in": "10:10",
+   "symbol": "DLR",
+   "name": "Digital Realty",
+   "qty": 99.0,
+   "entry": 167.48,
+   "exit": 166.26,
+   "pl": -120.31,
+   "pl_pct": -0.0073,
+   "why": "פריצה מעל טווח הפתיחה $166.99, חזקה מה-S&P ב-0.5%",
+   "exit_reason": "סטופ-לוס"
   }
  ],
  "history": [
@@ -714,15 +727,17 @@
   },
   {
    "d": "2026-12-08",
-   "eq": 104809.67
+   "eq": 105058.33
   }
  ],
  "last_run": {
-  "at": "2026-12-08T11:00-05:00",
+  "at": "2026-12-08T11:10-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-08 11:00 NY | equity $104,809.67 cash $5,105.05 | open positions 5 | market OPEN",
-   "Funnel: liquid 167, with_data 167, breakout 18, above_vwap 17, stronger 14, not_chasing 14, signals 10"
+   "2026-12-08 11:10 NY | equity $105,058.33 cash $21,564.79 | open positions 4 | market OPEN",
+   "CLOSED DLR 99 @ 166.26 (in 167.48) P/L -120.31 | סטופ-לוס",
+   "Funnel: liquid 167, with_data 167, breakout 19, above_vwap 18, stronger 18, not_chasing 18, signals 15",
+   "BUY APP x39 @~408.46 stop 398.25 target 428.88"
   ]
  },
  "swing_trades": [
@@ -864,14 +879,14 @@
    "target": 744.05,
    "why": "פריצה מעל טווח הפתיחה $723.62, חזקה מה-S&P ב-0.8%"
   },
-  "DLR": {
+  "APP": {
    "date": "2026-12-08",
-   "time": "10:10",
-   "entry": 167.64,
-   "qty": 99,
-   "stop": 166.44,
-   "target": 170.03,
-   "why": "פריצה מעל טווח הפתיחה $166.99, חזקה מה-S&P ב-0.5%"
+   "time": "11:10",
+   "entry": 408.46,
+   "qty": 39,
+   "stop": 398.25,
+   "target": 428.88,
+   "why": "פריצה מעל טווח הפתיחה $405.74, חזקה מה-S&P ב-5.1%"
   }
  },
  "days": {
@@ -1364,13 +1379,14 @@
   },
   "2026-12-08": {
    "start_equity": 105115.96,
-   "entries": 5,
+   "entries": 6,
    "symbols": [
     "CHKP",
     "CNM",
     "HLT",
     "CACI",
-    "DLR"
+    "DLR",
+    "APP"
    ],
    "market_runs": [
     "09:30",
@@ -1382,22 +1398,23 @@
     "10:30",
     "10:40",
     "10:50",
-    "11:00"
+    "11:00",
+    "11:10"
    ],
    "diag": {
-    "runs": 9,
-    "last": "11:00",
-    "spy_chg": -0.0015,
-    "spy_vs_vwap": -0.0035,
-    "max_signals": 13,
+    "runs": 10,
+    "last": "11:10",
+    "spy_chg": -0.0009,
+    "spy_vs_vwap": -0.0026,
+    "max_signals": 15,
     "funnel": {
      "liquid": 167,
      "with_data": 167,
-     "breakout": 18,
-     "above_vwap": 17,
-     "stronger": 14,
-     "not_chasing": 14,
-     "signals": 10
+     "breakout": 19,
+     "above_vwap": 18,
+     "stronger": 18,
+     "not_chasing": 18,
+     "signals": 15
     },
     "block": "",
     "first_signal": "10:10"
