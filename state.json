@@ -718,11 +718,16 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-08T10:00-05:00",
+  "at": "2026-12-08T10:10-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-08 10:00 NY | equity $105,115.96 cash $105,115.96 | open positions 0 | market OPEN",
-   "Funnel: liquid 167, with_data 167, breakout 0, above_vwap 0, stronger 0, not_chasing 0, signals 0"
+   "2026-12-08 10:10 NY | equity $105,115.96 cash $105,115.96 | open positions 0 | market OPEN",
+   "Funnel: liquid 167, with_data 167, breakout 17, above_vwap 17, stronger 9, not_chasing 9, signals 9",
+   "BUY CHKP x114 @~183.74 stop 180.70 target 189.82",
+   "BUY CNM x527 @~39.85 stop 38.95 target 41.66",
+   "BUY HLT x56 @~374.62 stop 372.13 target 379.59",
+   "BUY CACI x28 @~726.18 stop 717.24 target 744.05",
+   "BUY DLR x99 @~167.64 stop 166.44 target 170.03"
   ]
  },
  "swing_trades": [
@@ -827,7 +832,53 @@
   }
  ],
  "archived_swing": true,
- "open": {},
+ "open": {
+  "CHKP": {
+   "date": "2026-12-08",
+   "time": "10:10",
+   "entry": 183.74,
+   "qty": 114,
+   "stop": 180.7,
+   "target": 189.82,
+   "why": "פריצה מעל טווח הפתיחה $182.96, חזקה מה-S&P ב-3.0%"
+  },
+  "CNM": {
+   "date": "2026-12-08",
+   "time": "10:10",
+   "entry": 39.85,
+   "qty": 527,
+   "stop": 38.95,
+   "target": 41.66,
+   "why": "פריצה מעל טווח הפתיחה $39.76, חזקה מה-S&P ב-2.8%"
+  },
+  "HLT": {
+   "date": "2026-12-08",
+   "time": "10:10",
+   "entry": 374.62,
+   "qty": 56,
+   "stop": 372.13,
+   "target": 379.59,
+   "why": "פריצה מעל טווח הפתיחה $372.98, חזקה מה-S&P ב-1.0%"
+  },
+  "CACI": {
+   "date": "2026-12-08",
+   "time": "10:10",
+   "entry": 726.18,
+   "qty": 28,
+   "stop": 717.24,
+   "target": 744.05,
+   "why": "פריצה מעל טווח הפתיחה $723.62, חזקה מה-S&P ב-0.8%"
+  },
+  "DLR": {
+   "date": "2026-12-08",
+   "time": "10:10",
+   "entry": 167.64,
+   "qty": 99,
+   "stop": 166.44,
+   "target": 170.03,
+   "why": "פריצה מעל טווח הפתיחה $166.99, חזקה מה-S&P ב-0.5%"
+  }
+ },
  "days": {
   "2026-11-18": {
    "start_equity": 106531.15,
@@ -1318,30 +1369,38 @@
   },
   "2026-12-08": {
    "start_equity": 105115.96,
-   "entries": 0,
-   "symbols": [],
+   "entries": 5,
+   "symbols": [
+    "CHKP",
+    "CNM",
+    "HLT",
+    "CACI",
+    "DLR"
+   ],
    "market_runs": [
     "09:30",
     "09:40",
     "09:50",
-    "10:00"
+    "10:00",
+    "10:10"
    ],
    "diag": {
-    "runs": 3,
-    "last": "10:00",
+    "runs": 4,
+    "last": "10:10",
     "spy_chg": 0.0026,
-    "spy_vs_vwap": -0.0016,
-    "max_signals": 0,
+    "spy_vs_vwap": -0.0011,
+    "max_signals": 9,
     "funnel": {
      "liquid": 167,
      "with_data": 167,
-     "breakout": 0,
-     "above_vwap": 0,
-     "stronger": 0,
-     "not_chasing": 0,
-     "signals": 0
+     "breakout": 17,
+     "above_vwap": 17,
+     "stronger": 9,
+     "not_chasing": 9,
+     "signals": 9
     },
-    "block": ""
+    "block": "",
+    "first_signal": "10:10"
    }
   }
  },
