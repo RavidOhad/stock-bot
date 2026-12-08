@@ -666,6 +666,19 @@
    "pl_pct": -0.0073,
    "why": "פריצה מעל טווח הפתיחה $166.99, חזקה מה-S&P ב-0.5%",
    "exit_reason": "סטופ-לוס"
+  },
+  {
+   "date": "2026-12-08",
+   "in": "11:10",
+   "symbol": "APP",
+   "name": "AppLovin",
+   "qty": 39.0,
+   "entry": 409.15,
+   "exit": 397.64,
+   "pl": -449.06,
+   "pl_pct": -0.0281,
+   "why": "פריצה מעל טווח הפתיחה $405.74, חזקה מה-S&P ב-5.1%",
+   "exit_reason": "סטופ-לוס"
   }
  ],
  "history": [
@@ -727,15 +740,17 @@
   },
   {
    "d": "2026-12-08",
-   "eq": 104573.29
+   "eq": 104107.86
   }
  ],
  "last_run": {
-  "at": "2026-12-08T13:10-05:00",
+  "at": "2026-12-08T13:20-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-08 13:10 NY | equity $104,573.29 cash $5,607.89 | open positions 5 | market OPEN",
-   "Funnel: liquid 167, with_data 167, breakout 28, above_vwap 28, stronger 24, not_chasing 20, signals 17"
+   "2026-12-08 13:20 NY | equity $104,107.86 cash $21,115.73 | open positions 4 | market OPEN",
+   "CLOSED APP 39 @ 397.64 (in 409.15) P/L -449.06 | סטופ-לוס",
+   "Funnel: liquid 167, with_data 167, breakout 31, above_vwap 30, stronger 23, not_chasing 19, signals 16",
+   "BUY RBRK x133 @~119.40 stop 116.42 target 125.37"
   ]
  },
  "swing_trades": [
@@ -877,14 +892,14 @@
    "target": 744.05,
    "why": "פריצה מעל טווח הפתיחה $723.62, חזקה מה-S&P ב-0.8%"
   },
-  "APP": {
+  "RBRK": {
    "date": "2026-12-08",
-   "time": "11:10",
-   "entry": 408.46,
-   "qty": 39,
-   "stop": 398.25,
-   "target": 428.88,
-   "why": "פריצה מעל טווח הפתיחה $405.74, חזקה מה-S&P ב-5.1%"
+   "time": "13:20",
+   "entry": 119.4,
+   "qty": 133,
+   "stop": 116.42,
+   "target": 125.37,
+   "why": "פריצה מעל טווח הפתיחה $118.81, חזקה מה-S&P ב-7.8%"
   }
  },
  "days": {
@@ -1377,14 +1392,15 @@
   },
   "2026-12-08": {
    "start_equity": 105115.96,
-   "entries": 6,
+   "entries": 7,
    "symbols": [
     "CHKP",
     "CNM",
     "HLT",
     "CACI",
     "DLR",
-    "APP"
+    "APP",
+    "RBRK"
    ],
    "market_runs": [
     "09:30",
@@ -1409,22 +1425,23 @@
     "12:40",
     "12:50",
     "13:00",
-    "13:10"
+    "13:10",
+    "13:20"
    ],
    "diag": {
-    "runs": 22,
-    "last": "13:10",
-    "spy_chg": 0.0033,
-    "spy_vs_vwap": 0.0018,
+    "runs": 23,
+    "last": "13:20",
+    "spy_chg": 0.0036,
+    "spy_vs_vwap": 0.0021,
     "max_signals": 21,
     "funnel": {
      "liquid": 167,
      "with_data": 167,
-     "breakout": 28,
-     "above_vwap": 28,
-     "stronger": 24,
-     "not_chasing": 20,
-     "signals": 17
+     "breakout": 31,
+     "above_vwap": 30,
+     "stronger": 23,
+     "not_chasing": 19,
+     "signals": 16
     },
     "block": "",
     "first_signal": "10:10"
