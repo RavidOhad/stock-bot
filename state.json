@@ -740,17 +740,15 @@
   },
   {
    "d": "2026-12-08",
-   "eq": 104107.86
+   "eq": 104192.58
   }
  ],
  "last_run": {
-  "at": "2026-12-08T13:20-05:00",
+  "at": "2026-12-08T13:30-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-08 13:20 NY | equity $104,107.86 cash $21,115.73 | open positions 4 | market OPEN",
-   "CLOSED APP 39 @ 397.64 (in 409.15) P/L -449.06 | סטופ-לוס",
-   "Funnel: liquid 167, with_data 167, breakout 31, above_vwap 30, stronger 23, not_chasing 19, signals 16",
-   "BUY RBRK x133 @~119.40 stop 116.42 target 125.37"
+   "2026-12-08 13:30 NY | equity $104,192.58 cash $5,228.88 | open positions 5 | market OPEN",
+   "Funnel: liquid 167, with_data 167, breakout 36, above_vwap 35, stronger 28, not_chasing 24, signals 20"
   ]
  },
  "swing_trades": [
@@ -1426,22 +1424,23 @@
     "12:50",
     "13:00",
     "13:10",
-    "13:20"
+    "13:20",
+    "13:30"
    ],
    "diag": {
-    "runs": 23,
-    "last": "13:20",
-    "spy_chg": 0.0036,
-    "spy_vs_vwap": 0.0021,
+    "runs": 24,
+    "last": "13:30",
+    "spy_chg": 0.0032,
+    "spy_vs_vwap": 0.0016,
     "max_signals": 21,
     "funnel": {
      "liquid": 167,
      "with_data": 167,
-     "breakout": 31,
-     "above_vwap": 30,
-     "stronger": 23,
-     "not_chasing": 19,
-     "signals": 16
+     "breakout": 36,
+     "above_vwap": 35,
+     "stronger": 28,
+     "not_chasing": 24,
+     "signals": 20
     },
     "block": "",
     "first_signal": "10:10"
