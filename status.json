@@ -1,7 +1,7 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-07T21:42-05:00",
+ "generated_at": "2026-12-08T02:04-05:00",
  "mode": "paper",
  "paused": false,
  "market_open": false,
@@ -87,6 +87,10 @@
   },
   {
    "d": "2026-12-07",
+   "eq": 105115.96
+  },
+  {
+   "d": "2026-12-08",
    "eq": 105115.96
   }
  ],
@@ -746,6 +750,14 @@
  "actions": [],
  "diag": [
   {
+   "date": "2026-12-08",
+   "entries": 0,
+   "market_runs": 0,
+   "first_run": "",
+   "last_run": "",
+   "runs": 0
+  },
+  {
    "date": "2026-12-07",
    "entries": 0,
    "market_runs": 38,
@@ -882,29 +894,6 @@
    },
    "block": "שעה וחצי אחרונה – בלי כניסות חדשות",
    "first_signal": "10:10"
-  },
-  {
-   "date": "2026-11-27",
-   "entries": 0,
-   "market_runs": 9,
-   "first_run": "11:40",
-   "last_run": "12:50",
-   "runs": 7,
-   "last": "12:30",
-   "spy_chg": 0.0141,
-   "spy_vs_vwap": 0.0035,
-   "max_signals": 42,
-   "funnel": {
-    "liquid": 168,
-    "with_data": 166,
-    "breakout": 62,
-    "above_vwap": 62,
-    "stronger": 48,
-    "not_chasing": 42,
-    "signals": 42
-   },
-   "block": "שעה וחצי אחרונה – בלי כניסות חדשות",
-   "first_signal": "11:40"
   }
  ],
  "rules": {
@@ -930,10 +919,10 @@
   "eval_days": 60
  },
  "last_run": {
-  "at": "2026-12-07T21:42-05:00",
+  "at": "2026-12-08T02:04-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-07 21:42 NY | equity $105,115.96 cash $105,115.96 | open positions 0 | market closed",
+   "2026-12-08 02:04 NY | equity $105,115.96 cash $105,115.96 | open positions 0 | market closed",
    "Market closed – snapshot only."
   ]
  }
