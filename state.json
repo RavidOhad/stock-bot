@@ -714,20 +714,15 @@
   },
   {
    "d": "2026-12-08",
-   "eq": 105115.96
+   "eq": 105155.91
   }
  ],
  "last_run": {
-  "at": "2026-12-08T10:10-05:00",
+  "at": "2026-12-08T10:20-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-08 10:10 NY | equity $105,115.96 cash $105,115.96 | open positions 0 | market OPEN",
-   "Funnel: liquid 167, with_data 167, breakout 17, above_vwap 17, stronger 9, not_chasing 9, signals 9",
-   "BUY CHKP x114 @~183.74 stop 180.70 target 189.82",
-   "BUY CNM x527 @~39.85 stop 38.95 target 41.66",
-   "BUY HLT x56 @~374.62 stop 372.13 target 379.59",
-   "BUY CACI x28 @~726.18 stop 717.24 target 744.05",
-   "BUY DLR x99 @~167.64 stop 166.44 target 170.03"
+   "2026-12-08 10:20 NY | equity $105,155.91 cash $5,105.05 | open positions 5 | market OPEN",
+   "Funnel: liquid 167, with_data 167, breakout 28, above_vwap 28, stronger 18, not_chasing 18, signals 13"
   ]
  },
  "swing_trades": [
@@ -1382,22 +1377,23 @@
     "09:40",
     "09:50",
     "10:00",
-    "10:10"
+    "10:10",
+    "10:20"
    ],
    "diag": {
-    "runs": 4,
-    "last": "10:10",
-    "spy_chg": 0.0026,
-    "spy_vs_vwap": -0.0011,
-    "max_signals": 9,
+    "runs": 5,
+    "last": "10:20",
+    "spy_chg": 0.0029,
+    "spy_vs_vwap": -0.0005,
+    "max_signals": 13,
     "funnel": {
      "liquid": 167,
      "with_data": 167,
-     "breakout": 17,
-     "above_vwap": 17,
-     "stronger": 9,
-     "not_chasing": 9,
-     "signals": 9
+     "breakout": 28,
+     "above_vwap": 28,
+     "stronger": 18,
+     "not_chasing": 18,
+     "signals": 13
     },
     "block": "",
     "first_signal": "10:10"
