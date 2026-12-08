@@ -149,11 +149,16 @@ function rawUrl(){
   return m && repo ? `https://raw.githubusercontent.com/${m[1]}/${repo}/main/status.json` : null;
 }
 async function loadStatus(){
-  const urls = [rawUrl(), 'status.json'].filter(Boolean);
-  for (const u of urls){
-    try { const r = await fetch(u + '?t=' + Date.now(), {cache:'no-store'}); if (r.ok) return await r.json(); } catch(e){}
-  }
-  throw new Error('no status');
+  // read every copy (GitHub Pages and raw) and keep the newest one – a copy can be served stale
+  const urls = ['status.json', rawUrl()].filter(Boolean);
+  const got = await Promise.all(urls.map(async u => {
+    try { const r = await fetch(u + '?t=' + Date.now(), {cache:'no-store'}); return r.ok ? await r.json() : null; }
+    catch(e){ return null; }
+  }));
+  const ok = got.filter(x => x && x.generated_at);
+  if (!ok.length) throw new Error('no status');
+  ok.sort((a, b) => new Date(b.generated_at) - new Date(a.generated_at));
+  return ok[0];
 }
 
 // ---- optional live Alpaca
