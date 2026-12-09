@@ -300,8 +300,12 @@ def run(api, cfg, state, uni):
             log(f"CLOSE stale {s}")
 
     # 2b. today's result after commissions (every entry costs a buy fee now and a sell fee later)
+    # computed only from today's own trades, so movements of the whole account (or older days) never count
+    closed_today = [t for t in state["trades"] if t.get("date") == today and "pl" in t
+                    and t.get("exit_reason") != "מעבר למסחר יומי"]
     day_fees = day["entries"] * fee_rt(cfg)
-    day_net = equity - day["start_equity"] - day_fees
+    day_net = (sum(net_pl(t, cfg) for t in closed_today)
+               + sum(f(p.get("unrealized_pl")) for p in positions.values()) - len(positions) * fee_rt(cfg))
     cap = capital_base(cfg, equity)
     day_net_pct = day_net / cap if cap else 0
     day["net"], day["net_pct"], day["fees"] = round(day_net, 2), round(day_net_pct, 5), round(day_fees, 2)
