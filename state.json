@@ -864,10 +864,10 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-09T08:50-05:00",
+  "at": "2026-12-09T09:00-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-09 08:50 NY | equity $103,767.17 cash $103,767.17 | open positions 0 | market closed",
+   "2026-12-09 09:00 NY | equity $103,767.17 cash $103,767.17 | open positions 0 | market closed",
    "Market closed – snapshot only."
   ]
  },
