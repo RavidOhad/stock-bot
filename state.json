@@ -864,13 +864,12 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-09T09:30-05:00",
+  "at": "2026-12-09T09:33-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-09 09:30 NY | equity $103,767.17 cash $103,767.17 | open positions 0 | market OPEN",
+   "2026-12-09 09:33 NY | equity $103,767.17 cash $103,767.17 | open positions 0 | market OPEN",
    "Today after fees: $-1,348.79 (-67.44%) | fees $0.00",
-   "Opening range still forming (1 min since open).",
-   "Daily filter: 167 liquid stocks ≥ $10"
+   "Opening range still forming (3 min since open)."
   ]
  },
  "swing_trades": [
@@ -1542,7 +1541,8 @@
    "entries": 0,
    "symbols": [],
    "market_runs": [
-    "09:30"
+    "09:30",
+    "09:33"
    ],
    "net": -1348.79,
    "net_pct": -0.6744,
