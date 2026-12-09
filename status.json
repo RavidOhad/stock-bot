@@ -1,7 +1,7 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-09T15:30-05:00",
+ "generated_at": "2026-12-09T15:40-05:00",
  "mode": "paper",
  "paused": false,
  "market_open": true,
@@ -903,164 +903,7 @@
    "exit_reason": "מעבר למסחר יומי"
   }
  ],
- "candidates": [
-  {
-   "symbol": "IONS",
-   "name": "Ionis Pharmaceuticals",
-   "group": "US",
-   "price": 29.73,
-   "chg": 0.024819027921406445,
-   "rs": 0.036136084934531576,
-   "or_high": 29.67,
-   "or_low": 29.25,
-   "vwap": 29.72,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "REZI",
-   "name": "Resideo Technologies",
-   "group": "US",
-   "price": 21.17,
-   "chg": 0.02073288331726153,
-   "rs": 0.03204994033038666,
-   "or_high": 21.16,
-   "or_low": 20.84,
-   "vwap": 21.0,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "URGN",
-   "name": "UroGen Pharma",
-   "group": "IL",
-   "price": 28.82,
-   "chg": 0.00663639538945171,
-   "rs": 0.01795345240257684,
-   "or_high": 28.71,
-   "or_low": 28.64,
-   "vwap": 28.8,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "AVAV",
-   "name": "AeroVironment",
-   "group": "US",
-   "price": 138.55,
-   "chg": 0.32324148799006736,
-   "rs": 0.3345585450031925,
-   "or_high": 132.77,
-   "or_low": 121.58,
-   "vwap": 135.3,
-   "breakout": true,
-   "signal": false
-  },
-  {
-   "symbol": "HOOD",
-   "name": "Robinhood",
-   "group": "US",
-   "price": 72.43,
-   "chg": 0.04478903714388749,
-   "rs": 0.05610609415701262,
-   "or_high": 73.16,
-   "or_low": 70.86,
-   "vwap": 72.15,
-   "breakout": false,
-   "signal": false
-  },
-  {
-   "symbol": "NBIX",
-   "name": "Neurocrine Biosciences",
-   "group": "US",
-   "price": 168.28,
-   "chg": 0.028008552229688455,
-   "rs": 0.039325609242813586,
-   "or_high": 168.2,
-   "or_low": 165.12,
-   "vwap": 168.44,
-   "breakout": true,
-   "signal": false
-  },
-  {
-   "symbol": "CRWV",
-   "name": "CoreWeave",
-   "group": "US",
-   "price": 45.98,
-   "chg": 0.024966562639322287,
-   "rs": 0.03628361965244742,
-   "or_high": 47.26,
-   "or_low": 44.62,
-   "vwap": 46.72,
-   "breakout": false,
-   "signal": false
-  },
-  {
-   "symbol": "RSI",
-   "name": "Rush Street Interactive",
-   "group": "US",
-   "price": 12.89,
-   "chg": 0.021394611727416857,
-   "rs": 0.03271166874054199,
-   "or_high": 13.02,
-   "or_low": 12.76,
-   "vwap": 13.14,
-   "breakout": false,
-   "signal": false
-  },
-  {
-   "symbol": "COHR",
-   "name": "Coherent",
-   "group": "US",
-   "price": 235.18,
-   "chg": 0.02065792899921881,
-   "rs": 0.03197498601234394,
-   "or_high": 238.49,
-   "or_low": 225.99,
-   "vwap": 238.18,
-   "breakout": false,
-   "signal": false
-  },
-  {
-   "symbol": "NVT",
-   "name": "nVent Electric",
-   "group": "US",
-   "price": 111.53,
-   "chg": 0.02049592826425095,
-   "rs": 0.03181298527737608,
-   "or_high": 113.76,
-   "or_low": 110.22,
-   "vwap": 112.59,
-   "breakout": false,
-   "signal": false
-  },
-  {
-   "symbol": "PGY",
-   "name": "Pagaya Technologies",
-   "group": "IL",
-   "price": 15.15,
-   "chg": 0.01848118279569877,
-   "rs": 0.0297982398088239,
-   "or_high": 15.14,
-   "or_low": 14.95,
-   "vwap": 15.25,
-   "breakout": true,
-   "signal": false
-  },
-  {
-   "symbol": "SUPN",
-   "name": "Supernus Pharmaceuticals",
-   "group": "US",
-   "price": 30.59,
-   "chg": 0.017970049916805397,
-   "rs": 0.02928710692993053,
-   "or_high": 30.3,
-   "or_low": 30.14,
-   "vwap": 30.65,
-   "breakout": true,
-   "signal": false
-  }
- ],
+ "candidates": [],
  "actions": [],
  "diag": [
   {
@@ -1068,9 +911,9 @@
    "entries": 0,
    "net_pct": 0.0,
    "target_hit": null,
-   "market_runs": 39,
+   "market_runs": 40,
    "first_run": "09:30",
-   "last_run": "15:30",
+   "last_run": "15:40",
    "runs": 37,
    "last": "15:30",
    "spy_chg": -0.0113,
@@ -1268,13 +1111,12 @@
   "max_price": 250
  },
  "last_run": {
-  "at": "2026-12-09T15:30-05:00",
+  "at": "2026-12-09T15:40-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-09 15:30 NY | equity $103,767.17 cash $103,767.17 | open positions 0 | market OPEN",
+   "2026-12-09 15:40 NY | equity $103,767.17 cash $103,767.17 | open positions 0 | market OPEN",
    "Today after fees: $+0.00 (+0.00%) | fees $0.00",
-   "Too close to the close for new entries.",
-   "Funnel: liquid 167, with_data 121, breakout 11, above_vwap 4, stronger 4, not_chasing 3, signals 3"
+   "End of day – already flat."
   ]
  }
 }
