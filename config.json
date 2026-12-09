@@ -18,5 +18,9 @@
   "max_chase": 0.02,
   "min_price": 10,
   "min_iex_dollar_volume": 1000000,
-  "eval_days": 60
+  "eval_days": 60,
+  "commission_per_order": 2.5,
+  "daily_profit_target": 0.01,
+  "confirm_breakout": true,
+  "breakeven_at_r": 1.0
 }

@@ -70,13 +70,15 @@ svg text{font-family:inherit}
     <div class="small">שווי התיק</div>
     <div class="big" id="equity">—</div>
     <div class="kpis">
-      <div class="kpi"><b id="k-day">—</b><span>היום</span></div>
+      <div class="kpi"><b id="k-day">—</b><span>היום, אחרי עמלות</span></div>
       <div class="kpi"><b id="k-total">—</b><span>מאז תחילת המסחר היומי</span></div>
       <div class="kpi"><b id="k-win">—</b><span>עסקאות מרוויחות</span></div>
     </div>
   </div>
   <div class="card">
     <div class="row"><b>היום</b><span class="small" id="todayinfo"></span></div>
+    <div class="row small" style="margin-top:8px"><span>יעד יומי: <span class="ltr" id="goal-txt">—</span></span><span id="goal-state"></span></div>
+    <div class="bar" style="height:9px"><i id="goal-bar" style="right:0;width:0%;background:var(--acc)"></i></div>
     <div class="kpis">
       <div class="kpi"><b id="t-pl">—</b><span>רווח ממומש היום</span></div>
       <div class="kpi"><b id="t-n">—</b><span>כניסות היום</span></div>
@@ -92,6 +94,8 @@ svg text{font-family:inherit}
     <div class="row" style="margin-top:8px"><span>מספר עסקאות</span><span id="s-n">—</span></div>
     <div class="row" style="margin-top:6px"><span>רווח/הפסד ממומש</span><span class="ltr" id="s-pl">—</span></div>
     <div class="row" style="margin-top:6px"><span>רווח ממוצע / הפסד ממוצע</span><span class="ltr" id="s-avg">—</span></div>
+    <div class="row" style="margin-top:6px"><span>עמלות ששולמו</span><span class="ltr" id="s-fees">—</span></div>
+    <div class="row" style="margin-top:6px"><span>ימים שהגיעו ליעד</span><span id="s-goal">—</span></div>
   </div>
   <div class="card"><b>מה הבוט עשה לאחרונה</b><div id="lastacts"></div></div>
   <div class="card"><b>בדיקת הבוט – ימים אחרונים</b>
@@ -193,7 +197,7 @@ function render(){
   }
   const st = S.start||{}, sx = S.stats||{};
   const total = st.equity ? acct.equity/st.equity-1 : 0;
-  const day = acct.last_equity ? acct.equity/acct.last_equity-1 : 0;
+  const day = (sx.today_net_pct!=null) ? sx.today_net_pct : (acct.last_equity ? acct.equity/acct.last_equity-1 : 0);
   const when = new Date(S.generated_at);
   $('updated').textContent = (live ? 'נתונים חיים · ' : '') + 'עדכון בוט: ' + when.toLocaleString('he-IL',{dateStyle:'short',timeStyle:'short'});
   const pills = [];
@@ -212,6 +216,13 @@ function render(){
   $('t-open').textContent = positions.length;
   $('todayinfo').textContent = S.market_open ? 'המסחר פתוח עד 23:00 שעון ישראל' : 'השוק נפתח ב-16:30 שעון ישראל';
   $('s-n').textContent = sx.trades ?? 0;
+  $('s-fees').textContent = usd(sx.fees_total||0,0);
+  $('s-goal').textContent = (sx.days_target_hit??0) + ' / ' + (S.diag||[]).filter(d=>d.market_runs).length;
+  const goal = (S.rules||{}).daily_profit_target || 0.01;
+  $('goal-txt').textContent = pct(day,2) + ' / ' + pct(goal,1).replace('+','');
+  $('goal-bar').style.width = Math.max(0, Math.min(100, day/goal*100)) + '%';
+  $('goal-bar').style.background = sx.target_hit ? 'var(--up)' : 'var(--acc)';
+  $('goal-state').innerHTML = sx.target_hit ? `<span class="up">✓ הושג ב-${esc(sx.target_hit)} – הבוט סיים להיום</span>` : (sx.today_fees ? `עמלות היום <span class="ltr">${usd(sx.today_fees,0)}</span>` : '');
   $('s-pl').textContent = usd(sx.realized,0); $('s-pl').className = 'ltr ' + cls(sx.realized);
   $('s-avg').innerHTML = `<span class="up">${usd(sx.avg_win,0)}</span> / <span class="dn">${usd(sx.avg_loss,0)}</span>`;
   if (S.eval_date){
@@ -247,6 +258,7 @@ function render(){
   $('diag').innerHTML = D.length ? D.map(d => {
     const fn = d.funnel||{};
     return `<div class="pos"><div class="row"><b class="ltr">${esc(d.date)}</b><span class="small">${d.entries||0} כניסות</span></div>
+      ${d.net_pct!=null?`<div class="small">תוצאה נטו: <span class="ltr ${cls(d.net_pct)}">${pct(d.net_pct,2)}</span>${d.target_hit?' <span class="up">✓ יעד</span>':''}</div>`:''}
       <div class="small">ריצות בזמן מסחר: ${d.market_runs||0}${d.first_run?` (<span class="ltr">${esc(d.first_run)}–${esc(d.last_run)}</span> ניו יורק)`:''}</div>
       ${d.funnel?`<div class="small">S&amp;P היום: <span class="ltr ${cls(d.spy_chg)}">${pct(d.spy_chg)}</span> · שיא אותות: ${d.max_signals||0}</div>
       <div class="small">פריצה ${fn.breakout??0} ← מעל VWAP ${fn.above_vwap??0} ← חזקה מהשוק ${fn.stronger??0} ← בלי מרדף ${fn.not_chasing??0} (מתוך ${fn.liquid??0})</div>`:''}
@@ -259,6 +271,8 @@ function render(){
     `<b>מתי נכנס:</b> אחרי ${r.opening_range_min} הדקות הראשונות. מניה מרשימת ה-Buy שפורצת מעל הטווח של אותן דקות, נמצאת מעל המחיר הממוצע של היום (VWAP), וחזקה היום יותר מה-S&amp;P 500. אם ה-S&amp;P יורד היום יותר מ-${((r.market_max_drop||0.005)*100).toFixed(1)}%, לא נכנסים.`,
     `<b>יציאה:</b> סטופ באמצע טווח הפתיחה (בין ${(r.min_stop_pct*100).toFixed(1)}% ל-${(r.max_stop_pct*100).toFixed(1)}% מתחת לכניסה), יעד רווח פי ${r.reward_risk} מהסיכון. שניהם יושבים אצל Alpaca ומתבצעים מיד, גם בין ההרצות.`,
     `<b>סיכון:</b> עד ${(r.risk_per_trade*100).toFixed(1)}% מהתיק בכל עסקה, עד ${Math.round(r.max_position_pct*100)}% מהתיק במניה אחת, עד ${r.max_open} עסקאות פתוחות ו-${r.max_trades_per_day} ביום. הפסד של ${Math.round(r.daily_loss_limit*100)}% ביום עוצר כניסות חדשות עד מחר.`,
+    `<b>יעד יומי:</b> כשהרווח של היום, אחרי עמלות (<span class="ltr">$${r.commission_per_order}</span> לכל קנייה ולכל מכירה), מגיע ל-${((r.daily_profit_target||0)*100).toFixed(1)}%, הבוט סוגר הכול ומסיים את היום.`,
+    `<b>אישור פריצה:</b> קונה רק אחרי שנר שלם של 5 דקות נסגר מעל טווח הפתיחה. <b>נקודת איזון:</b> כשעסקה עולה כגודל הסיכון שלה, הסטופ עולה למחיר הכניסה פלוס העמלות.`,
     `אין כניסות חדשות ב-${r.no_new_entries_min_before_close} הדקות האחרונות. הבוט רץ כל 10 דקות בשעות המסחר (16:30–23:00 שעון ישראל).`
   ].map(x=>`<li>${x}</li>`).join('');
 }
@@ -268,6 +282,7 @@ function tradeRow(t){
   return `<div class="tr"><div class="side ${win?'buy':'sell'}">${win?'רווח':'הפסד'}</div>
     <div style="flex:1"><div class="row"><span><span class="sym ltr">${esc(t.symbol)}</span> <span class="small">${esc(t.name)}</span></span><span class="ltr ${cls(t.pl)}">${usd(t.pl,0)}</span></div>
     <div class="small"><span class="ltr">${usd(t.entry)} → ${usd(t.exit)}</span> (<span class="ltr">${pct(t.pl_pct,2)}</span>) · ${esc(t.exit_reason)}</div>
+    <div class="small">אחרי עמלות של <span class="ltr">${usd(t.fees||5,0)}</span></div>
     <div class="small">${esc(t.date)}${t.in?' · כניסה '+esc(t.in)+' ניו יורק':''}</div></div></div>`;
 }
 function chart(h){

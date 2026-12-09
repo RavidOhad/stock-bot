@@ -36,6 +36,7 @@ LIVE = "https://api.alpaca.markets"
 DATA = "https://data.alpaca.markets"
 BENCH = "SPY"
 LOG = []
+CFG = {}
 
 
 def log(msg):
@@ -115,7 +116,11 @@ DEFAULTS = {
     "max_chase": 0.02,
     "min_price": 10,
     "min_iex_dollar_volume": 1000000,
-    "eval_days": 60
+    "eval_days": 60,
+    "commission_per_order": 2.5,
+    "daily_profit_target": 0.01,
+    "confirm_breakout": True,
+    "breakeven_at_r": 1.0
 }
 
 
@@ -165,6 +170,16 @@ def notify(title, msg):
         print("ntfy failed:", e)
 
 
+def fee_rt(cfg):
+    """Commission for one round trip (buy + sell)."""
+    return 2 * cfg.get("commission_per_order", 0)
+
+
+def net_pl(t, cfg):
+    """Trade P/L after commissions (older trades were stored before fees were tracked)."""
+    return t["pl"] if "fees" in t else t["pl"] - fee_rt(cfg)
+
+
 # ---------------------------------------------------------------- market data → signals
 def daily_filter(api, uni, cfg, state, today):
     """Once a day: liquid, ≥$10 names + previous close. Cached in state."""
@@ -188,9 +203,10 @@ def daily_filter(api, uni, cfg, state, today):
     return ok, prev
 
 
-def intraday_stats(bars, open_utc, or_end_utc):
+def intraday_stats(bars, open_utc, or_end_utc, now_utc=None):
     if not bars:
         return None
+    done = [b for b in bars if now_utc is None or parse_ts(b["t"]) + timedelta(minutes=5) <= now_utc]
     rng = [b for b in bars if open_utc <= parse_ts(b["t"]) < or_end_utc]
     if not rng:
         return None
@@ -199,11 +215,14 @@ def intraday_stats(bars, open_utc, or_end_utc):
     return {"or_high": max(b["h"] for b in rng), "or_low": min(b["l"] for b in rng),
             "open": bars[0]["o"], "last": bars[-1]["c"], "high": max(b["h"] for b in bars),
             "vwap": pv / vol if vol else bars[-1]["c"], "n": len(bars),
-            "or_done": parse_ts(bars[-1]["t"]) >= or_end_utc}
+            "or_done": parse_ts(bars[-1]["t"]) >= or_end_utc,
+            "closed_last": done[-1]["c"] if done else None}
 
 
 # ---------------------------------------------------------------- main logic
 def run(api, cfg, state, uni):
+    global CFG
+    CFG = cfg
     actions = []
     clock = api.get("/v2/clock")
     now_ny = parse_ts(clock["timestamp"])
@@ -272,6 +291,52 @@ def run(api, cfg, state, uni):
             actions.append(f"מכירה {s} – נשארה מיום קודם")
             log(f"CLOSE stale {s}")
 
+    # 2b. today's result after commissions (every entry costs a buy fee now and a sell fee later)
+    day_fees = day["entries"] * fee_rt(cfg)
+    day_net = equity - day["start_equity"] - day_fees
+    day_net_pct = day_net / day["start_equity"] if day["start_equity"] else 0
+    day["net"], day["net_pct"], day["fees"] = round(day_net, 2), round(day_net_pct, 5), round(day_fees, 2)
+    log(f"Today after fees: ${day_net:+,.2f} ({day_net_pct:+.2%}) | fees ${day_fees:,.2f}")
+
+    # 2c. daily profit target reached → lock it in and stop for the day
+    tgt = cfg.get("daily_profit_target") or 0
+    if tgt and not day.get("target_hit") and day_net_pct >= tgt:
+        day["target_hit"] = f"{now_ny:%H:%M}"
+        close_all(f"יעד יומי הושג ({day_net_pct:.2%} נטו) – רווח ננעל")
+        log(f"Daily target reached ({day_net_pct:.2%} net) – closing everything, done for today.")
+        notify("Alpaca bot", "\n".join(actions) or "Daily target reached")
+        return finish(api, cfg, state, uni, clock, now_ny, [], actions)
+
+    # 2d. move the stop to break-even (after fees) once a trade is up breakeven_at_r x its risk
+    be_r = cfg.get("breakeven_at_r") or 0
+    if be_r and positions:
+        sells = None
+        for s_, p in positions.items():
+            o = state["open"].get(s_)
+            if not o or o.get("be") or not o.get("stop") or not o.get("entry"):
+                continue
+            risk = o["entry"] - o["stop"]
+            price = f(p.get("current_price"))
+            if risk <= 0 or price < o["entry"] + be_r * risk:
+                continue
+            if sells is None:
+                sells = api.get("/v2/orders", status="open", limit=500)
+            leg = next((x for x in sells if x.get("symbol") == s_ and x.get("side") == "sell"
+                        and x.get("type") in ("stop", "stop_limit")), None)
+            if not leg:
+                log(f"breakeven {s_}: stop order not found"); continue
+            qty = f(p.get("qty")) or 1
+            new_stop = math.ceil((f(p.get("avg_entry_price")) + fee_rt(cfg) / qty) * 100) / 100
+            if new_stop >= price - 0.01:
+                continue
+            try:
+                api.req("PATCH", api.base + f"/v2/orders/{leg['id']}", {"stop_price": f"{new_stop:.2f}"})
+                o["be"], o["stop"] = True, new_stop
+                actions.append(f"{s_}: הסטופ הועבר לנקודת האיזון ${new_stop:.2f}")
+                log(f"BREAKEVEN {s_}: stop -> {new_stop:.2f}")
+            except RuntimeError as e:
+                log(f"breakeven {s_} failed: {e}")
+
     # 3. end of day: everything to cash
     if mins_close <= cfg["flatten_min_before_close"]:
         if positions or orders:
@@ -284,9 +349,11 @@ def run(api, cfg, state, uni):
 
     # 4. entries
     candidates = []
-    day_pl = equity / day["start_equity"] - 1 if day["start_equity"] else 0
+    day_pl = day_net_pct
     can_enter = True
-    if cfg.get("paused"):
+    if day.get("target_hit"):
+        log("Daily target already reached – done for today."); can_enter = False
+    elif cfg.get("paused"):
         log("Paused – no new entries."); can_enter = False
     elif mins_open < cfg["opening_range_min"]:
         log(f"Opening range still forming ({mins_open:.0f} min since open)."); can_enter = False
@@ -299,7 +366,8 @@ def run(api, cfg, state, uni):
     pre_block = None
     if not can_enter:
         last = LOG[-1]
-        pre_block = ("הבוט מושהה" if last.startswith("Paused") else
+        pre_block = ("היעד היומי הושג – סיים להיום" if last.startswith("Daily target") else
+                     "הבוט מושהה" if last.startswith("Paused") else
                      "30 הדקות הראשונות – עדיין לא נכנסים" if last.startswith("Opening range") else
                      "שעה וחצי אחרונה – בלי כניסות חדשות" if last.startswith("Too close") else
                      "הגיע להפסד היומי המקסימלי – עצר כניסות" if last.startswith("Daily loss") else
@@ -321,13 +389,16 @@ def run(api, cfg, state, uni):
         else:
             spy_ok = True
         cnt = {"liquid": len(ok), "with_data": 0, "breakout": 0, "above_vwap": 0, "stronger": 0, "not_chasing": 0, "signals": 0}
+        now_utc = now_ny.astimezone(timezone.utc)
         for s in ok:
-            st = intraday_stats(ib.get(s), open_utc, or_end)
+            st = intraday_stats(ib.get(s), open_utc, or_end, now_utc)
             if not st or not prev.get(s):
                 continue
             chg = st["last"] / prev[s] - 1
             rs = chg - spy_chg
             brk = st["last"] > st["or_high"]
+            if cfg.get("confirm_breakout"):      # a full 5-minute candle must already have closed above the range
+                brk = brk and st["closed_last"] is not None and st["closed_last"] > st["or_high"]
             chase = st["last"] / st["or_high"] - 1
             sig = (st["or_done"] and brk and st["last"] > st["vwap"] and rs > 0 and chase <= cfg["max_chase"]
                    and s not in day["symbols"] and s not in positions and s not in pending)
@@ -433,9 +504,11 @@ def reconcile(api, state, positions, pending, uni, today, actions):
                 reason = "סטופ-לוס"
             else:
                 reason = "נסגרה"
-        pl = (exit_px - entry_px) * q
+        gross = (exit_px - entry_px) * q
+        fees = fee_rt(CFG)
+        pl = gross - fees
         t = {"date": o.get("date", today), "in": o.get("time", ""), "symbol": s, "name": uni.get(s, {}).get("name", s),
-             "qty": q, "entry": round(entry_px, 2), "exit": round(exit_px, 2), "pl": round(pl, 2),
+             "qty": q, "entry": round(entry_px, 2), "exit": round(exit_px, 2), "pl": round(pl, 2), "pl_gross": round(gross, 2), "fees": round(fees, 2),
              "pl_pct": round(exit_px / entry_px - 1, 4) if entry_px else 0, "why": o.get("why", ""), "exit_reason": reason}
         state["trades"].append(t)
         actions.append(f"{'רווח' if pl >= 0 else 'הפסד'} {s}: ${pl:,.0f} ({reason})")
@@ -464,7 +537,9 @@ def finish(api, cfg, state, uni, clock, now_ny, candidates, actions):
     trades = [t for t in state["trades"] if "pl" in t]
     since = state.get("daytrade_since") or ""
     dt_trades = [t for t in trades if t["date"] >= since and t.get("exit_reason") != "מעבר למסחר יומי"]
-    wins = [t for t in dt_trades if t["pl"] > 0]
+    for t in dt_trades:
+        t["pl_net"] = round(net_pl(t, cfg), 2)
+    wins = [t for t in dt_trades if t["pl_net"] > 0]
     today_trades = [t for t in dt_trades if t["date"] == today]
     st = state.get("start") or {}
     start_eq = st.get("equity")
@@ -482,18 +557,22 @@ def finish(api, cfg, state, uni, clock, now_ny, candidates, actions):
                  "day": equity / f(acct.get("last_equity")) - 1 if f(acct.get("last_equity")) else 0},
         "stats": {"trades": len(dt_trades), "wins": len(wins),
                   "win_rate": len(wins) / len(dt_trades) if dt_trades else None,
-                  "realized": round(sum(t["pl"] for t in dt_trades), 2),
-                  "avg_win": round(statistics.mean(t["pl"] for t in wins), 2) if wins else None,
-                  "avg_loss": round(statistics.mean(t["pl"] for t in dt_trades if t["pl"] <= 0), 2)
-                  if any(t["pl"] <= 0 for t in dt_trades) else None,
-                  "today_realized": round(sum(t["pl"] for t in today_trades), 2),
+                  "realized": round(sum(t["pl_net"] for t in dt_trades), 2),
+                  "fees_total": round(len(dt_trades) * fee_rt(cfg), 2),
+                  "avg_win": round(statistics.mean(t["pl_net"] for t in wins), 2) if wins else None,
+                  "avg_loss": round(statistics.mean(t["pl_net"] for t in dt_trades if t["pl_net"] <= 0), 2)
+                  if any(t["pl_net"] <= 0 for t in dt_trades) else None,
+                  "today_realized": round(sum(t["pl_net"] for t in today_trades), 2),
+                  "today_net": day.get("net"), "today_net_pct": day.get("net_pct"),
+                  "today_fees": day.get("fees"), "target_hit": day.get("target_hit"),
+                  "days_target_hit": sum(1 for v in state["days"].values() if v.get("target_hit")),
                   "today_trades": len(today_trades), "today_entries": day.get("entries", 0)},
         "positions": pos,
         "history": state["history"],
-        "trades": list(reversed(trades))[:80],
+        "trades": [dict(t, pl=t.get("pl_net", t["pl"])) for t in reversed(trades)][:80],
         "candidates": [{k: v for k, v in c.items() if k != "_st"} for c in candidates[:12]],
         "actions": actions,
-        "diag": [{"date": d, "entries": v.get("entries", 0), "market_runs": len(v.get("market_runs", [])),
+        "diag": [{"date": d, "entries": v.get("entries", 0), "net_pct": v.get("net_pct"), "target_hit": v.get("target_hit"), "market_runs": len(v.get("market_runs", [])),
                   "first_run": (v.get("market_runs") or [""])[0], "last_run": (v.get("market_runs") or [""])[-1],
                   **(v.get("diag") or {"runs": 0})}
                  for d, v in sorted(state["days"].items(), reverse=True)[:7]],
@@ -567,6 +646,8 @@ def main():
     live = cfg.get("mode") == "live" and os.environ.get("ALPACA_LIVE_CONFIRM") == "I-UNDERSTAND"
     base = LIVE if live else PAPER
     check_keys(key, secret, base)
+    global CFG
+    CFG = cfg
     api = Alpaca(base, key, secret)
     log(f"=== day-trading run on {'LIVE' if live else 'PAPER'} ===")
     state = load_json(STATE, {})
