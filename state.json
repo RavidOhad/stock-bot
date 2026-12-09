@@ -864,10 +864,10 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-09T14:20-05:00",
+  "at": "2026-12-09T14:30-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-09 14:20 NY | equity $103,767.17 cash $103,767.17 | open positions 0 | market OPEN",
+   "2026-12-09 14:30 NY | equity $103,767.17 cash $103,767.17 | open positions 0 | market OPEN",
    "Today after fees: $-1,348.79 (-67.44%) | fees $0.00",
    "Daily loss limit reached (-67.44%) – no new entries today.",
    "Funnel: liquid 167, with_data 121, breakout 7, above_vwap 4, stronger 4, not_chasing 2, signals 2"
@@ -1572,16 +1572,17 @@
     "13:50",
     "14:00",
     "14:10",
-    "14:20"
+    "14:20",
+    "14:30"
    ],
    "net": -1348.79,
    "net_pct": -0.6744,
    "fees": 0.0,
    "diag": {
-    "runs": 29,
-    "last": "14:20",
-    "spy_chg": -0.0092,
-    "spy_vs_vwap": -0.0077,
+    "runs": 30,
+    "last": "14:30",
+    "spy_chg": -0.0099,
+    "spy_vs_vwap": -0.0081,
     "max_signals": 27,
     "funnel": {
      "liquid": 167,
