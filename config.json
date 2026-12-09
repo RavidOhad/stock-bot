@@ -5,13 +5,13 @@
   "market_filter": "soft",
   "market_max_drop": 0.005,
   "opening_range_min": 30,
-  "no_new_entries_min_before_close": 90,
+  "no_new_entries_min_before_close": 60,
   "flatten_min_before_close": 20,
-  "risk_per_trade": 0.005,
-  "max_position_pct": 0.2,
-  "max_open": 5,
-  "max_trades_per_day": 8,
-  "daily_loss_limit": 0.02,
+  "risk_per_trade": 0.01,
+  "max_position_pct": 0.5,
+  "max_open": 2,
+  "max_trades_per_day": 30,
+  "daily_loss_limit": 0.03,
   "reward_risk": 2.0,
   "min_stop_pct": 0.005,
   "max_stop_pct": 0.025,
@@ -22,5 +22,7 @@
   "commission_per_order": 2.5,
   "daily_profit_target": 0.01,
   "confirm_breakout": true,
-  "breakeven_at_r": 1.0
+  "breakeven_at_r": 1.0,
+  "capital": 2000,
+  "max_price": 250
 }

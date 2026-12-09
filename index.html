@@ -71,7 +71,7 @@ svg text{font-family:inherit}
     <div class="big" id="equity">—</div>
     <div class="kpis">
       <div class="kpi"><b id="k-day">—</b><span>היום, אחרי עמלות</span></div>
-      <div class="kpi"><b id="k-total">—</b><span>מאז תחילת המסחר היומי</span></div>
+      <div class="kpi"><b id="k-total">—</b><span id="k-total-l">מאז תחילת המסחר היומי</span></div>
       <div class="kpi"><b id="k-win">—</b><span>עסקאות מרוויחות</span></div>
     </div>
   </div>
@@ -195,14 +195,17 @@ function render(){
     positions = live.p.map(p => ({...(meta[p.symbol]||{name:p.symbol}), symbol:p.symbol, qty:+p.qty, avg:+p.avg_entry_price, price:+p.current_price,
       value:+p.market_value, pl:+p.unrealized_pl, pl_pct:+p.unrealized_plpc})).sort((a,b)=>b.value-a.value);
   }
-  const st = S.start||{}, sx = S.stats||{};
-  const total = st.equity ? acct.equity/st.equity-1 : 0;
+  const st = S.start||{}, sx = S.stats||{}, V = S.virtual;
+  if (V){ acct.equity = V.equity; }
+  const total = V ? V.equity/V.capital-1 : (st.equity ? acct.equity/st.equity-1 : 0);
+  if (V) S.trades = (S.trades||[]).filter(t => t.date >= V.since);
   const day = (sx.today_net_pct!=null) ? sx.today_net_pct : (acct.last_equity ? acct.equity/acct.last_equity-1 : 0);
   const when = new Date(S.generated_at);
   $('updated').textContent = (live ? 'נתונים חיים · ' : '') + 'עדכון בוט: ' + when.toLocaleString('he-IL',{dateStyle:'short',timeStyle:'short'});
   const pills = [];
   pills.push(S.mode==='live' ? '<span class="pill bad">כסף אמיתי</span>' : '<span class="pill ok">חשבון מדומה (Paper)</span>');
   pills.push('<span class="pill">מסחר יומי</span>');
+  if (V) pills.push(`<span class="pill warn">תיק ניסוי <span class="ltr">${usd(V.capital,0)}</span></span>`);
   pills.push(S.paused ? '<span class="pill warn">הבוט מושהה</span>' : '<span class="pill ok">הבוט פעיל</span>');
   pills.push(S.market_open ? '<span class="pill ok">השוק פתוח</span>' : '<span class="pill">השוק סגור</span>');
   $('pills').innerHTML = pills.join('');
@@ -210,6 +213,7 @@ function render(){
   $('equity').textContent = usd(acct.equity);
   $('k-day').textContent = pct(day); $('k-day').className = cls(day);
   $('k-total').textContent = pct(total); $('k-total').className = cls(total);
+  if (V) $('k-total-l').textContent = 'מאז ' + V.since;
   $('k-win').textContent = sx.win_rate==null ? '—' : Math.round(sx.win_rate*100)+'%';
   $('t-pl').textContent = usd(sx.today_realized,0); $('t-pl').className = cls(sx.today_realized);
   $('t-n').textContent = (sx.today_entries??0) + ' / ' + ((S.rules||{}).max_trades_per_day??'');
@@ -229,7 +233,13 @@ function render(){
     const left = Math.ceil((new Date(S.eval_date) - new Date())/864e5);
     $('evalinfo').textContent = left>0 ? `עוד ${left} ימים לבדיקת החודשיים` : 'הגיע זמן הבדיקה!';
   }
-  chart(S.history||[]);
+  if (V){
+    const byDay = {}; (S.trades||[]).forEach(t => byDay[t.date] = (byDay[t.date]||0) + (t.pl||0));
+    let eq = V.capital; const h = [{d: V.since, eq}];
+    Object.keys(byDay).sort().forEach(d => { eq += byDay[d]; h.push({d, eq}); });
+    if (h.length > 1 && h[1].d === h[0].d) h.shift();
+    chart(h.length > 1 ? h : [{d:V.since,eq:V.capital},{d:'',eq:V.equity}]);
+  } else chart(S.history||[]);
   const acts = (S.trades||[]).slice(0,5);
   $('lastacts').innerHTML = acts.length ? acts.map(tradeRow).join('') :
     '<div class="empty">עדיין אין עסקאות סגורות. הבוט נכנס לעסקאות רק אחרי 30 הדקות הראשונות של המסחר (בערך מ-17:00 שעון ישראל).</div>';
@@ -271,6 +281,8 @@ function render(){
     `<b>מתי נכנס:</b> אחרי ${r.opening_range_min} הדקות הראשונות. מניה מרשימת ה-Buy שפורצת מעל הטווח של אותן דקות, נמצאת מעל המחיר הממוצע של היום (VWAP), וחזקה היום יותר מה-S&amp;P 500. אם ה-S&amp;P יורד היום יותר מ-${((r.market_max_drop||0.005)*100).toFixed(1)}%, לא נכנסים.`,
     `<b>יציאה:</b> סטופ באמצע טווח הפתיחה (בין ${(r.min_stop_pct*100).toFixed(1)}% ל-${(r.max_stop_pct*100).toFixed(1)}% מתחת לכניסה), יעד רווח פי ${r.reward_risk} מהסיכון. שניהם יושבים אצל Alpaca ומתבצעים מיד, גם בין ההרצות.`,
     `<b>סיכון:</b> עד ${(r.risk_per_trade*100).toFixed(1)}% מהתיק בכל עסקה, עד ${Math.round(r.max_position_pct*100)}% מהתיק במניה אחת, עד ${r.max_open} עסקאות פתוחות ו-${r.max_trades_per_day} ביום. הפסד של ${Math.round(r.daily_loss_limit*100)}% ביום עוצר כניסות חדשות עד מחר.`,
+    ...(r.capital ? [`<b>תיק ניסוי:</b> הבוט סוחר כאילו יש בחשבון רק <span class="ltr">$${r.capital.toLocaleString('en-US')}</span> (הכסף שמתוכנן לחשבון האמיתי). כל האחוזים מחושבים על הסכום הזה. מניות עד <span class="ltr">$${r.max_price}</span>.`] : []),
+    `<b>ממשיך עד היעד:</b> הבוט ממשיך לחפש עסקאות כל היום עד שהרווח היומי מגיע ליעד, ועוצר רק אם ההפסד היומי (אחרי עמלות) מגיע ל-${Math.round(r.daily_loss_limit*100)}%.`,
     `<b>יעד יומי:</b> כשהרווח של היום, אחרי עמלות (<span class="ltr">$${r.commission_per_order}</span> לכל קנייה ולכל מכירה), מגיע ל-${((r.daily_profit_target||0)*100).toFixed(1)}%, הבוט סוגר הכול ומסיים את היום.`,
     `<b>אישור פריצה:</b> קונה רק אחרי שנר שלם של 5 דקות נסגר מעל טווח הפתיחה. <b>נקודת איזון:</b> כשעסקה עולה כגודל הסיכון שלה, הסטופ עולה למחיר הכניסה פלוס העמלות.`,
     `אין כניסות חדשות ב-${r.no_new_entries_min_before_close} הדקות האחרונות. הבוט רץ כל 10 דקות בשעות המסחר (16:30–23:00 שעון ישראל).`

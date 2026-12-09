@@ -103,13 +103,13 @@ DEFAULTS = {
     "market_filter": "soft",
     "market_max_drop": 0.005,
     "opening_range_min": 30,
-    "no_new_entries_min_before_close": 90,
+    "no_new_entries_min_before_close": 60,
     "flatten_min_before_close": 20,
-    "risk_per_trade": 0.005,
-    "max_position_pct": 0.2,
-    "max_open": 5,
-    "max_trades_per_day": 8,
-    "daily_loss_limit": 0.02,
+    "risk_per_trade": 0.01,
+    "max_position_pct": 0.5,
+    "max_open": 2,
+    "max_trades_per_day": 30,
+    "daily_loss_limit": 0.03,
     "reward_risk": 2.0,
     "min_stop_pct": 0.005,
     "max_stop_pct": 0.025,
@@ -120,7 +120,9 @@ DEFAULTS = {
     "commission_per_order": 2.5,
     "daily_profit_target": 0.01,
     "confirm_breakout": True,
-    "breakeven_at_r": 1.0
+    "breakeven_at_r": 1.0,
+    "capital": 2000,
+    "max_price": 250
 }
 
 
@@ -168,6 +170,12 @@ def notify(title, msg):
         urllib.request.urlopen(r, timeout=15).read()
     except Exception as e:
         print("ntfy failed:", e)
+
+
+def capital_base(cfg, equity):
+    """Money the bot trades with: the "capital" setting (simulating a small real account) or the whole account."""
+    c = cfg.get("capital") or 0
+    return min(c, equity) if c else equity
 
 
 def fee_rt(cfg):
@@ -294,7 +302,8 @@ def run(api, cfg, state, uni):
     # 2b. today's result after commissions (every entry costs a buy fee now and a sell fee later)
     day_fees = day["entries"] * fee_rt(cfg)
     day_net = equity - day["start_equity"] - day_fees
-    day_net_pct = day_net / day["start_equity"] if day["start_equity"] else 0
+    cap = capital_base(cfg, equity)
+    day_net_pct = day_net / cap if cap else 0
     day["net"], day["net_pct"], day["fees"] = round(day_net, 2), round(day_net_pct, 5), round(day_fees, 2)
     log(f"Today after fees: ${day_net:+,.2f} ({day_net_pct:+.2%}) | fees ${day_fees:,.2f}")
 
@@ -394,6 +403,8 @@ def run(api, cfg, state, uni):
             st = intraday_stats(ib.get(s), open_utc, or_end, now_utc)
             if not st or not prev.get(s):
                 continue
+            if cfg.get("max_price") and st["last"] > cfg["max_price"]:
+                continue
             chg = st["last"] / prev[s] - 1
             rs = chg - spy_chg
             brk = st["last"] > st["or_high"]
@@ -432,7 +443,9 @@ def run(api, cfg, state, uni):
         if can_enter:
             slots = min(cfg["max_open"] - len(positions) - len(pending),
                         cfg["max_trades_per_day"] - day["entries"])
-            free_cash = cash - equity * 0.05
+            cap = capital_base(cfg, equity)
+            in_use = sum(f(p.get("market_value")) for p in positions.values())
+            free_cash = min(cash - equity * 0.05, cap * 0.98 - in_use)
             for c in candidates:
                 if slots <= 0:
                     break
@@ -445,8 +458,8 @@ def run(api, cfg, state, uni):
                 stop = max(stop, entry * (1 - cfg["max_stop_pct"]))
                 risk_ps = entry - stop
                 target = entry + cfg["reward_risk"] * risk_ps
-                qty = int(min(equity * cfg["risk_per_trade"] / risk_ps,
-                              equity * cfg["max_position_pct"] / entry,
+                qty = int(min(cap * cfg["risk_per_trade"] / risk_ps,
+                              cap * cfg["max_position_pct"] / entry,
                               max(free_cash, 0) / entry))
                 if qty < 1:
                     log(f"skip {s}: size < 1 share"); continue
@@ -535,7 +548,9 @@ def finish(api, cfg, state, uni, clock, now_ny, candidates, actions):
                     "value": f(p.get("market_value")), "pl": f(p.get("unrealized_pl")), "pl_pct": f(p.get("unrealized_plpc")),
                     "stop": o.get("stop"), "target": o.get("target"), "since": o.get("time"), "why": o.get("why", "")})
     trades = [t for t in state["trades"] if "pl" in t]
-    since = state.get("daytrade_since") or ""
+    if cfg.get("capital") and state.get("capital_phase", {}).get("capital") != cfg["capital"]:
+        state["capital_phase"] = {"capital": cfg["capital"], "since": today}
+    since = (state.get("capital_phase") or {}).get("since") or state.get("daytrade_since") or ""
     dt_trades = [t for t in trades if t["date"] >= since and t.get("exit_reason") != "מעבר למסחר יומי"]
     for t in dt_trades:
         t["pl_net"] = round(net_pl(t, cfg), 2)
@@ -552,6 +567,10 @@ def finish(api, cfg, state, uni, clock, now_ny, candidates, actions):
         "market_open": bool(clock.get("is_open")), "next_open": clock.get("next_open"),
         "account": {"equity": equity, "cash": f(acct.get("cash")), "last_equity": f(acct.get("last_equity"))},
         "start": st,
+        "virtual": ({"capital": cfg["capital"], "since": since,
+                     "equity": round(cfg["capital"] + sum(t["pl_net"] for t in dt_trades)
+                                     + sum(f(p.get("unrealized_pl")) for p in positions), 2)}
+                    if cfg.get("capital") else None),
         "eval_date": (datetime.fromisoformat(st["date"]) + timedelta(days=cfg["eval_days"])).date().isoformat() if st.get("date") else None,
         "perf": {"total": equity / start_eq - 1 if start_eq else 0,
                  "day": equity / f(acct.get("last_equity")) - 1 if f(acct.get("last_equity")) else 0},
