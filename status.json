@@ -1,7 +1,7 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-10T09:30-05:00",
+ "generated_at": "2026-12-10T09:40-05:00",
  "mode": "paper",
  "paused": false,
  "market_open": true,
@@ -907,7 +907,164 @@
    "exit_reason": "מעבר למסחר יומי"
   }
  ],
- "candidates": [],
+ "candidates": [
+  {
+   "symbol": "ORCL",
+   "name": "Oracle",
+   "group": "US",
+   "price": 102.29,
+   "chg": 0.02979965770663462,
+   "rs": 0.03141431938671069,
+   "or_high": 102.87,
+   "or_low": 99.01,
+   "vwap": 101.22,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "NFLX",
+   "name": "Netflix",
+   "group": "US",
+   "price": 61.03,
+   "chg": 0.01818485151818483,
+   "rs": 0.0197995131982609,
+   "or_high": 61.09,
+   "or_low": 59.27,
+   "vwap": 60.45,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "LQDA",
+   "name": "Liquidia",
+   "group": "US",
+   "price": 64.85,
+   "chg": 0.011700468018720711,
+   "rs": 0.01331512969879678,
+   "or_high": 65.42,
+   "or_low": 64.79,
+   "vwap": 65.09,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "MRVL",
+   "name": "Marvell Technology",
+   "group": "US",
+   "price": 155.68,
+   "chg": 0.011565951916829187,
+   "rs": 0.013180613596905255,
+   "or_high": 155.77,
+   "or_low": 150.61,
+   "vwap": 153.49,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "CHKP",
+   "name": "Check Point Software",
+   "group": "IL",
+   "price": 177.42,
+   "chg": 0.011170637182263743,
+   "rs": 0.012785298862339811,
+   "or_high": 177.42,
+   "or_low": 177.42,
+   "vwap": 177.42,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "UBER",
+   "name": "Uber Technologies",
+   "group": "US",
+   "price": 62.2,
+   "chg": 0.010396361273554255,
+   "rs": 0.012011022953630324,
+   "or_high": 62.37,
+   "or_low": 60.85,
+   "vwap": 61.79,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "ALAB",
+   "name": "Astera Labs",
+   "group": "US",
+   "price": 194.16,
+   "chg": 0.009304985184800163,
+   "rs": 0.010919646864876231,
+   "or_high": 194.16,
+   "or_low": 186.78,
+   "vwap": 190.88,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "FOXA",
+   "name": "Fox Corporation",
+   "group": "US",
+   "price": 71.46,
+   "chg": 0.006053780092918348,
+   "rs": 0.0076684417729944165,
+   "or_high": 71.78,
+   "or_low": 70.5,
+   "vwap": 71.5,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "ZETA",
+   "name": "Zeta Global",
+   "group": "US",
+   "price": 35.06,
+   "chg": 0.005737234652897438,
+   "rs": 0.0073518963329735065,
+   "or_high": 35.06,
+   "or_low": 34.72,
+   "vwap": 34.95,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "AAOI",
+   "name": "Applied Optoelectronics",
+   "group": "US",
+   "price": 37.2,
+   "chg": 0.005268846257768134,
+   "rs": 0.006883507937844202,
+   "or_high": 37.36,
+   "or_low": 35.78,
+   "vwap": 36.63,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "ANET",
+   "name": "Arista Networks",
+   "group": "US",
+   "price": 195.81,
+   "chg": 0.004282710160537606,
+   "rs": 0.005897371840613674,
+   "or_high": 196.25,
+   "or_low": 193.01,
+   "vwap": 195.07,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "PLTR",
+   "name": "Palantir",
+   "group": "US",
+   "price": 188.99,
+   "chg": 0.0031316348195329358,
+   "rs": 0.004746296499609004,
+   "or_high": 190.08,
+   "or_low": 186.73,
+   "vwap": 188.86,
+   "breakout": false,
+   "signal": false
+  }
+ ],
  "actions": [],
  "diag": [
   {
@@ -915,10 +1072,24 @@
    "entries": 0,
    "net_pct": 0.0,
    "target_hit": null,
-   "market_runs": 1,
+   "market_runs": 2,
    "first_run": "09:30",
-   "last_run": "09:30",
-   "runs": 0
+   "last_run": "09:40",
+   "runs": 1,
+   "last": "09:40",
+   "spy_chg": -0.0016,
+   "spy_vs_vwap": 0.0024,
+   "max_signals": 0,
+   "funnel": {
+    "liquid": 167,
+    "with_data": 112,
+    "breakout": 0,
+    "above_vwap": 0,
+    "stronger": 0,
+    "not_chasing": 0,
+    "signals": 0
+   },
+   "block": "30 הדקות הראשונות – עדיין לא נכנסים"
   },
   {
    "date": "2026-12-09",
@@ -1100,13 +1271,13 @@
   "max_price": 250
  },
  "last_run": {
-  "at": "2026-12-10T09:30-05:00",
+  "at": "2026-12-10T09:40-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-10 09:30 NY | equity $103,767.17 cash $103,767.17 | open positions 0 | market OPEN",
+   "2026-12-10 09:40 NY | equity $103,767.17 cash $103,767.17 | open positions 0 | market OPEN",
    "Today after fees: $+0.00 (+0.00%) | fees $0.00",
-   "Opening range still forming (0 min since open).",
-   "Daily filter: 167 liquid stocks ≥ $10"
+   "Opening range still forming (10 min since open).",
+   "Funnel: liquid 167, with_data 112, breakout 0, above_vwap 0, stronger 0, not_chasing 0, signals 0"
   ]
  }
 }
