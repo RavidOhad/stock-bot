@@ -904,13 +904,13 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-11T13:40-05:00",
+  "at": "2026-12-11T13:50-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-11 13:40 NY | equity $103,801.03 cash $103,801.03 | open positions 0 | market OPEN",
+   "2026-12-11 13:50 NY | equity $103,801.03 cash $103,801.03 | open positions 0 | market OPEN",
    "Today after fees: $+23.86 (+1.19%) | fees $10.00",
    "Daily target already reached – done for today.",
-   "Funnel: liquid 167, with_data 121, breakout 65, above_vwap 55, stronger 47, not_chasing 29, signals 29"
+   "Funnel: liquid 167, with_data 121, breakout 63, above_vwap 54, stronger 48, not_chasing 32, signals 32"
   ]
  },
  "swing_trades": [
@@ -1747,25 +1747,26 @@
     "13:10",
     "13:20",
     "13:30",
-    "13:40"
+    "13:40",
+    "13:50"
    ],
    "net": 23.86,
    "net_pct": 0.01193,
    "fees": 10.0,
    "diag": {
-    "runs": 24,
-    "last": "13:40",
-    "spy_chg": 0.0089,
-    "spy_vs_vwap": 0.0032,
+    "runs": 25,
+    "last": "13:50",
+    "spy_chg": 0.0093,
+    "spy_vs_vwap": 0.0035,
     "max_signals": 50,
     "funnel": {
      "liquid": 167,
      "with_data": 121,
-     "breakout": 65,
-     "above_vwap": 55,
-     "stronger": 47,
-     "not_chasing": 29,
-     "signals": 29
+     "breakout": 63,
+     "above_vwap": 54,
+     "stronger": 48,
+     "not_chasing": 32,
+     "signals": 32
     },
     "block": "היעד היומי הושג – סיים להיום",
     "first_signal": "10:10"
