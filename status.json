@@ -1,7 +1,7 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-11T15:30-05:00",
+ "generated_at": "2026-12-11T15:40-05:00",
  "mode": "paper",
  "paused": false,
  "market_open": true,
@@ -943,164 +943,7 @@
    "exit_reason": "מעבר למסחר יומי"
   }
  ],
- "candidates": [
-  {
-   "symbol": "FORM",
-   "name": "FormFactor",
-   "group": "US",
-   "price": 75.77,
-   "chg": 0.04151202749140892,
-   "rs": 0.03866897803656366,
-   "or_high": 74.45,
-   "or_low": 73.18,
-   "vwap": 75.44,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "EAT",
-   "name": "Brinker International",
-   "group": "US",
-   "price": 213.91,
-   "chg": 0.037995875288123315,
-   "rs": 0.035152825833278056,
-   "or_high": 210.34,
-   "or_low": 207.09,
-   "vwap": 212.48,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "EGO",
-   "name": "Eldorado Gold",
-   "group": "US",
-   "price": 30.31,
-   "chg": 0.03253278828138306,
-   "rs": 0.029689738826537804,
-   "or_high": 30.09,
-   "or_low": 29.25,
-   "vwap": 30.06,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "KLAC",
-   "name": "KLA",
-   "group": "US",
-   "price": 140.38,
-   "chg": 0.0321311716481012,
-   "rs": 0.02928812219325594,
-   "or_high": 139.99,
-   "or_low": 136.58,
-   "vwap": 140.33,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "MCHP",
-   "name": "Microchip Technology",
-   "group": "US",
-   "price": 58.97,
-   "chg": 0.030583711988815043,
-   "rs": 0.027740662533969784,
-   "or_high": 58.35,
-   "or_low": 57.37,
-   "vwap": 58.61,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "ON",
-   "name": "ON Semiconductor",
-   "group": "US",
-   "price": 63.17,
-   "chg": 0.025320564843369642,
-   "rs": 0.022477515388524383,
-   "or_high": 62.61,
-   "or_low": 61.6,
-   "vwap": 63.03,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "TKO",
-   "name": "TKO Group",
-   "group": "US",
-   "price": 213.15,
-   "chg": 0.02318548387096775,
-   "rs": 0.02034243441612249,
-   "or_high": 209.9,
-   "or_low": 209.05,
-   "vwap": 212.97,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "BYD",
-   "name": "Boyd Gaming",
-   "group": "US",
-   "price": 77.7,
-   "chg": 0.021159153633854677,
-   "rs": 0.018316104179009418,
-   "or_high": 77.09,
-   "or_low": 76.73,
-   "vwap": 77.39,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "NVDA",
-   "name": "NVIDIA",
-   "group": "US",
-   "price": 127.69,
-   "chg": 0.017936862244897878,
-   "rs": 0.015093812790052619,
-   "or_high": 126.44,
-   "or_low": 123.89,
-   "vwap": 126.58,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "CAMT",
-   "name": "Camtek",
-   "group": "IL",
-   "price": 84.49,
-   "chg": 0.015565839293226746,
-   "rs": 0.012722789838381487,
-   "or_high": 84.04,
-   "or_low": 81.83,
-   "vwap": 83.73,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "SIMO",
-   "name": "Silicon Motion",
-   "group": "US",
-   "price": 148.95,
-   "chg": 0.013403184106681065,
-   "rs": 0.010560134651835806,
-   "or_high": 146.95,
-   "or_low": 144.73,
-   "vwap": 148.7,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "MRVL",
-   "name": "Marvell Technology",
-   "group": "US",
-   "price": 147.1,
-   "chg": 0.013224962115993888,
-   "rs": 0.010381912661148629,
-   "or_high": 146.69,
-   "or_low": 142.41,
-   "vwap": 147.01,
-   "breakout": true,
-   "signal": true
-  }
- ],
+ "candidates": [],
  "actions": [],
  "diag": [
   {
@@ -1108,9 +951,9 @@
    "entries": 2,
    "net_pct": 0.01193,
    "target_hit": "11:40",
-   "market_runs": 37,
+   "market_runs": 38,
    "first_run": "09:30",
-   "last_run": "15:30",
+   "last_run": "15:40",
    "runs": 35,
    "last": "15:30",
    "spy_chg": 0.0028,
@@ -1308,13 +1151,12 @@
   "max_price": 250
  },
  "last_run": {
-  "at": "2026-12-11T15:30-05:00",
+  "at": "2026-12-11T15:40-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-11 15:30 NY | equity $103,801.03 cash $103,801.03 | open positions 0 | market OPEN",
+   "2026-12-11 15:40 NY | equity $103,801.03 cash $103,801.03 | open positions 0 | market OPEN",
    "Today after fees: $+23.86 (+1.19%) | fees $10.00",
-   "Daily target already reached – done for today.",
-   "Funnel: liquid 167, with_data 122, breakout 40, above_vwap 22, stronger 21, not_chasing 13, signals 13"
+   "End of day – already flat."
   ]
  }
 }

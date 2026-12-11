@@ -904,13 +904,12 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-11T15:30-05:00",
+  "at": "2026-12-11T15:40-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-11 15:30 NY | equity $103,801.03 cash $103,801.03 | open positions 0 | market OPEN",
+   "2026-12-11 15:40 NY | equity $103,801.03 cash $103,801.03 | open positions 0 | market OPEN",
    "Today after fees: $+23.86 (+1.19%) | fees $10.00",
-   "Daily target already reached – done for today.",
-   "Funnel: liquid 167, with_data 122, breakout 40, above_vwap 22, stronger 21, not_chasing 13, signals 13"
+   "End of day – already flat."
   ]
  },
  "swing_trades": [
@@ -1758,7 +1757,8 @@
     "15:00",
     "15:10",
     "15:20",
-    "15:30"
+    "15:30",
+    "15:40"
    ],
    "net": 23.86,
    "net_pct": 0.01193,
