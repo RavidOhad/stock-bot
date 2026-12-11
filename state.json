@@ -795,6 +795,38 @@
    "why": "פריצה מעל טווח הפתיחה $94.30, חזקה מה-S&P ב-6.3%",
    "exit_reason": "סגירת סוף יום",
    "pl_net": -61.16
+  },
+  {
+   "date": "2026-12-11",
+   "in": "10:10",
+   "symbol": "ARHS",
+   "name": "Arhaus",
+   "qty": 72.0,
+   "entry": 11.01,
+   "exit": 11.15,
+   "pl": 5.26,
+   "pl_gross": 10.26,
+   "fees": 5.0,
+   "pl_pct": 0.0129,
+   "why": "פריצה מעל טווח הפתיחה $10.96, חזקה מה-S&P ב-7.4%",
+   "exit_reason": "יעד יומי הושג (1.28% נטו) – רווח ננעל",
+   "pl_net": 5.26
+  },
+  {
+   "date": "2026-12-11",
+   "in": "10:10",
+   "symbol": "SHOP",
+   "name": "Shopify",
+   "qty": 5.0,
+   "entry": 153.03,
+   "exit": 157.75,
+   "pl": 18.6,
+   "pl_gross": 23.6,
+   "fees": 5.0,
+   "pl_pct": 0.0308,
+   "why": "פריצה מעל טווח הפתיחה $150.49, חזקה מה-S&P ב-4.7%",
+   "exit_reason": "יעד יומי הושג (1.28% נטו) – רווח ננעל",
+   "pl_net": 18.6
   }
  ],
  "history": [
@@ -868,18 +900,19 @@
   },
   {
    "d": "2026-12-11",
-   "eq": 103802.8
+   "eq": 103801.03
   }
  ],
  "last_run": {
-  "at": "2026-12-11T11:40-05:00",
+  "at": "2026-12-11T11:50-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-11 11:40 NY | equity $103,802.80 cash $102,209.48 | open positions 2 | market OPEN",
-   "Today after fees: $+25.62 (+1.28%) | fees $10.00",
-   "CLOSE ARHS | יעד יומי הושג (1.28% נטו) – רווח ננעל",
-   "CLOSE SHOP | יעד יומי הושג (1.28% נטו) – רווח ננעל",
-   "Daily target reached (1.28% net) – closing everything, done for today."
+   "2026-12-11 11:50 NY | equity $103,801.03 cash $103,801.03 | open positions 0 | market OPEN",
+   "CLOSED ARHS 72 @ 11.15 (in 11.01) P/L +5.26 | יעד יומי הושג (1.28% נטו) – רווח ננעל",
+   "CLOSED SHOP 5 @ 157.75 (in 153.03) P/L +18.60 | יעד יומי הושג (1.28% נטו) – רווח ננעל",
+   "Today after fees: $+23.86 (+1.19%) | fees $10.00",
+   "Daily target already reached – done for today.",
+   "Funnel: liquid 167, with_data 121, breakout 71, above_vwap 68, stronger 59, not_chasing 50, signals 50"
   ]
  },
  "swing_trades": [
@@ -984,28 +1017,7 @@
   }
  ],
  "archived_swing": true,
- "open": {
-  "ARHS": {
-   "date": "2026-12-11",
-   "time": "10:10",
-   "entry": 10.97,
-   "qty": 72,
-   "stop": 10.7,
-   "target": 11.52,
-   "why": "פריצה מעל טווח הפתיחה $10.96, חזקה מה-S&P ב-7.4%",
-   "exit_reason": "יעד יומי הושג (1.28% נטו) – רווח ננעל"
-  },
-  "SHOP": {
-   "date": "2026-12-11",
-   "time": "10:10",
-   "entry": 153.24,
-   "qty": 5,
-   "stop": 149.41,
-   "target": 160.9,
-   "why": "פריצה מעל טווח הפתיחה $150.49, חזקה מה-S&P ב-4.7%",
-   "exit_reason": "יעד יומי הושג (1.28% נטו) – רווח ננעל"
-  }
- },
+ "open": {},
  "days": {
   "2026-11-18": {
    "start_equity": 106531.15,
@@ -1725,27 +1737,28 @@
     "11:10",
     "11:20",
     "11:30",
-    "11:40"
+    "11:40",
+    "11:50"
    ],
-   "net": 25.62,
-   "net_pct": 0.01281,
+   "net": 23.86,
+   "net_pct": 0.01193,
    "fees": 10.0,
    "diag": {
-    "runs": 12,
-    "last": "11:30",
-    "spy_chg": 0.0093,
-    "spy_vs_vwap": 0.0061,
+    "runs": 13,
+    "last": "11:50",
+    "spy_chg": 0.0074,
+    "spy_vs_vwap": 0.003,
     "max_signals": 50,
     "funnel": {
      "liquid": 167,
      "with_data": 121,
-     "breakout": 74,
-     "above_vwap": 71,
-     "stronger": 62,
-     "not_chasing": 47,
-     "signals": 47
+     "breakout": 71,
+     "above_vwap": 68,
+     "stronger": 59,
+     "not_chasing": 50,
+     "signals": 50
     },
-    "block": "",
+    "block": "היעד היומי הושג – סיים להיום",
     "first_signal": "10:10"
    },
    "target_hit": "11:40"
