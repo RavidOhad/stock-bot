@@ -868,18 +868,16 @@
   },
   {
    "d": "2026-12-11",
-   "eq": 103767.17
+   "eq": 103775.85
   }
  ],
  "last_run": {
-  "at": "2026-12-11T10:10-05:00",
+  "at": "2026-12-11T10:20-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-11 10:10 NY | equity $103,767.17 cash $103,767.17 | open positions 0 | market OPEN",
-   "Today after fees: $+0.00 (+0.00%) | fees $0.00",
-   "Funnel: liquid 167, with_data 123, breakout 22, above_vwap 22, stronger 22, not_chasing 22, signals 22",
-   "BUY ARHS x72 @~10.97 stop 10.70 target 11.52",
-   "BUY SHOP x5 @~153.24 stop 149.41 target 160.90"
+   "2026-12-11 10:20 NY | equity $103,775.85 cash $102,209.48 | open positions 2 | market OPEN",
+   "Today after fees: $-1.32 (-0.07%) | fees $10.00",
+   "Funnel: liquid 167, with_data 123, breakout 28, above_vwap 28, stronger 26, not_chasing 26, signals 24"
   ]
  },
  "swing_trades": [
@@ -1714,25 +1712,26 @@
     "09:40",
     "09:50",
     "10:00",
-    "10:10"
+    "10:10",
+    "10:20"
    ],
-   "net": 0.0,
-   "net_pct": 0.0,
-   "fees": 0.0,
+   "net": -1.32,
+   "net_pct": -0.00066,
+   "fees": 10.0,
    "diag": {
-    "runs": 4,
-    "last": "10:10",
-    "spy_chg": 0.0007,
-    "spy_vs_vwap": 0.0004,
-    "max_signals": 22,
+    "runs": 5,
+    "last": "10:20",
+    "spy_chg": -0.0007,
+    "spy_vs_vwap": -0.001,
+    "max_signals": 24,
     "funnel": {
      "liquid": 167,
      "with_data": 123,
-     "breakout": 22,
-     "above_vwap": 22,
-     "stronger": 22,
-     "not_chasing": 22,
-     "signals": 22
+     "breakout": 28,
+     "above_vwap": 28,
+     "stronger": 26,
+     "not_chasing": 26,
+     "signals": 24
     },
     "block": "",
     "first_signal": "10:10"
