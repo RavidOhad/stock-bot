@@ -901,15 +901,18 @@
   {
    "d": "2026-12-11",
    "eq": 103801.03
+  },
+  {
+   "d": "2026-12-12",
+   "eq": 103801.03
   }
  ],
  "last_run": {
-  "at": "2026-12-11T15:50-05:00",
+  "at": "2026-12-12T01:16-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-11 15:50 NY | equity $103,801.03 cash $103,801.03 | open positions 0 | market OPEN",
-   "Today after fees: $+23.86 (+1.19%) | fees $10.00",
-   "End of day – already flat."
+   "2026-12-12 01:16 NY | equity $103,801.03 cash $103,801.03 | open positions 0 | market closed",
+   "Market closed – snapshot only."
   ]
  },
  "swing_trades": [
@@ -1783,6 +1786,11 @@
     "first_signal": "10:10"
    },
    "target_hit": "11:40"
+  },
+  "2026-12-12": {
+   "start_equity": 103767.17,
+   "entries": 0,
+   "symbols": []
   }
  },
  "daytrade_since": "2026-11-18",

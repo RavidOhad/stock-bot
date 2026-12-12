@@ -1,10 +1,10 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-11T15:50-05:00",
+ "generated_at": "2026-12-12T01:16-05:00",
  "mode": "paper",
  "paused": false,
- "market_open": true,
+ "market_open": false,
  "next_open": "2026-12-14T09:30:00-05:00",
  "account": {
   "equity": 103801.03,
@@ -33,14 +33,14 @@
   "fees_total": 10.0,
   "avg_win": 11.93,
   "avg_loss": null,
-  "today_realized": 23.86,
-  "today_net": 23.86,
-  "today_net_pct": 0.01193,
-  "today_fees": 10.0,
-  "target_hit": "11:40",
+  "today_realized": 0,
+  "today_net": null,
+  "today_net_pct": null,
+  "today_fees": null,
+  "target_hit": null,
   "days_target_hit": 1,
-  "today_trades": 2,
-  "today_entries": 2
+  "today_trades": 0,
+  "today_entries": 0
  },
  "positions": [],
  "history": [
@@ -114,6 +114,10 @@
   },
   {
    "d": "2026-12-11",
+   "eq": 103801.03
+  },
+  {
+   "d": "2026-12-12",
    "eq": 103801.03
   }
  ],
@@ -947,6 +951,16 @@
  "actions": [],
  "diag": [
   {
+   "date": "2026-12-12",
+   "entries": 0,
+   "net_pct": null,
+   "target_hit": null,
+   "market_runs": 0,
+   "first_run": "",
+   "last_run": "",
+   "runs": 0
+  },
+  {
    "date": "2026-12-11",
    "entries": 2,
    "net_pct": 0.01193,
@@ -1095,31 +1109,6 @@
    },
    "block": "שעה וחצי אחרונה – בלי כניסות חדשות",
    "first_signal": "10:10"
-  },
-  {
-   "date": "2026-12-03",
-   "entries": 7,
-   "net_pct": null,
-   "target_hit": null,
-   "market_runs": 40,
-   "first_run": "09:30",
-   "last_run": "15:50",
-   "runs": 37,
-   "last": "15:30",
-   "spy_chg": -0.0005,
-   "spy_vs_vwap": 0.0013,
-   "max_signals": 44,
-   "funnel": {
-    "liquid": 167,
-    "with_data": 167,
-    "breakout": 75,
-    "above_vwap": 65,
-    "stronger": 53,
-    "not_chasing": 33,
-    "signals": 31
-   },
-   "block": "שעה וחצי אחרונה – בלי כניסות חדשות",
-   "first_signal": "10:10"
   }
  ],
  "rules": {
@@ -1151,12 +1140,11 @@
   "max_price": 250
  },
  "last_run": {
-  "at": "2026-12-11T15:50-05:00",
+  "at": "2026-12-12T01:16-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-11 15:50 NY | equity $103,801.03 cash $103,801.03 | open positions 0 | market OPEN",
-   "Today after fees: $+23.86 (+1.19%) | fees $10.00",
-   "End of day – already flat."
+   "2026-12-12 01:16 NY | equity $103,801.03 cash $103,801.03 | open positions 0 | market closed",
+   "Market closed – snapshot only."
   ]
  }
 }
