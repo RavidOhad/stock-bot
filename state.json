@@ -908,18 +908,16 @@
   },
   {
    "d": "2026-12-14",
-   "eq": 103800.98
+   "eq": 103791.74
   }
  ],
  "last_run": {
-  "at": "2026-12-14T10:10-05:00",
+  "at": "2026-12-14T10:20-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-14 10:10 NY | equity $103,800.98 cash $103,800.98 | open positions 0 | market OPEN",
-   "Today after fees: $+0.00 (+0.00%) | fees $0.00",
-   "Funnel: liquid 167, with_data 122, breakout 8, above_vwap 8, stronger 4, not_chasing 4, signals 4",
-   "BUY ORA x11 @~85.40 stop 84.37 target 87.47",
-   "BUY GPN x11 @~88.50 stop 87.63 target 90.23"
+   "2026-12-14 10:20 NY | equity $103,791.74 cash $101,882.80 | open positions 2 | market OPEN",
+   "Today after fees: $-19.24 (-0.96%) | fees $10.00",
+   "Funnel: liquid 167, with_data 122, breakout 13, above_vwap 13, stronger 9, not_chasing 9, signals 7"
   ]
  },
  "swing_trades": [
@@ -1830,25 +1828,26 @@
     "09:40",
     "09:50",
     "10:00",
-    "10:10"
+    "10:10",
+    "10:20"
    ],
-   "net": 0.0,
-   "net_pct": 0.0,
-   "fees": 0.0,
+   "net": -19.24,
+   "net_pct": -0.00962,
+   "fees": 10.0,
    "diag": {
-    "runs": 4,
-    "last": "10:10",
-    "spy_chg": 0.0066,
-    "spy_vs_vwap": 0.0001,
-    "max_signals": 4,
+    "runs": 5,
+    "last": "10:20",
+    "spy_chg": 0.007,
+    "spy_vs_vwap": 0.0005,
+    "max_signals": 7,
     "funnel": {
      "liquid": 167,
      "with_data": 122,
-     "breakout": 8,
-     "above_vwap": 8,
-     "stronger": 4,
-     "not_chasing": 4,
-     "signals": 4
+     "breakout": 13,
+     "above_vwap": 13,
+     "stronger": 9,
+     "not_chasing": 9,
+     "signals": 7
     },
     "block": "",
     "first_signal": "10:10"
