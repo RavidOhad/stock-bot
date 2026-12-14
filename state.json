@@ -827,6 +827,22 @@
    "why": "פריצה מעל טווח הפתיחה $150.49, חזקה מה-S&P ב-4.7%",
    "exit_reason": "יעד יומי הושג (1.28% נטו) – רווח ננעל",
    "pl_net": 18.6
+  },
+  {
+   "date": "2026-12-14",
+   "in": "10:10",
+   "symbol": "GPN",
+   "name": "Global Payments",
+   "qty": 11.0,
+   "entry": 88.88,
+   "exit": 87.58,
+   "pl": -19.3,
+   "pl_gross": -14.3,
+   "fees": 5.0,
+   "pl_pct": -0.0146,
+   "why": "פריצה מעל טווח הפתיחה $88.05, חזקה מה-S&P ב-1.3%",
+   "exit_reason": "סטופ-לוס",
+   "pl_net": -19.3
   }
  ],
  "history": [
@@ -908,16 +924,18 @@
   },
   {
    "d": "2026-12-14",
-   "eq": 103791.36
+   "eq": 103787.34
   }
  ],
  "last_run": {
-  "at": "2026-12-14T10:50-05:00",
+  "at": "2026-12-14T11:00-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-14 10:50 NY | equity $103,791.36 cash $101,882.80 | open positions 2 | market OPEN",
-   "Today after fees: $-19.62 (-0.98%) | fees $10.00",
-   "Funnel: liquid 167, with_data 122, breakout 13, above_vwap 13, stronger 11, not_chasing 11, signals 9"
+   "2026-12-14 11:00 NY | equity $103,787.34 cash $102,846.18 | open positions 1 | market OPEN",
+   "CLOSED GPN 11 @ 87.58 (in 88.88) P/L -19.30 | סטופ-לוס",
+   "Today after fees: $-23.64 (-1.18%) | fees $10.00",
+   "Funnel: liquid 167, with_data 122, breakout 15, above_vwap 14, stronger 13, not_chasing 13, signals 12",
+   "BUY DDOG x4 @~182.59 stop 178.03 target 191.72"
   ]
  },
  "swing_trades": [
@@ -1032,14 +1050,14 @@
    "target": 87.47,
    "why": "פריצה מעל טווח הפתיחה $85.17, חזקה מה-S&P ב-4.2%"
   },
-  "GPN": {
+  "DDOG": {
    "date": "2026-12-14",
-   "time": "10:10",
-   "entry": 88.5,
-   "qty": 11,
-   "stop": 87.63,
-   "target": 90.23,
-   "why": "פריצה מעל טווח הפתיחה $88.05, חזקה מה-S&P ב-1.3%"
+   "time": "11:00",
+   "entry": 182.59,
+   "qty": 4,
+   "stop": 178.03,
+   "target": 191.72,
+   "why": "פריצה מעל טווח הפתיחה $181.86, חזקה מה-S&P ב-10.0%"
   }
  },
  "days": {
@@ -1818,10 +1836,11 @@
   },
   "2026-12-14": {
    "start_equity": 103800.98,
-   "entries": 2,
+   "entries": 3,
    "symbols": [
     "ORA",
-    "GPN"
+    "GPN",
+    "DDOG"
    ],
    "market_runs": [
     "09:30",
@@ -1832,25 +1851,26 @@
     "10:20",
     "10:30",
     "10:40",
-    "10:50"
+    "10:50",
+    "11:00"
    ],
-   "net": -19.62,
-   "net_pct": -0.00981,
+   "net": -23.64,
+   "net_pct": -0.01182,
    "fees": 10.0,
    "diag": {
-    "runs": 8,
-    "last": "10:50",
-    "spy_chg": 0.0046,
-    "spy_vs_vwap": -0.0018,
-    "max_signals": 10,
+    "runs": 9,
+    "last": "11:00",
+    "spy_chg": 0.0042,
+    "spy_vs_vwap": -0.002,
+    "max_signals": 12,
     "funnel": {
      "liquid": 167,
      "with_data": 122,
-     "breakout": 13,
-     "above_vwap": 13,
-     "stronger": 11,
-     "not_chasing": 11,
-     "signals": 9
+     "breakout": 15,
+     "above_vwap": 14,
+     "stronger": 13,
+     "not_chasing": 13,
+     "signals": 12
     },
     "block": "",
     "first_signal": "10:10"
