@@ -905,13 +905,17 @@
   {
    "d": "2026-12-12",
    "eq": 103801.03
+  },
+  {
+   "d": "2026-12-14",
+   "eq": 103800.98
   }
  ],
  "last_run": {
-  "at": "2026-12-12T01:16-05:00",
+  "at": "2026-12-14T08:00-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-12 01:16 NY | equity $103,801.03 cash $103,801.03 | open positions 0 | market closed",
+   "2026-12-14 08:00 NY | equity $103,800.98 cash $103,800.98 | open positions 0 | market closed",
    "Market closed – snapshot only."
   ]
  },
@@ -1789,6 +1793,11 @@
   },
   "2026-12-12": {
    "start_equity": 103767.17,
+   "entries": 0,
+   "symbols": []
+  },
+  "2026-12-14": {
+   "start_equity": 103800.98,
    "entries": 0,
    "symbols": []
   }
