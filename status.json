@@ -1,13 +1,13 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-14T15:30-05:00",
+ "generated_at": "2026-12-14T15:40-05:00",
  "mode": "paper",
  "paused": false,
  "market_open": true,
  "next_open": "2026-12-15T09:30:00-05:00",
  "account": {
-  "equity": 103768.22,
+  "equity": 103765.39,
   "cash": 102112.27,
   "last_equity": 103800.98
  },
@@ -18,12 +18,12 @@
  "virtual": {
   "capital": 2000,
   "since": "2026-12-09",
-  "equity": 1981.16
+  "equity": 1978.27
  },
  "eval_date": "2027-01-17",
  "perf": {
-  "total": -0.024319101361510498,
-  "day": -0.0003156039567255853
+  "total": -0.0243457104422401,
+  "day": -0.00034286766849400685
  },
  "stats": {
   "trades": 4,
@@ -34,8 +34,8 @@
   "avg_win": 11.93,
   "avg_loss": -21.19,
   "today_realized": -42.38,
-  "today_net": -52.77,
-  "today_net_pct": -0.02639,
+  "today_net": -55.59,
+  "today_net_pct": -0.0278,
   "today_fees": 20.0,
   "target_hit": null,
   "days_target_hit": 1,
@@ -49,10 +49,10 @@
    "group": "US",
    "qty": 3.0,
    "avg": 238.61,
-   "price": 237.715,
-   "value": 713.145,
-   "pl": -2.685,
-   "pl_pct": -0.00375,
+   "price": 238.07,
+   "value": 714.21,
+   "pl": -1.62,
+   "pl_pct": -0.00226,
    "stop": 232.71,
    "target": 250.61,
    "since": "12:50",
@@ -64,10 +64,10 @@
    "group": "IL",
    "qty": 11.0,
    "avg": 85.5,
-   "price": 85.715,
-   "value": 942.865,
-   "pl": 2.365,
-   "pl_pct": 0.00251,
+   "price": 85.355,
+   "value": 938.905,
+   "pl": -1.595,
+   "pl_pct": -0.0017,
    "stop": 84.37,
    "target": 87.47,
    "since": "10:10",
@@ -153,7 +153,7 @@
   },
   {
    "d": "2026-12-14",
-   "eq": 103768.22
+   "eq": 103765.39
   }
  ],
  "trades": [
@@ -1014,174 +1014,20 @@
    "exit_reason": "מעבר למסחר יומי"
   }
  ],
- "candidates": [
-  {
-   "symbol": "TEVA",
-   "name": "Teva Pharmaceutical",
-   "group": "IL",
-   "price": 38.61,
-   "chg": 0.03706688154713955,
-   "rs": 0.04370188544591325,
-   "or_high": 38.44,
-   "or_low": 37.4,
-   "vwap": 38.31,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "VST",
-   "name": "Vistra",
-   "group": "US",
-   "price": 129.41,
-   "chg": 0.03127739262092599,
-   "rs": 0.03791239651969969,
-   "or_high": 128.96,
-   "or_low": 125.72,
-   "vwap": 128.33,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "TKO",
-   "name": "TKO Group",
-   "group": "US",
-   "price": 219.28,
-   "chg": 0.021760402590745853,
-   "rs": 0.028395406489519548,
-   "or_high": 215.09,
-   "or_low": 212.73,
-   "vwap": 215.97,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "LEU",
-   "name": "Centrus Energy",
-   "group": "US",
-   "price": 72.35,
-   "chg": 0.0203074319560006,
-   "rs": 0.026942435854774294,
-   "or_high": 71.88,
-   "or_low": 69.15,
-   "vwap": 71.25,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "HWM",
-   "name": "Howmet Aerospace",
-   "group": "US",
-   "price": 238.86,
-   "chg": 0.019984627209838512,
-   "rs": 0.026619631108612207,
-   "or_high": 237.09,
-   "or_low": 232.49,
-   "vwap": 238.59,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "PLD",
-   "name": "Prologis",
-   "group": "US",
-   "price": 127.44,
-   "chg": 0.017404494830545847,
-   "rs": 0.02403949872931954,
-   "or_high": 127.03,
-   "or_low": 125.87,
-   "vwap": 127.32,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "AEP",
-   "name": "American Electric Power",
-   "group": "US",
-   "price": 123.05,
-   "chg": 0.01555793991416321,
-   "rs": 0.022192943812936905,
-   "or_high": 122.25,
-   "or_low": 121.28,
-   "vwap": 122.83,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "NBIX",
-   "name": "Neurocrine Biosciences",
-   "group": "US",
-   "price": 169.01,
-   "chg": 0.014526682273845903,
-   "rs": 0.021161686172619598,
-   "or_high": 166.06,
-   "or_low": 164.52,
-   "vwap": 167.5,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "CNM",
-   "name": "Core & Main",
-   "group": "US",
-   "price": 39.35,
-   "chg": 0.014044581883777996,
-   "rs": 0.02067958578255169,
-   "or_high": 38.99,
-   "or_low": 38.48,
-   "vwap": 39.07,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "NICE",
-   "name": "NICE",
-   "group": "IL",
-   "price": 84.95,
-   "chg": -0.0008233356857209051,
-   "rs": 0.00581166821305279,
-   "or_high": 84.91,
-   "or_low": 84.27,
-   "vwap": 84.71,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "LQDA",
-   "name": "Liquidia",
-   "group": "US",
-   "price": 66.58,
-   "chg": 0.09290873276428102,
-   "rs": 0.09954373666305472,
-   "or_high": 63.59,
-   "or_low": 62.23,
-   "vwap": 65.29,
-   "breakout": true,
-   "signal": false
-  },
-  {
-   "symbol": "DDOG",
-   "name": "Datadog",
-   "group": "US",
-   "price": 176.72,
-   "chg": 0.06882786984395795,
-   "rs": 0.07546287374273164,
-   "or_high": 181.86,
-   "or_low": 166.55,
-   "vwap": 179.32,
-   "breakout": false,
-   "signal": false
-  }
+ "candidates": [],
+ "actions": [
+  "מכירה CEG – סגירת סוף יום",
+  "מכירה ORA – סגירת סוף יום"
  ],
- "actions": [],
  "diag": [
   {
    "date": "2026-12-14",
    "entries": 4,
-   "net_pct": -0.02639,
+   "net_pct": -0.0278,
    "target_hit": null,
-   "market_runs": 37,
+   "market_runs": 38,
    "first_run": "09:30",
-   "last_run": "15:30",
+   "last_run": "15:40",
    "runs": 36,
    "last": "15:30",
    "spy_chg": -0.0066,
@@ -1364,13 +1210,13 @@
   "max_price": 250
  },
  "last_run": {
-  "at": "2026-12-14T15:30-05:00",
+  "at": "2026-12-14T15:40-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-14 15:30 NY | equity $103,768.21 cash $102,112.27 | open positions 2 | market OPEN",
-   "Today after fees: $-52.77 (-2.64%) | fees $20.00",
-   "Too close to the close for new entries.",
-   "Funnel: liquid 167, with_data 122, breakout 15, above_vwap 15, stronger 15, not_chasing 12, signals 10"
+   "2026-12-14 15:40 NY | equity $103,765.39 cash $102,112.27 | open positions 2 | market OPEN",
+   "Today after fees: $-55.59 (-2.78%) | fees $20.00",
+   "CLOSE CEG | סגירת סוף יום",
+   "CLOSE ORA | סגירת סוף יום"
   ]
  }
 }
