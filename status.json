@@ -1,13 +1,13 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-14T12:20-05:00",
+ "generated_at": "2026-12-14T12:30-05:00",
  "mode": "paper",
  "paused": false,
  "market_open": true,
  "next_open": "2026-12-15T09:30:00-05:00",
  "account": {
-  "equity": 103767.39,
+  "equity": 103765.85,
   "cash": 102828.1,
   "last_equity": 103800.98
  },
@@ -18,12 +18,12 @@
  "virtual": {
   "capital": 2000,
   "since": "2026-12-09",
-  "equity": 1980.27
+  "equity": 1978.73
  },
  "eval_date": "2027-01-17",
  "perf": {
-  "total": -0.024326905438190938,
-  "day": -0.00032360002766829155
+  "total": -0.024341385291308693,
+  "day": -0.0003384361111040679
  },
  "stats": {
   "trades": 4,
@@ -34,8 +34,8 @@
   "avg_win": 11.93,
   "avg_loss": -21.19,
   "today_realized": -42.38,
-  "today_net": -48.59,
-  "today_net_pct": -0.02429,
+  "today_net": -50.13,
+  "today_net_pct": -0.02506,
   "today_fees": 15.0,
   "target_hit": null,
   "days_target_hit": 1,
@@ -49,10 +49,10 @@
    "group": "IL",
    "qty": 11.0,
    "avg": 85.5,
-   "price": 85.39,
-   "value": 939.29,
-   "pl": -1.21,
-   "pl_pct": -0.00129,
+   "price": 85.25,
+   "value": 937.75,
+   "pl": -2.75,
+   "pl_pct": -0.00292,
    "stop": 84.37,
    "target": 87.47,
    "since": "10:10",
@@ -138,7 +138,7 @@
   },
   {
    "d": "2026-12-14",
-   "eq": 103767.39
+   "eq": 103765.85
   }
  ],
  "trades": [
@@ -1001,28 +1001,15 @@
  ],
  "candidates": [
   {
-   "symbol": "LQDA",
-   "name": "Liquidia",
-   "group": "US",
-   "price": 64.18,
-   "chg": 0.053512803676953435,
-   "rs": 0.059552358507888425,
-   "or_high": 63.59,
-   "or_low": 62.23,
-   "vwap": 63.57,
-   "breakout": true,
-   "signal": true
-  },
-  {
    "symbol": "CEG",
    "name": "Constellation Energy",
    "group": "US",
-   "price": 236.93,
-   "chg": 0.04882691456396637,
-   "rs": 0.05486646939490136,
+   "price": 237.07,
+   "chg": 0.049446657813191575,
+   "rs": 0.05705989946627166,
    "or_high": 235.58,
    "or_low": 226.34,
-   "vwap": 234.87,
+   "vwap": 234.92,
    "breakout": true,
    "signal": true
   },
@@ -1032,7 +1019,7 @@
    "group": "IL",
    "price": 65.63,
    "chg": 0.0359905288082083,
-   "rs": 0.04203008363914329,
+   "rs": 0.04360377046128838,
    "or_high": 65.56,
    "or_low": 64.29,
    "vwap": 65.41,
@@ -1043,25 +1030,12 @@
    "symbol": "URGN",
    "name": "UroGen Pharma",
    "group": "IL",
-   "price": 28.96,
-   "chg": 0.028957186001066004,
-   "rs": 0.034996740832000994,
+   "price": 29.04,
+   "chg": 0.031621957718955374,
+   "rs": 0.039235199372035456,
    "or_high": 28.49,
    "or_low": 27.94,
-   "vwap": 28.13,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "HWM",
-   "name": "Howmet Aerospace",
-   "group": "US",
-   "price": 238.18,
-   "chg": 0.017080877957126983,
-   "rs": 0.023120432788061973,
-   "or_high": 237.09,
-   "or_low": 232.49,
-   "vwap": 237.17,
+   "vwap": 28.2,
    "breakout": true,
    "signal": true
   },
@@ -1069,12 +1043,25 @@
    "symbol": "PLD",
    "name": "Prologis",
    "group": "US",
-   "price": 127.33,
-   "chg": 0.01660612350804347,
-   "rs": 0.02264567833897846,
+   "price": 127.28,
+   "chg": 0.01616701928066755,
+   "rs": 0.023780260933747632,
    "or_high": 127.03,
    "or_low": 125.87,
-   "vwap": 127.22,
+   "vwap": 127.23,
+   "breakout": true,
+   "signal": true
+  },
+  {
+   "symbol": "HWM",
+   "name": "Howmet Aerospace",
+   "group": "US",
+   "price": 237.81,
+   "chg": 0.015500896746092785,
+   "rs": 0.023114138399172868,
+   "or_high": 237.09,
+   "or_low": 232.49,
+   "vwap": 237.17,
    "breakout": true,
    "signal": true
   },
@@ -1082,25 +1069,12 @@
    "symbol": "AEP",
    "name": "American Electric Power",
    "group": "US",
-   "price": 122.81,
-   "chg": 0.013618355893034062,
-   "rs": 0.019657910723969052,
+   "price": 122.82,
+   "chg": 0.013700891383294778,
+   "rs": 0.02131413303637486,
    "or_high": 122.25,
    "or_low": 121.28,
-   "vwap": 122.51,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "NBIX",
-   "name": "Neurocrine Biosciences",
-   "group": "US",
-   "price": 168.78,
-   "chg": 0.013146047181703535,
-   "rs": 0.019185602012638525,
-   "or_high": 166.06,
-   "or_low": 164.52,
-   "vwap": 166.59,
+   "vwap": 122.52,
    "breakout": true,
    "signal": true
   },
@@ -1110,7 +1084,7 @@
    "group": "US",
    "price": 59.19,
    "chg": 0.011967857753462097,
-   "rs": 0.018007412584397087,
+   "rs": 0.01958109940654218,
    "or_high": 59.11,
    "or_low": 58.59,
    "vwap": 59.18,
@@ -1118,15 +1092,28 @@
    "signal": true
   },
   {
+   "symbol": "NBIX",
+   "name": "Neurocrine Biosciences",
+   "group": "US",
+   "price": 167.94,
+   "chg": 0.008103727714748654,
+   "rs": 0.015716969367828737,
+   "or_high": 166.06,
+   "or_low": 164.52,
+   "vwap": 166.68,
+   "breakout": true,
+   "signal": true
+  },
+  {
    "symbol": "DDOG",
    "name": "Datadog",
    "group": "US",
-   "price": 178.1,
-   "chg": 0.07717430748760123,
-   "rs": 0.08321386231853622,
+   "price": 177.09,
+   "chg": 0.07103544211926938,
+   "rs": 0.07864868377234946,
    "or_high": 181.86,
    "or_low": 166.55,
-   "vwap": 180.42,
+   "vwap": 180.34,
    "breakout": false,
    "signal": false
   },
@@ -1134,12 +1121,12 @@
    "symbol": "INCY",
    "name": "Incyte",
    "group": "US",
-   "price": 123.43,
-   "chg": 0.058576329331046395,
-   "rs": 0.06461588416198139,
+   "price": 123.01,
+   "chg": 0.054974271012006914,
+   "rs": 0.062587512665087,
    "or_high": 125.22,
    "or_low": 117.84,
-   "vwap": 123.97,
+   "vwap": 123.96,
    "breakout": false,
    "signal": false
   },
@@ -1147,43 +1134,54 @@
    "symbol": "SMTC",
    "name": "Semtech",
    "group": "US",
-   "price": 109.23,
-   "chg": 0.048874165826491955,
-   "rs": 0.054913720657426945,
+   "price": 108.97,
+   "chg": 0.046329636564405474,
+   "rs": 0.05394287821748556,
    "or_high": 112.03,
    "or_low": 107.08,
-   "vwap": 111.21,
+   "vwap": 111.14,
    "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "ORA",
+   "name": "Ormat Technologies",
+   "group": "IL",
+   "price": 85.21,
+   "chg": 0.04590646863876269,
+   "rs": 0.05351971029184277,
+   "or_high": 85.17,
+   "or_low": 83.56,
+   "vwap": 85.13,
+   "breakout": true,
    "signal": false
   }
  ],
- "actions": [
-  "הפסד DDOG: $-23 (סטופ-לוס)"
- ],
+ "actions": [],
  "diag": [
   {
    "date": "2026-12-14",
    "entries": 3,
-   "net_pct": -0.02429,
+   "net_pct": -0.02506,
    "target_hit": null,
-   "market_runs": 18,
+   "market_runs": 19,
    "first_run": "09:30",
-   "last_run": "12:20",
-   "runs": 17,
-   "last": "12:20",
-   "spy_chg": -0.006,
-   "spy_vs_vwap": -0.0092,
+   "last_run": "12:30",
+   "runs": 18,
+   "last": "12:30",
+   "spy_chg": -0.0076,
+   "spy_vs_vwap": -0.0103,
    "max_signals": 14,
    "funnel": {
     "liquid": 167,
     "with_data": 122,
-    "breakout": 11,
-    "above_vwap": 11,
-    "stronger": 11,
-    "not_chasing": 10,
-    "signals": 9
+    "breakout": 10,
+    "above_vwap": 10,
+    "stronger": 10,
+    "not_chasing": 9,
+    "signals": 8
    },
-   "block": "השוק חלש היום (S&P -0.6%) – לא נכנסים",
+   "block": "השוק חלש היום (S&P -0.8%) – לא נכנסים",
    "first_signal": "10:10"
   },
   {
@@ -1351,14 +1349,13 @@
   "max_price": 250
  },
  "last_run": {
-  "at": "2026-12-14T12:20-05:00",
+  "at": "2026-12-14T12:30-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-14 12:20 NY | equity $103,767.39 cash $102,828.10 | open positions 1 | market OPEN",
-   "CLOSED DDOG 4 @ 177.97 (in 182.49) P/L -23.08 | סטופ-לוס",
-   "Today after fees: $-48.59 (-2.43%) | fees $15.00",
-   "Market filter (soft): SPY -0.60% today – no new long entries.",
-   "Funnel: liquid 167, with_data 122, breakout 11, above_vwap 11, stronger 11, not_chasing 10, signals 9"
+   "2026-12-14 12:30 NY | equity $103,765.85 cash $102,828.10 | open positions 1 | market OPEN",
+   "Today after fees: $-50.13 (-2.51%) | fees $15.00",
+   "Market filter (soft): SPY -0.76% today – no new long entries.",
+   "Funnel: liquid 167, with_data 122, breakout 10, above_vwap 10, stronger 10, not_chasing 9, signals 8"
   ]
  }
 }
