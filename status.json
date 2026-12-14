@@ -1,14 +1,14 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-14T15:40-05:00",
+ "generated_at": "2026-12-14T15:50-05:00",
  "mode": "paper",
  "paused": false,
  "market_open": true,
  "next_open": "2026-12-15T09:30:00-05:00",
  "account": {
-  "equity": 103765.39,
-  "cash": 102112.27,
+  "equity": 103764.86,
+  "cash": 103764.86,
   "last_equity": 103800.98
  },
  "start": {
@@ -18,62 +18,31 @@
  "virtual": {
   "capital": 2000,
   "since": "2026-12-09",
-  "equity": 1978.27
+  "equity": 1967.74
  },
  "eval_date": "2027-01-17",
  "perf": {
-  "total": -0.0243457104422401,
-  "day": -0.00034286766849400685
+  "total": -0.024350693768313114,
+  "day": -0.0003479735933128447
  },
  "stats": {
-  "trades": 4,
+  "trades": 6,
   "wins": 2,
-  "win_rate": 0.5,
-  "realized": -18.52,
-  "fees_total": 20.0,
+  "win_rate": 0.3333333333333333,
+  "realized": -32.26,
+  "fees_total": 30.0,
   "avg_win": 11.93,
-  "avg_loss": -21.19,
-  "today_realized": -42.38,
-  "today_net": -55.59,
-  "today_net_pct": -0.0278,
+  "avg_loss": -14.03,
+  "today_realized": -56.12,
+  "today_net": -56.12,
+  "today_net_pct": -0.02806,
   "today_fees": 20.0,
   "target_hit": null,
   "days_target_hit": 1,
-  "today_trades": 2,
+  "today_trades": 4,
   "today_entries": 4
  },
- "positions": [
-  {
-   "symbol": "CEG",
-   "name": "Constellation Energy",
-   "group": "US",
-   "qty": 3.0,
-   "avg": 238.61,
-   "price": 238.07,
-   "value": 714.21,
-   "pl": -1.62,
-   "pl_pct": -0.00226,
-   "stop": 232.71,
-   "target": 250.61,
-   "since": "12:50",
-   "why": "פריצה מעל טווח הפתיחה $235.58, חזקה מה-S&P ב-6.2%"
-  },
-  {
-   "symbol": "ORA",
-   "name": "Ormat Technologies",
-   "group": "IL",
-   "qty": 11.0,
-   "avg": 85.5,
-   "price": 85.355,
-   "value": 938.905,
-   "pl": -1.595,
-   "pl_pct": -0.0017,
-   "stop": 84.37,
-   "target": 87.47,
-   "since": "10:10",
-   "why": "פריצה מעל טווח הפתיחה $85.17, חזקה מה-S&P ב-4.2%"
-  }
- ],
+ "positions": [],
  "history": [
   {
    "d": "2026-11-18",
@@ -153,10 +122,42 @@
   },
   {
    "d": "2026-12-14",
-   "eq": 103765.39
+   "eq": 103764.86
   }
  ],
  "trades": [
+  {
+   "date": "2026-12-14",
+   "in": "12:50",
+   "symbol": "CEG",
+   "name": "Constellation Energy",
+   "qty": 3.0,
+   "entry": 238.61,
+   "exit": 238.06,
+   "pl": -6.65,
+   "pl_gross": -1.65,
+   "fees": 5.0,
+   "pl_pct": -0.0023,
+   "why": "פריצה מעל טווח הפתיחה $235.58, חזקה מה-S&P ב-6.2%",
+   "exit_reason": "סגירת סוף יום",
+   "pl_net": -6.65
+  },
+  {
+   "date": "2026-12-14",
+   "in": "10:10",
+   "symbol": "ORA",
+   "name": "Ormat Technologies",
+   "qty": 11.0,
+   "entry": 85.5,
+   "exit": 85.31,
+   "pl": -7.09,
+   "pl_gross": -2.09,
+   "fees": 5.0,
+   "pl_pct": -0.0022,
+   "why": "פריצה מעל טווח הפתיחה $85.17, חזקה מה-S&P ב-4.2%",
+   "exit_reason": "סגירת סוף יום",
+   "pl_net": -7.09
+  },
   {
    "date": "2026-12-14",
    "in": "11:00",
@@ -1016,18 +1017,18 @@
  ],
  "candidates": [],
  "actions": [
-  "מכירה CEG – סגירת סוף יום",
-  "מכירה ORA – סגירת סוף יום"
+  "הפסד ORA: $-7 (סגירת סוף יום)",
+  "הפסד CEG: $-7 (סגירת סוף יום)"
  ],
  "diag": [
   {
    "date": "2026-12-14",
    "entries": 4,
-   "net_pct": -0.0278,
+   "net_pct": -0.02806,
    "target_hit": null,
-   "market_runs": 38,
+   "market_runs": 39,
    "first_run": "09:30",
-   "last_run": "15:40",
+   "last_run": "15:50",
    "runs": 36,
    "last": "15:30",
    "spy_chg": -0.0066,
@@ -1210,13 +1211,14 @@
   "max_price": 250
  },
  "last_run": {
-  "at": "2026-12-14T15:40-05:00",
+  "at": "2026-12-14T15:50-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-14 15:40 NY | equity $103,765.39 cash $102,112.27 | open positions 2 | market OPEN",
-   "Today after fees: $-55.59 (-2.78%) | fees $20.00",
-   "CLOSE CEG | סגירת סוף יום",
-   "CLOSE ORA | סגירת סוף יום"
+   "2026-12-14 15:50 NY | equity $103,764.86 cash $103,764.86 | open positions 0 | market OPEN",
+   "CLOSED ORA 11 @ 85.31 (in 85.50) P/L -7.09 | סגירת סוף יום",
+   "CLOSED CEG 3 @ 238.06 (in 238.61) P/L -6.65 | סגירת סוף יום",
+   "Today after fees: $-56.12 (-2.81%) | fees $20.00",
+   "End of day – already flat."
   ]
  }
 }
