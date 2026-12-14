@@ -940,17 +940,17 @@
   },
   {
    "d": "2026-12-14",
-   "eq": 103764.86
+   "eq": 103761.68
   }
  ],
  "last_run": {
-  "at": "2026-12-14T12:50-05:00",
+  "at": "2026-12-14T13:00-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-14 12:50 NY | equity $103,764.86 cash $102,828.10 | open positions 1 | market OPEN",
-   "Today after fees: $-51.12 (-2.56%) | fees $15.00",
-   "Funnel: liquid 167, with_data 122, breakout 11, above_vwap 11, stronger 11, not_chasing 9, signals 8",
-   "BUY CEG x3 @~238.68 stop 232.71 target 250.61"
+   "2026-12-14 13:00 NY | equity $103,761.68 cash $102,112.27 | open positions 2 | market OPEN",
+   "Today after fees: $-59.30 (-2.96%) | fees $20.00",
+   "Market filter (soft): SPY -0.67% today – no new long entries.",
+   "Funnel: liquid 167, with_data 122, breakout 9, above_vwap 9, stronger 9, not_chasing 8, signals 7"
   ]
  },
  "swing_trades": [
@@ -1879,27 +1879,28 @@
     "12:20",
     "12:30",
     "12:40",
-    "12:50"
+    "12:50",
+    "13:00"
    ],
-   "net": -51.12,
-   "net_pct": -0.02556,
-   "fees": 15.0,
+   "net": -59.3,
+   "net_pct": -0.02965,
+   "fees": 20.0,
    "diag": {
-    "runs": 20,
-    "last": "12:50",
-    "spy_chg": -0.005,
-    "spy_vs_vwap": -0.007,
+    "runs": 21,
+    "last": "13:00",
+    "spy_chg": -0.0067,
+    "spy_vs_vwap": -0.0086,
     "max_signals": 14,
     "funnel": {
      "liquid": 167,
      "with_data": 122,
-     "breakout": 11,
-     "above_vwap": 11,
-     "stronger": 11,
-     "not_chasing": 9,
-     "signals": 8
+     "breakout": 9,
+     "above_vwap": 9,
+     "stronger": 9,
+     "not_chasing": 8,
+     "signals": 7
     },
-    "block": "",
+    "block": "השוק חלש היום (S&P -0.7%) – לא נכנסים",
     "first_signal": "10:10"
    }
   }
