@@ -940,17 +940,17 @@
   },
   {
    "d": "2026-12-14",
-   "eq": 103766.24
+   "eq": 103764.86
   }
  ],
  "last_run": {
-  "at": "2026-12-14T12:40-05:00",
+  "at": "2026-12-14T12:50-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-14 12:40 NY | equity $103,766.24 cash $102,828.10 | open positions 1 | market OPEN",
-   "Today after fees: $-49.74 (-2.49%) | fees $15.00",
-   "Market filter (soft): SPY -0.52% today – no new long entries.",
-   "Funnel: liquid 167, with_data 122, breakout 11, above_vwap 11, stronger 11, not_chasing 10, signals 9"
+   "2026-12-14 12:50 NY | equity $103,764.86 cash $102,828.10 | open positions 1 | market OPEN",
+   "Today after fees: $-51.12 (-2.56%) | fees $15.00",
+   "Funnel: liquid 167, with_data 122, breakout 11, above_vwap 11, stronger 11, not_chasing 9, signals 8",
+   "BUY CEG x3 @~238.68 stop 232.71 target 250.61"
   ]
  },
  "swing_trades": [
@@ -1064,6 +1064,15 @@
    "stop": 84.37,
    "target": 87.47,
    "why": "פריצה מעל טווח הפתיחה $85.17, חזקה מה-S&P ב-4.2%"
+  },
+  "CEG": {
+   "date": "2026-12-14",
+   "time": "12:50",
+   "entry": 238.68,
+   "qty": 3,
+   "stop": 232.71,
+   "target": 250.61,
+   "why": "פריצה מעל טווח הפתיחה $235.58, חזקה מה-S&P ב-6.2%"
   }
  },
  "days": {
@@ -1842,11 +1851,12 @@
   },
   "2026-12-14": {
    "start_equity": 103800.98,
-   "entries": 3,
+   "entries": 4,
    "symbols": [
     "ORA",
     "GPN",
-    "DDOG"
+    "DDOG",
+    "CEG"
    ],
    "market_runs": [
     "09:30",
@@ -1868,16 +1878,17 @@
     "12:10",
     "12:20",
     "12:30",
-    "12:40"
+    "12:40",
+    "12:50"
    ],
-   "net": -49.74,
-   "net_pct": -0.02487,
+   "net": -51.12,
+   "net_pct": -0.02556,
    "fees": 15.0,
    "diag": {
-    "runs": 19,
-    "last": "12:40",
-    "spy_chg": -0.0052,
-    "spy_vs_vwap": -0.0075,
+    "runs": 20,
+    "last": "12:50",
+    "spy_chg": -0.005,
+    "spy_vs_vwap": -0.007,
     "max_signals": 14,
     "funnel": {
      "liquid": 167,
@@ -1885,10 +1896,10 @@
      "breakout": 11,
      "above_vwap": 11,
      "stronger": 11,
-     "not_chasing": 10,
-     "signals": 9
+     "not_chasing": 9,
+     "signals": 8
     },
-    "block": "השוק חלש היום (S&P -0.5%) – לא נכנסים",
+    "block": "",
     "first_signal": "10:10"
    }
   }
