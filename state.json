@@ -843,6 +843,22 @@
    "why": "פריצה מעל טווח הפתיחה $88.05, חזקה מה-S&P ב-1.3%",
    "exit_reason": "סטופ-לוס",
    "pl_net": -19.3
+  },
+  {
+   "date": "2026-12-14",
+   "in": "11:00",
+   "symbol": "DDOG",
+   "name": "Datadog",
+   "qty": 4.0,
+   "entry": 182.49,
+   "exit": 177.97,
+   "pl": -23.08,
+   "pl_gross": -18.08,
+   "fees": 5.0,
+   "pl_pct": -0.0248,
+   "why": "פריצה מעל טווח הפתיחה $181.86, חזקה מה-S&P ב-10.0%",
+   "exit_reason": "סטופ-לוס",
+   "pl_net": -23.08
   }
  ],
  "history": [
@@ -924,16 +940,18 @@
   },
   {
    "d": "2026-12-14",
-   "eq": 103769.41
+   "eq": 103767.39
   }
  ],
  "last_run": {
-  "at": "2026-12-14T12:10-05:00",
+  "at": "2026-12-14T12:20-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-14 12:10 NY | equity $103,769.41 cash $102,116.22 | open positions 2 | market OPEN",
-   "Today after fees: $-46.57 (-2.33%) | fees $15.00",
-   "Funnel: liquid 167, with_data 122, breakout 13, above_vwap 12, stronger 12, not_chasing 11, signals 10"
+   "2026-12-14 12:20 NY | equity $103,767.39 cash $102,828.10 | open positions 1 | market OPEN",
+   "CLOSED DDOG 4 @ 177.97 (in 182.49) P/L -23.08 | סטופ-לוס",
+   "Today after fees: $-48.59 (-2.43%) | fees $15.00",
+   "Market filter (soft): SPY -0.60% today – no new long entries.",
+   "Funnel: liquid 167, with_data 122, breakout 11, above_vwap 11, stronger 11, not_chasing 10, signals 9"
   ]
  },
  "swing_trades": [
@@ -1047,15 +1065,6 @@
    "stop": 84.37,
    "target": 87.47,
    "why": "פריצה מעל טווח הפתיחה $85.17, חזקה מה-S&P ב-4.2%"
-  },
-  "DDOG": {
-   "date": "2026-12-14",
-   "time": "11:00",
-   "entry": 182.59,
-   "qty": 4,
-   "stop": 178.03,
-   "target": 191.72,
-   "why": "פריצה מעל טווח הפתיחה $181.86, חזקה מה-S&P ב-10.0%"
   }
  },
  "days": {
@@ -1857,27 +1866,28 @@
     "11:40",
     "11:50",
     "12:00",
-    "12:10"
+    "12:10",
+    "12:20"
    ],
-   "net": -46.57,
-   "net_pct": -0.02329,
+   "net": -48.59,
+   "net_pct": -0.02429,
    "fees": 15.0,
    "diag": {
-    "runs": 16,
-    "last": "12:10",
-    "spy_chg": -0.0032,
-    "spy_vs_vwap": -0.0069,
+    "runs": 17,
+    "last": "12:20",
+    "spy_chg": -0.006,
+    "spy_vs_vwap": -0.0092,
     "max_signals": 14,
     "funnel": {
      "liquid": 167,
      "with_data": 122,
-     "breakout": 13,
-     "above_vwap": 12,
-     "stronger": 12,
-     "not_chasing": 11,
-     "signals": 10
+     "breakout": 11,
+     "above_vwap": 11,
+     "stronger": 11,
+     "not_chasing": 10,
+     "signals": 9
     },
-    "block": "",
+    "block": "השוק חלש היום (S&P -0.6%) – לא נכנסים",
     "first_signal": "10:10"
    }
   }
