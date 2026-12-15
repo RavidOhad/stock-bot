@@ -1,14 +1,14 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-15T15:40-05:00",
+ "generated_at": "2026-12-15T15:50-05:00",
  "mode": "paper",
  "paused": false,
  "market_open": true,
  "next_open": "2026-12-16T09:30:00-05:00",
  "account": {
-  "equity": 103768.68,
-  "cash": 103002.46,
+  "equity": 103768.5,
+  "cash": 103768.5,
   "last_equity": 103764.78
  },
  "start": {
@@ -18,47 +18,31 @@
  "virtual": {
   "capital": 2000,
   "since": "2026-12-09",
-  "equity": 1956.64
+  "equity": 1951.46
  },
  "eval_date": "2027-01-17",
  "perf": {
-  "total": -0.024314776210579203,
-  "day": 3.758500716721791e-05
+  "total": -0.024316468660943613,
+  "day": 3.5850314528795835e-05
  },
  "stats": {
-  "trades": 9,
+  "trades": 10,
   "wins": 3,
-  "win_rate": 0.3333333333333333,
-  "realized": -42.45,
-  "fees_total": 45.0,
+  "win_rate": 0.3,
+  "realized": -48.54,
+  "fees_total": 50.0,
   "avg_win": 18.82,
-  "avg_loss": -16.48,
-  "today_realized": -10.19,
-  "today_net": -16.3,
-  "today_net_pct": -0.00815,
+  "avg_loss": -15.0,
+  "today_realized": -16.28,
+  "today_net": -16.28,
+  "today_net_pct": -0.00814,
   "today_fees": 20.0,
   "target_hit": null,
   "days_target_hit": 1,
-  "today_trades": 3,
+  "today_trades": 4,
   "today_entries": 4
  },
- "positions": [
-  {
-   "symbol": "ORCL",
-   "name": "Oracle",
-   "group": "US",
-   "qty": 7.0,
-   "avg": 109.59,
-   "price": 109.46,
-   "value": 766.22,
-   "pl": -0.91,
-   "pl_pct": -0.00119,
-   "stop": 106.99,
-   "target": 115.22,
-   "since": "13:10",
-   "why": "פריצה מעל טווח הפתיחה $109.36, חזקה מה-S&P ב-11.7%"
-  }
- ],
+ "positions": [],
  "history": [
   {
    "d": "2026-11-18",
@@ -142,10 +126,26 @@
   },
   {
    "d": "2026-12-15",
-   "eq": 103768.68
+   "eq": 103768.5
   }
  ],
  "trades": [
+  {
+   "date": "2026-12-15",
+   "in": "13:10",
+   "symbol": "ORCL",
+   "name": "Oracle",
+   "qty": 7.0,
+   "entry": 109.59,
+   "exit": 109.43,
+   "pl": -6.09,
+   "pl_gross": -1.09,
+   "fees": 5.0,
+   "pl_pct": -0.0014,
+   "why": "פריצה מעל טווח הפתיחה $109.36, חזקה מה-S&P ב-11.7%",
+   "exit_reason": "סגירת סוף יום",
+   "pl_net": -6.09
+  },
   {
    "date": "2026-12-15",
    "in": "11:20",
@@ -1085,17 +1085,17 @@
  ],
  "candidates": [],
  "actions": [
-  "מכירה ORCL – סגירת סוף יום"
+  "הפסד ORCL: $-6 (סגירת סוף יום)"
  ],
  "diag": [
   {
    "date": "2026-12-15",
    "entries": 4,
-   "net_pct": -0.00815,
+   "net_pct": -0.00814,
    "target_hit": null,
-   "market_runs": 38,
+   "market_runs": 39,
    "first_run": "09:30",
-   "last_run": "15:40",
+   "last_run": "15:50",
    "runs": 36,
    "last": "15:30",
    "spy_chg": -0.0074,
@@ -1278,12 +1278,13 @@
   "max_price": 250
  },
  "last_run": {
-  "at": "2026-12-15T15:40-05:00",
+  "at": "2026-12-15T15:50-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-15 15:40 NY | equity $103,768.48 cash $103,002.46 | open positions 1 | market OPEN",
-   "Today after fees: $-16.30 (-0.82%) | fees $20.00",
-   "CLOSE ORCL | סגירת סוף יום"
+   "2026-12-15 15:50 NY | equity $103,768.50 cash $103,768.50 | open positions 0 | market OPEN",
+   "CLOSED ORCL 7 @ 109.43 (in 109.59) P/L -6.09 | סגירת סוף יום",
+   "Today after fees: $-16.28 (-0.81%) | fees $20.00",
+   "End of day – already flat."
   ]
  }
 }
