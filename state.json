@@ -1008,17 +1008,17 @@
   },
   {
    "d": "2026-12-15",
-   "eq": 103781.65
+   "eq": 103790.47
   }
  ],
  "last_run": {
-  "at": "2026-12-15T13:00-05:00",
+  "at": "2026-12-15T13:10-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-15 13:00 NY | equity $103,781.74 cash $103,028.35 | open positions 1 | market OPEN",
-   "Today after fees: $+1.96 (+0.10%) | fees $15.00",
-   "Market filter (soft): SPY -0.71% today – no new long entries.",
-   "Funnel: liquid 167, with_data 121, breakout 19, above_vwap 19, stronger 18, not_chasing 15, signals 15"
+   "2026-12-15 13:10 NY | equity $103,790.65 cash $103,028.35 | open positions 1 | market OPEN",
+   "Today after fees: $+10.87 (+0.54%) | fees $15.00",
+   "Funnel: liquid 167, with_data 121, breakout 27, above_vwap 27, stronger 26, not_chasing 22, signals 21",
+   "BUY ORCL x7 @~109.73 stop 106.99 target 115.22"
   ]
  },
  "swing_trades": [
@@ -1132,6 +1132,15 @@
    "stop": 41.2,
    "target": 44.37,
    "why": "פריצה מעל טווח הפתיחה $42.25, חזקה מה-S&P ב-7.0%"
+  },
+  "ORCL": {
+   "date": "2026-12-15",
+   "time": "13:10",
+   "entry": 109.73,
+   "qty": 7,
+   "stop": 106.99,
+   "target": 115.22,
+   "why": "פריצה מעל טווח הפתיחה $109.36, חזקה מה-S&P ב-11.7%"
   }
  },
  "days": {
@@ -1982,11 +1991,12 @@
   },
   "2026-12-15": {
    "start_equity": 103764.78,
-   "entries": 3,
+   "entries": 4,
    "symbols": [
     "RBRK",
     "TEVA",
-    "CRWV"
+    "CRWV",
+    "ORCL"
    ],
    "market_runs": [
     "09:30",
@@ -2010,27 +2020,28 @@
     "12:30",
     "12:40",
     "12:50",
-    "13:00"
+    "13:00",
+    "13:10"
    ],
-   "net": 1.96,
-   "net_pct": 0.00098,
+   "net": 10.87,
+   "net_pct": 0.00543,
    "fees": 15.0,
    "diag": {
-    "runs": 21,
-    "last": "13:00",
-    "spy_chg": -0.0071,
-    "spy_vs_vwap": -0.0055,
-    "max_signals": 19,
+    "runs": 22,
+    "last": "13:10",
+    "spy_chg": -0.0034,
+    "spy_vs_vwap": -0.0016,
+    "max_signals": 21,
     "funnel": {
      "liquid": 167,
      "with_data": 121,
-     "breakout": 19,
-     "above_vwap": 19,
-     "stronger": 18,
-     "not_chasing": 15,
-     "signals": 15
+     "breakout": 27,
+     "above_vwap": 27,
+     "stronger": 26,
+     "not_chasing": 22,
+     "signals": 21
     },
-    "block": "השוק חלש היום (S&P -0.7%) – לא נכנסים",
+    "block": "",
     "first_signal": "10:10"
    }
   }
