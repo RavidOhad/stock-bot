@@ -976,17 +976,16 @@
   },
   {
    "d": "2026-12-15",
-   "eq": 103768.54
+   "eq": 103775.54
   }
  ],
  "last_run": {
-  "at": "2026-12-15T10:20-05:00",
+  "at": "2026-12-15T10:30-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-15 10:20 NY | equity $103,767.82 cash $102,935.34 | open positions 1 | market OPEN",
-   "Today after fees: $-1.96 (-0.10%) | fees $5.00",
-   "Funnel: liquid 167, with_data 122, breakout 4, above_vwap 4, stronger 4, not_chasing 4, signals 3",
-   "BUY TEVA x25 @~39.42 stop 38.95 target 40.36"
+   "2026-12-15 10:30 NY | equity $103,775.54 cash $101,948.98 | open positions 2 | market OPEN",
+   "Today after fees: $+0.76 (+0.04%) | fees $10.00",
+   "Funnel: liquid 167, with_data 121, breakout 3, above_vwap 3, stronger 2, not_chasing 1, signals 1"
   ]
  },
  "swing_trades": [
@@ -1970,25 +1969,26 @@
     "09:50",
     "10:00",
     "10:10",
-    "10:20"
+    "10:20",
+    "10:30"
    ],
-   "net": -1.96,
-   "net_pct": -0.00098,
-   "fees": 5.0,
+   "net": 0.76,
+   "net_pct": 0.00038,
+   "fees": 10.0,
    "diag": {
-    "runs": 5,
-    "last": "10:20",
-    "spy_chg": -0.0033,
-    "spy_vs_vwap": -0.0044,
+    "runs": 6,
+    "last": "10:30",
+    "spy_chg": -0.0028,
+    "spy_vs_vwap": -0.0035,
     "max_signals": 3,
     "funnel": {
      "liquid": 167,
-     "with_data": 122,
-     "breakout": 4,
-     "above_vwap": 4,
-     "stronger": 4,
-     "not_chasing": 4,
-     "signals": 3
+     "with_data": 121,
+     "breakout": 3,
+     "above_vwap": 3,
+     "stronger": 2,
+     "not_chasing": 1,
+     "signals": 1
     },
     "block": "",
     "first_signal": "10:10"
