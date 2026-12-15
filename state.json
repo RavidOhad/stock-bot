@@ -973,17 +973,18 @@
   {
    "d": "2026-12-14",
    "eq": 103764.86
+  },
+  {
+   "d": "2026-12-15",
+   "eq": 103764.78
   }
  ],
  "last_run": {
-  "at": "2026-12-14T15:50-05:00",
+  "at": "2026-12-15T05:27-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-14 15:50 NY | equity $103,764.86 cash $103,764.86 | open positions 0 | market OPEN",
-   "CLOSED ORA 11 @ 85.31 (in 85.50) P/L -7.09 | סגירת סוף יום",
-   "CLOSED CEG 3 @ 238.06 (in 238.61) P/L -6.65 | סגירת סוף יום",
-   "Today after fees: $-56.12 (-2.81%) | fees $20.00",
-   "End of day – already flat."
+   "2026-12-15 05:27 NY | equity $103,764.78 cash $103,764.78 | open positions 0 | market closed",
+   "Market closed – snapshot only."
   ]
  },
  "swing_trades": [
@@ -1934,6 +1935,11 @@
     "block": "שעה וחצי אחרונה – בלי כניסות חדשות",
     "first_signal": "10:10"
    }
+  },
+  "2026-12-15": {
+   "start_equity": 103764.78,
+   "entries": 0,
+   "symbols": []
   }
  },
  "daytrade_since": "2026-11-18",

@@ -1,15 +1,15 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-14T15:50-05:00",
+ "generated_at": "2026-12-15T05:27-05:00",
  "mode": "paper",
  "paused": false,
- "market_open": true,
+ "market_open": false,
  "next_open": "2026-12-15T09:30:00-05:00",
  "account": {
-  "equity": 103764.86,
-  "cash": 103764.86,
-  "last_equity": 103800.98
+  "equity": 103764.78,
+  "cash": 103764.78,
+  "last_equity": 103764.78
  },
  "start": {
   "date": "2026-11-18",
@@ -22,8 +22,8 @@
  },
  "eval_date": "2027-01-17",
  "perf": {
-  "total": -0.024350693768313114,
-  "day": -0.0003479735933128447
+  "total": -0.02435144596847505,
+  "day": 0.0
  },
  "stats": {
   "trades": 6,
@@ -33,14 +33,14 @@
   "fees_total": 30.0,
   "avg_win": 11.93,
   "avg_loss": -14.03,
-  "today_realized": -56.12,
-  "today_net": -56.12,
-  "today_net_pct": -0.02806,
-  "today_fees": 20.0,
+  "today_realized": 0,
+  "today_net": null,
+  "today_net_pct": null,
+  "today_fees": null,
   "target_hit": null,
   "days_target_hit": 1,
-  "today_trades": 4,
-  "today_entries": 4
+  "today_trades": 0,
+  "today_entries": 0
  },
  "positions": [],
  "history": [
@@ -123,6 +123,10 @@
   {
    "d": "2026-12-14",
    "eq": 103764.86
+  },
+  {
+   "d": "2026-12-15",
+   "eq": 103764.78
   }
  ],
  "trades": [
@@ -1016,11 +1020,18 @@
   }
  ],
  "candidates": [],
- "actions": [
-  "הפסד ORA: $-7 (סגירת סוף יום)",
-  "הפסד CEG: $-7 (סגירת סוף יום)"
- ],
+ "actions": [],
  "diag": [
+  {
+   "date": "2026-12-15",
+   "entries": 0,
+   "net_pct": null,
+   "target_hit": null,
+   "market_runs": 0,
+   "first_run": "",
+   "last_run": "",
+   "runs": 0
+  },
   {
    "date": "2026-12-14",
    "entries": 4,
@@ -1155,31 +1166,6 @@
    },
    "block": "שעה וחצי אחרונה – בלי כניסות חדשות",
    "first_signal": "10:10"
-  },
-  {
-   "date": "2026-12-07",
-   "entries": 0,
-   "net_pct": null,
-   "target_hit": null,
-   "market_runs": 38,
-   "first_run": "09:30",
-   "last_run": "15:50",
-   "runs": 35,
-   "last": "15:30",
-   "spy_chg": -0.0114,
-   "spy_vs_vwap": -0.0024,
-   "max_signals": 9,
-   "funnel": {
-    "liquid": 167,
-    "with_data": 166,
-    "breakout": 18,
-    "above_vwap": 18,
-    "stronger": 7,
-    "not_chasing": 7,
-    "signals": 7
-   },
-   "block": "שעה וחצי אחרונה – בלי כניסות חדשות",
-   "first_signal": "10:10"
   }
  ],
  "rules": {
@@ -1211,14 +1197,11 @@
   "max_price": 250
  },
  "last_run": {
-  "at": "2026-12-14T15:50-05:00",
+  "at": "2026-12-15T05:27-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-14 15:50 NY | equity $103,764.86 cash $103,764.86 | open positions 0 | market OPEN",
-   "CLOSED ORA 11 @ 85.31 (in 85.50) P/L -7.09 | סגירת סוף יום",
-   "CLOSED CEG 3 @ 238.06 (in 238.61) P/L -6.65 | סגירת סוף יום",
-   "Today after fees: $-56.12 (-2.81%) | fees $20.00",
-   "End of day – already flat."
+   "2026-12-15 05:27 NY | equity $103,764.78 cash $103,764.78 | open positions 0 | market closed",
+   "Market closed – snapshot only."
   ]
  }
 }
