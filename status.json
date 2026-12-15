@@ -1,7 +1,7 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-15T09:30-05:00",
+ "generated_at": "2026-12-15T09:40-05:00",
  "mode": "paper",
  "paused": false,
  "market_open": true,
@@ -1019,7 +1019,164 @@
    "exit_reason": "מעבר למסחר יומי"
   }
  ],
- "candidates": [],
+ "candidates": [
+  {
+   "symbol": "ORCL",
+   "name": "Oracle",
+   "group": "US",
+   "price": 108.19,
+   "chg": 0.09770698051948057,
+   "rs": 0.09408638975377936,
+   "or_high": 109.36,
+   "or_low": 102.59,
+   "vwap": 107.32,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "SMTC",
+   "name": "Semtech",
+   "group": "US",
+   "price": 112.8,
+   "chg": 0.053221288515406195,
+   "rs": 0.04960069774970499,
+   "or_high": 115.24,
+   "or_low": 112.14,
+   "vwap": 113.73,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "MRVL",
+   "name": "Marvell Technology",
+   "group": "US",
+   "price": 153.22,
+   "chg": 0.038779661016949074,
+   "rs": 0.03515907025124787,
+   "or_high": 154.75,
+   "or_low": 150.44,
+   "vwap": 153.11,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "NVT",
+   "name": "nVent Electric",
+   "group": "US",
+   "price": 113.21,
+   "chg": 0.03492092513026779,
+   "rs": 0.031300334364566584,
+   "or_high": 114.46,
+   "or_low": 112.52,
+   "vwap": 113.39,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "FORM",
+   "name": "FormFactor",
+   "group": "US",
+   "price": 75.45,
+   "chg": 0.034693177922523244,
+   "rs": 0.03107258715682204,
+   "or_high": 75.45,
+   "or_low": 75.14,
+   "vwap": 75.36,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "ALAB",
+   "name": "Astera Labs",
+   "group": "US",
+   "price": 190.78,
+   "chg": 0.03437339044159504,
+   "rs": 0.030752799675893838,
+   "or_high": 196.82,
+   "or_low": 190.42,
+   "vwap": 192.78,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "CRWV",
+   "name": "CoreWeave",
+   "group": "US",
+   "price": 40.91,
+   "chg": 0.03425176946410513,
+   "rs": 0.030631178698403927,
+   "or_high": 42.25,
+   "or_low": 40.29,
+   "vwap": 41.4,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "ENTG",
+   "name": "Entegris",
+   "group": "US",
+   "price": 136.7,
+   "chg": 0.030492631261543002,
+   "rs": 0.026872040495841798,
+   "or_high": 137.46,
+   "or_low": 134.74,
+   "vwap": 136.6,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "TSEM",
+   "name": "Tower Semiconductor",
+   "group": "IL",
+   "price": 129.31,
+   "chg": 0.02945625348300296,
+   "rs": 0.025835662717301755,
+   "or_high": 129.76,
+   "or_low": 129.31,
+   "vwap": 129.46,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "SHOP",
+   "name": "Shopify",
+   "group": "US",
+   "price": 168.94,
+   "chg": 0.029243328865602658,
+   "rs": 0.025622738099901454,
+   "or_high": 169.03,
+   "or_low": 166.12,
+   "vwap": 167.91,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "SN",
+   "name": "SharkNinja",
+   "group": "US",
+   "price": 246.21,
+   "chg": 0.029047897684527424,
+   "rs": 0.02542730691882622,
+   "or_high": 247.2,
+   "or_low": 244.34,
+   "vwap": 245.88,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "DLR",
+   "name": "Digital Realty",
+   "group": "US",
+   "price": 165.48,
+   "chg": 0.02856077322310968,
+   "rs": 0.024940182457408477,
+   "or_high": 165.48,
+   "or_low": 164.64,
+   "vwap": 165.2,
+   "breakout": false,
+   "signal": false
+  }
+ ],
  "actions": [],
  "diag": [
   {
@@ -1027,10 +1184,24 @@
    "entries": 0,
    "net_pct": 0.0,
    "target_hit": null,
-   "market_runs": 1,
+   "market_runs": 2,
    "first_run": "09:30",
-   "last_run": "09:30",
-   "runs": 0
+   "last_run": "09:40",
+   "runs": 1,
+   "last": "09:40",
+   "spy_chg": 0.0036,
+   "spy_vs_vwap": -0.001,
+   "max_signals": 0,
+   "funnel": {
+    "liquid": 167,
+    "with_data": 117,
+    "breakout": 0,
+    "above_vwap": 0,
+    "stronger": 0,
+    "not_chasing": 0,
+    "signals": 0
+   },
+   "block": "30 הדקות הראשונות – עדיין לא נכנסים"
   },
   {
    "date": "2026-12-14",
@@ -1197,13 +1368,13 @@
   "max_price": 250
  },
  "last_run": {
-  "at": "2026-12-15T09:30-05:00",
+  "at": "2026-12-15T09:40-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-15 09:30 NY | equity $103,764.78 cash $103,764.78 | open positions 0 | market OPEN",
+   "2026-12-15 09:40 NY | equity $103,764.78 cash $103,764.78 | open positions 0 | market OPEN",
    "Today after fees: $+0.00 (+0.00%) | fees $0.00",
-   "Opening range still forming (0 min since open).",
-   "Daily filter: 167 liquid stocks ≥ $10"
+   "Opening range still forming (10 min since open).",
+   "Funnel: liquid 167, with_data 117, breakout 0, above_vwap 0, stronger 0, not_chasing 0, signals 0"
   ]
  }
 }
