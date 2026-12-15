@@ -891,6 +891,22 @@
    "why": "פריצה מעל טווח הפתיחה $235.58, חזקה מה-S&P ב-6.2%",
    "exit_reason": "סגירת סוף יום",
    "pl_net": -6.65
+  },
+  {
+   "date": "2026-12-15",
+   "in": "10:20",
+   "symbol": "TEVA",
+   "name": "Teva Pharmaceutical",
+   "qty": 25.0,
+   "entry": 39.45,
+   "exit": 38.91,
+   "pl": -18.61,
+   "pl_gross": -13.61,
+   "fees": 5.0,
+   "pl_pct": -0.0138,
+   "why": "פריצה מעל טווח הפתיחה $39.35, חזקה מה-S&P ב-2.5%",
+   "exit_reason": "סטופ-לוס",
+   "pl_net": -18.61
   }
  ],
  "history": [
@@ -976,17 +992,19 @@
   },
   {
    "d": "2026-12-15",
-   "eq": 103774.16
+   "eq": 103772.53
   }
  ],
  "last_run": {
-  "at": "2026-12-15T11:10-05:00",
+  "at": "2026-12-15T11:20-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-15 11:10 NY | equity $103,773.20 cash $101,948.98 | open positions 2 | market OPEN",
-   "Today after fees: $-1.59 (-0.08%) | fees $10.00",
+   "2026-12-15 11:20 NY | equity $103,772.53 cash $102,921.73 | open positions 1 | market OPEN",
+   "CLOSED TEVA 25 @ 38.91 (in 39.45) P/L -18.61 | סטופ-לוס",
+   "Today after fees: $-2.25 (-0.11%) | fees $10.00",
    "breakeven RBRK: stop order not found",
-   "Funnel: liquid 167, with_data 121, breakout 15, above_vwap 15, stronger 14, not_chasing 13, signals 13"
+   "Funnel: liquid 167, with_data 121, breakout 21, above_vwap 21, stronger 19, not_chasing 17, signals 17",
+   "BUY CRWV x18 @~42.26 stop 41.20 target 44.37"
   ]
  },
  "swing_trades": [
@@ -1101,14 +1119,14 @@
    "target": 108.08,
    "why": "פריצה מעל טווח הפתיחה $102.92, חזקה מה-S&P ב-4.1%"
   },
-  "TEVA": {
+  "CRWV": {
    "date": "2026-12-15",
-   "time": "10:20",
-   "entry": 39.42,
-   "qty": 25,
-   "stop": 38.95,
-   "target": 40.36,
-   "why": "פריצה מעל טווח הפתיחה $39.35, חזקה מה-S&P ב-2.5%"
+   "time": "11:20",
+   "entry": 42.26,
+   "qty": 18,
+   "stop": 41.2,
+   "target": 44.37,
+   "why": "פריצה מעל טווח הפתיחה $42.25, חזקה מה-S&P ב-7.0%"
   }
  },
  "days": {
@@ -1959,10 +1977,11 @@
   },
   "2026-12-15": {
    "start_equity": 103764.78,
-   "entries": 2,
+   "entries": 3,
    "symbols": [
     "RBRK",
-    "TEVA"
+    "TEVA",
+    "CRWV"
    ],
    "market_runs": [
     "09:30",
@@ -1975,25 +1994,26 @@
     "10:40",
     "10:50",
     "11:00",
-    "11:10"
+    "11:10",
+    "11:20"
    ],
-   "net": -1.59,
-   "net_pct": -0.00079,
+   "net": -2.25,
+   "net_pct": -0.00112,
    "fees": 10.0,
    "diag": {
-    "runs": 10,
-    "last": "11:10",
-    "spy_chg": -0.0024,
-    "spy_vs_vwap": -0.002,
-    "max_signals": 13,
+    "runs": 11,
+    "last": "11:20",
+    "spy_chg": -0.002,
+    "spy_vs_vwap": -0.0015,
+    "max_signals": 17,
     "funnel": {
      "liquid": 167,
      "with_data": 121,
-     "breakout": 15,
-     "above_vwap": 15,
-     "stronger": 14,
-     "not_chasing": 13,
-     "signals": 13
+     "breakout": 21,
+     "above_vwap": 21,
+     "stronger": 19,
+     "not_chasing": 17,
+     "signals": 17
     },
     "block": "",
     "first_signal": "10:10"
