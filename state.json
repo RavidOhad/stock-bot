@@ -923,6 +923,22 @@
    "why": "פריצה מעל טווח הפתיחה $102.92, חזקה מה-S&P ב-4.1%",
    "exit_reason": "הגיעה ליעד – רווח",
    "pl_net": 32.6
+  },
+  {
+   "date": "2026-12-15",
+   "in": "11:20",
+   "symbol": "CRWV",
+   "name": "CoreWeave",
+   "qty": 18.0,
+   "entry": 42.25,
+   "exit": 41.18,
+   "pl": -24.18,
+   "pl_gross": -19.18,
+   "fees": 5.0,
+   "pl_pct": -0.0252,
+   "why": "פריצה מעל טווח הפתיחה $42.25, חזקה מה-S&P ב-7.0%",
+   "exit_reason": "סטופ-לוס",
+   "pl_net": -24.18
   }
  ],
  "history": [
@@ -1008,17 +1024,18 @@
   },
   {
    "d": "2026-12-15",
-   "eq": 103765.43
+   "eq": 103765.35
   }
  ],
  "last_run": {
-  "at": "2026-12-15T15:20-05:00",
+  "at": "2026-12-15T15:30-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-15 15:20 NY | equity $103,765.27 cash $102,261.22 | open positions 2 | market OPEN",
-   "Today after fees: $-19.44 (-0.97%) | fees $20.00",
+   "2026-12-15 15:30 NY | equity $103,765.18 cash $103,002.46 | open positions 1 | market OPEN",
+   "CLOSED CRWV 18 @ 41.18 (in 42.25) P/L -24.18 | סטופ-לוס",
+   "Today after fees: $-19.60 (-0.98%) | fees $20.00",
    "Too close to the close for new entries.",
-   "Funnel: liquid 167, with_data 121, breakout 15, above_vwap 13, stronger 13, not_chasing 9, signals 9"
+   "Funnel: liquid 167, with_data 121, breakout 15, above_vwap 14, stronger 14, not_chasing 9, signals 9"
   ]
  },
  "swing_trades": [
@@ -1124,15 +1141,6 @@
  ],
  "archived_swing": true,
  "open": {
-  "CRWV": {
-   "date": "2026-12-15",
-   "time": "11:20",
-   "entry": 42.26,
-   "qty": 18,
-   "stop": 41.2,
-   "target": 44.37,
-   "why": "פריצה מעל טווח הפתיחה $42.25, חזקה מה-S&P ב-7.0%"
-  },
   "ORCL": {
    "date": "2026-12-15",
    "time": "13:10",
@@ -2034,23 +2042,24 @@
     "14:50",
     "15:00",
     "15:10",
-    "15:20"
+    "15:20",
+    "15:30"
    ],
-   "net": -19.44,
-   "net_pct": -0.00972,
+   "net": -19.6,
+   "net_pct": -0.0098,
    "fees": 20.0,
    "diag": {
-    "runs": 35,
-    "last": "15:20",
-    "spy_chg": -0.0066,
-    "spy_vs_vwap": -0.0035,
+    "runs": 36,
+    "last": "15:30",
+    "spy_chg": -0.0074,
+    "spy_vs_vwap": -0.0042,
     "max_signals": 21,
     "funnel": {
      "liquid": 167,
      "with_data": 121,
      "breakout": 15,
-     "above_vwap": 13,
-     "stronger": 13,
+     "above_vwap": 14,
+     "stronger": 14,
      "not_chasing": 9,
      "signals": 9
     },
