@@ -971,6 +971,22 @@
    "why": "פריצה מעל טווח הפתיחה $184.96, חזקה מה-S&P ב-7.9%",
    "exit_reason": "סטופ-לוס",
    "pl_net": -20.25
+  },
+  {
+   "date": "2026-12-16",
+   "in": "10:10",
+   "symbol": "ENTG",
+   "name": "Entegris",
+   "qty": 6.0,
+   "entry": 145.17,
+   "exit": 142.79,
+   "pl": -19.28,
+   "pl_gross": -14.28,
+   "fees": 5.0,
+   "pl_pct": -0.0164,
+   "why": "פריצה מעל טווח הפתיחה $143.87, חזקה מה-S&P ב-7.0%",
+   "exit_reason": "סטופ-לוס",
+   "pl_net": -19.28
   }
  ],
  "history": [
@@ -1060,16 +1076,18 @@
   },
   {
    "d": "2026-12-16",
-   "eq": 103741.63
+   "eq": 103740.63
   }
  ],
  "last_run": {
-  "at": "2026-12-16T11:00-05:00",
+  "at": "2026-12-16T11:10-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-16 11:00 NY | equity $103,741.56 cash $102,098.42 | open positions 2 | market OPEN",
-   "Today after fees: $-41.79 (-2.09%) | fees $15.00",
-   "Funnel: liquid 167, with_data 123, breakout 27, above_vwap 26, stronger 20, not_chasing 20, signals 19"
+   "2026-12-16 11:10 NY | equity $103,738.74 cash $102,955.16 | open positions 1 | market OPEN",
+   "CLOSED ENTG 6 @ 142.79 (in 145.17) P/L -19.28 | סטופ-לוס",
+   "Today after fees: $-44.68 (-2.23%) | fees $15.00",
+   "Funnel: liquid 167, with_data 124, breakout 23, above_vwap 23, stronger 22, not_chasing 22, signals 21",
+   "BUY EXTR x32 @~29.16 stop 28.53 target 30.41"
   ]
  },
  "swing_trades": [
@@ -1175,15 +1193,6 @@
  ],
  "archived_swing": true,
  "open": {
-  "ENTG": {
-   "date": "2026-12-16",
-   "time": "10:10",
-   "entry": 144.66,
-   "qty": 6,
-   "stop": 142.68,
-   "target": 148.63,
-   "why": "פריצה מעל טווח הפתיחה $143.87, חזקה מה-S&P ב-7.0%"
-  },
   "TRMB": {
    "date": "2026-12-16",
    "time": "10:50",
@@ -1192,6 +1201,15 @@
    "stop": 54.5,
    "target": 58.7,
    "why": "פריצה מעל טווח הפתיחה $55.21, חזקה מה-S&P ב-8.0%"
+  },
+  "EXTR": {
+   "date": "2026-12-16",
+   "time": "11:10",
+   "entry": 29.16,
+   "qty": 32,
+   "stop": 28.53,
+   "target": 30.41,
+   "why": "פריצה מעל טווח הפתיחה $28.72, חזקה מה-S&P ב-4.2%"
   }
  },
  "days": {
@@ -2114,11 +2132,12 @@
   },
   "2026-12-16": {
    "start_equity": 103764.78,
-   "entries": 3,
+   "entries": 4,
    "symbols": [
     "LRCX",
     "ENTG",
-    "TRMB"
+    "TRMB",
+    "EXTR"
    ],
    "market_runs": [
     "09:30",
@@ -2130,25 +2149,26 @@
     "10:30",
     "10:40",
     "10:50",
-    "11:00"
+    "11:00",
+    "11:10"
    ],
-   "net": -41.79,
-   "net_pct": -0.02089,
+   "net": -44.68,
+   "net_pct": -0.02234,
    "fees": 15.0,
    "diag": {
-    "runs": 9,
-    "last": "11:00",
-    "spy_chg": 0.0022,
-    "spy_vs_vwap": -0.001,
-    "max_signals": 19,
+    "runs": 10,
+    "last": "11:10",
+    "spy_chg": 0.0003,
+    "spy_vs_vwap": -0.0027,
+    "max_signals": 21,
     "funnel": {
      "liquid": 167,
-     "with_data": 123,
-     "breakout": 27,
-     "above_vwap": 26,
-     "stronger": 20,
-     "not_chasing": 20,
-     "signals": 19
+     "with_data": 124,
+     "breakout": 23,
+     "above_vwap": 23,
+     "stronger": 22,
+     "not_chasing": 22,
+     "signals": 21
     },
     "block": "",
     "first_signal": "10:10"
