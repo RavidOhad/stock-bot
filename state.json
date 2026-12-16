@@ -955,6 +955,22 @@
    "why": "פריצה מעל טווח הפתיחה $109.36, חזקה מה-S&P ב-11.7%",
    "exit_reason": "סגירת סוף יום",
    "pl_net": -6.09
+  },
+  {
+   "date": "2026-12-16",
+   "in": "10:10",
+   "symbol": "LRCX",
+   "name": "Lam Research",
+   "qty": 5.0,
+   "entry": 185.91,
+   "exit": 182.86,
+   "pl": -20.25,
+   "pl_gross": -15.25,
+   "fees": 5.0,
+   "pl_pct": -0.0164,
+   "why": "פריצה מעל טווח הפתיחה $184.96, חזקה מה-S&P ב-7.9%",
+   "exit_reason": "סטופ-לוס",
+   "pl_net": -20.25
   }
  ],
  "history": [
@@ -1044,16 +1060,18 @@
   },
   {
    "d": "2026-12-16",
-   "eq": 103759.39
+   "eq": 103752.93
   }
  ],
  "last_run": {
-  "at": "2026-12-16T10:40-05:00",
+  "at": "2026-12-16T10:50-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-16 10:40 NY | equity $103,759.42 cash $101,967.84 | open positions 2 | market OPEN",
-   "Today after fees: $-19.00 (-0.95%) | fees $10.00",
-   "Funnel: liquid 167, with_data 123, breakout 25, above_vwap 25, stronger 17, not_chasing 17, signals 16"
+   "2026-12-16 10:50 NY | equity $103,753.83 cash $102,882.15 | open positions 1 | market OPEN",
+   "CLOSED LRCX 5 @ 182.86 (in 185.91) P/L -20.25 | סטופ-לוס",
+   "Today after fees: $-24.59 (-1.23%) | fees $10.00",
+   "Funnel: liquid 167, with_data 123, breakout 25, above_vwap 25, stronger 19, not_chasing 18, signals 17",
+   "BUY TRMB x14 @~55.90 stop 54.50 target 58.70"
   ]
  },
  "swing_trades": [
@@ -1159,15 +1177,6 @@
  ],
  "archived_swing": true,
  "open": {
-  "LRCX": {
-   "date": "2026-12-16",
-   "time": "10:10",
-   "entry": 185.61,
-   "qty": 5,
-   "stop": 182.89,
-   "target": 191.05,
-   "why": "פריצה מעל טווח הפתיחה $184.96, חזקה מה-S&P ב-7.9%"
-  },
   "ENTG": {
    "date": "2026-12-16",
    "time": "10:10",
@@ -1176,6 +1185,15 @@
    "stop": 142.68,
    "target": 148.63,
    "why": "פריצה מעל טווח הפתיחה $143.87, חזקה מה-S&P ב-7.0%"
+  },
+  "TRMB": {
+   "date": "2026-12-16",
+   "time": "10:50",
+   "entry": 55.9,
+   "qty": 14,
+   "stop": 54.5,
+   "target": 58.7,
+   "why": "פריצה מעל טווח הפתיחה $55.21, חזקה מה-S&P ב-8.0%"
   }
  },
  "days": {
@@ -2098,10 +2116,11 @@
   },
   "2026-12-16": {
    "start_equity": 103764.78,
-   "entries": 2,
+   "entries": 3,
    "symbols": [
     "LRCX",
-    "ENTG"
+    "ENTG",
+    "TRMB"
    ],
    "market_runs": [
     "09:30",
@@ -2111,25 +2130,26 @@
     "10:10",
     "10:20",
     "10:30",
-    "10:40"
+    "10:40",
+    "10:50"
    ],
-   "net": -19.0,
-   "net_pct": -0.0095,
+   "net": -24.59,
+   "net_pct": -0.0123,
    "fees": 10.0,
    "diag": {
-    "runs": 7,
-    "last": "10:40",
-    "spy_chg": 0.0025,
-    "spy_vs_vwap": -0.0008,
+    "runs": 8,
+    "last": "10:50",
+    "spy_chg": 0.0027,
+    "spy_vs_vwap": -0.0005,
     "max_signals": 19,
     "funnel": {
      "liquid": 167,
      "with_data": 123,
      "breakout": 25,
      "above_vwap": 25,
-     "stronger": 17,
-     "not_chasing": 17,
-     "signals": 16
+     "stronger": 19,
+     "not_chasing": 18,
+     "signals": 17
     },
     "block": "",
     "first_signal": "10:10"
