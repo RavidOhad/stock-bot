@@ -1048,12 +1048,14 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-16T10:00-05:00",
+  "at": "2026-12-16T10:10-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-16 10:00 NY | equity $103,768.42 cash $103,768.42 | open positions 0 | market OPEN",
+   "2026-12-16 10:10 NY | equity $103,768.42 cash $103,768.42 | open positions 0 | market OPEN",
    "Today after fees: $+0.00 (+0.00%) | fees $0.00",
-   "Funnel: liquid 167, with_data 123, breakout 0, above_vwap 0, stronger 0, not_chasing 0, signals 0"
+   "Funnel: liquid 167, with_data 123, breakout 18, above_vwap 18, stronger 12, not_chasing 12, signals 12",
+   "BUY LRCX x5 @~185.61 stop 182.89 target 191.05",
+   "BUY ENTG x6 @~144.66 stop 142.68 target 148.63"
   ]
  },
  "swing_trades": [
@@ -1158,7 +1160,26 @@
   }
  ],
  "archived_swing": true,
- "open": {},
+ "open": {
+  "LRCX": {
+   "date": "2026-12-16",
+   "time": "10:10",
+   "entry": 185.61,
+   "qty": 5,
+   "stop": 182.89,
+   "target": 191.05,
+   "why": "פריצה מעל טווח הפתיחה $184.96, חזקה מה-S&P ב-7.9%"
+  },
+  "ENTG": {
+   "date": "2026-12-16",
+   "time": "10:10",
+   "entry": 144.66,
+   "qty": 6,
+   "stop": 142.68,
+   "target": 148.63,
+   "why": "פריצה מעל טווח הפתיחה $143.87, חזקה מה-S&P ב-7.0%"
+  }
+ },
  "days": {
   "2026-11-18": {
    "start_equity": 106531.15,
@@ -2079,33 +2100,38 @@
   },
   "2026-12-16": {
    "start_equity": 103764.78,
-   "entries": 0,
-   "symbols": [],
+   "entries": 2,
+   "symbols": [
+    "LRCX",
+    "ENTG"
+   ],
    "market_runs": [
     "09:30",
     "09:40",
     "09:50",
-    "10:00"
+    "10:00",
+    "10:10"
    ],
    "net": 0.0,
    "net_pct": 0.0,
    "fees": 0.0,
    "diag": {
-    "runs": 3,
-    "last": "10:00",
-    "spy_chg": 0.001,
-    "spy_vs_vwap": -0.0021,
-    "max_signals": 0,
+    "runs": 4,
+    "last": "10:10",
+    "spy_chg": 0.0043,
+    "spy_vs_vwap": 0.0015,
+    "max_signals": 12,
     "funnel": {
      "liquid": 167,
      "with_data": 123,
-     "breakout": 0,
-     "above_vwap": 0,
-     "stronger": 0,
-     "not_chasing": 0,
-     "signals": 0
+     "breakout": 18,
+     "above_vwap": 18,
+     "stronger": 12,
+     "not_chasing": 12,
+     "signals": 12
     },
-    "block": ""
+    "block": "",
+    "first_signal": "10:10"
    }
   }
  },
