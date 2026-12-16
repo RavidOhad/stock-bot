@@ -1076,18 +1076,16 @@
   },
   {
    "d": "2026-12-16",
-   "eq": 103740.63
+   "eq": 103731.55
   }
  ],
  "last_run": {
-  "at": "2026-12-16T11:10-05:00",
+  "at": "2026-12-16T11:20-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-16 11:10 NY | equity $103,738.74 cash $102,955.16 | open positions 1 | market OPEN",
-   "CLOSED ENTG 6 @ 142.79 (in 145.17) P/L -19.28 | סטופ-לוס",
-   "Today after fees: $-44.68 (-2.23%) | fees $15.00",
-   "Funnel: liquid 167, with_data 124, breakout 23, above_vwap 23, stronger 22, not_chasing 22, signals 21",
-   "BUY EXTR x32 @~29.16 stop 28.53 target 30.41"
+   "2026-12-16 11:20 NY | equity $103,731.62 cash $102,021.72 | open positions 2 | market OPEN",
+   "Today after fees: $-56.80 (-2.84%) | fees $20.00",
+   "Funnel: liquid 167, with_data 124, breakout 24, above_vwap 23, stronger 21, not_chasing 21, signals 19"
   ]
  },
  "swing_trades": [
@@ -2150,25 +2148,26 @@
     "10:40",
     "10:50",
     "11:00",
-    "11:10"
+    "11:10",
+    "11:20"
    ],
-   "net": -44.68,
-   "net_pct": -0.02234,
-   "fees": 15.0,
+   "net": -56.8,
+   "net_pct": -0.0284,
+   "fees": 20.0,
    "diag": {
-    "runs": 10,
-    "last": "11:10",
-    "spy_chg": 0.0003,
-    "spy_vs_vwap": -0.0027,
+    "runs": 11,
+    "last": "11:20",
+    "spy_chg": 0.002,
+    "spy_vs_vwap": -0.0008,
     "max_signals": 21,
     "funnel": {
      "liquid": 167,
      "with_data": 124,
-     "breakout": 23,
+     "breakout": 24,
      "above_vwap": 23,
-     "stronger": 22,
-     "not_chasing": 22,
-     "signals": 21
+     "stronger": 21,
+     "not_chasing": 21,
+     "signals": 19
     },
     "block": "",
     "first_signal": "10:10"
