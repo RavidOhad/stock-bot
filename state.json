@@ -1060,18 +1060,16 @@
   },
   {
    "d": "2026-12-16",
-   "eq": 103752.93
+   "eq": 103741.63
   }
  ],
  "last_run": {
-  "at": "2026-12-16T10:50-05:00",
+  "at": "2026-12-16T11:00-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-16 10:50 NY | equity $103,753.83 cash $102,882.15 | open positions 1 | market OPEN",
-   "CLOSED LRCX 5 @ 182.86 (in 185.91) P/L -20.25 | סטופ-לוס",
-   "Today after fees: $-24.59 (-1.23%) | fees $10.00",
-   "Funnel: liquid 167, with_data 123, breakout 25, above_vwap 25, stronger 19, not_chasing 18, signals 17",
-   "BUY TRMB x14 @~55.90 stop 54.50 target 58.70"
+   "2026-12-16 11:00 NY | equity $103,741.56 cash $102,098.42 | open positions 2 | market OPEN",
+   "Today after fees: $-41.79 (-2.09%) | fees $15.00",
+   "Funnel: liquid 167, with_data 123, breakout 27, above_vwap 26, stronger 20, not_chasing 20, signals 19"
   ]
  },
  "swing_trades": [
@@ -2131,25 +2129,26 @@
     "10:20",
     "10:30",
     "10:40",
-    "10:50"
+    "10:50",
+    "11:00"
    ],
-   "net": -24.59,
-   "net_pct": -0.0123,
-   "fees": 10.0,
+   "net": -41.79,
+   "net_pct": -0.02089,
+   "fees": 15.0,
    "diag": {
-    "runs": 8,
-    "last": "10:50",
-    "spy_chg": 0.0027,
-    "spy_vs_vwap": -0.0005,
+    "runs": 9,
+    "last": "11:00",
+    "spy_chg": 0.0022,
+    "spy_vs_vwap": -0.001,
     "max_signals": 19,
     "funnel": {
      "liquid": 167,
      "with_data": 123,
-     "breakout": 25,
-     "above_vwap": 25,
-     "stronger": 19,
-     "not_chasing": 18,
-     "signals": 17
+     "breakout": 27,
+     "above_vwap": 26,
+     "stronger": 20,
+     "not_chasing": 20,
+     "signals": 19
     },
     "block": "",
     "first_signal": "10:10"
