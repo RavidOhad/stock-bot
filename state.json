@@ -1044,18 +1044,16 @@
   },
   {
    "d": "2026-12-16",
-   "eq": 103768.42
+   "eq": 103766.54
   }
  ],
  "last_run": {
-  "at": "2026-12-16T10:10-05:00",
+  "at": "2026-12-16T10:20-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-16 10:10 NY | equity $103,768.42 cash $103,768.42 | open positions 0 | market OPEN",
-   "Today after fees: $+0.00 (+0.00%) | fees $0.00",
-   "Funnel: liquid 167, with_data 123, breakout 18, above_vwap 18, stronger 12, not_chasing 12, signals 12",
-   "BUY LRCX x5 @~185.61 stop 182.89 target 191.05",
-   "BUY ENTG x6 @~144.66 stop 142.68 target 148.63"
+   "2026-12-16 10:20 NY | equity $103,766.54 cash $101,967.84 | open positions 2 | market OPEN",
+   "Today after fees: $-11.88 (-0.59%) | fees $10.00",
+   "Funnel: liquid 167, with_data 123, breakout 25, above_vwap 25, stronger 14, not_chasing 14, signals 12"
   ]
  },
  "swing_trades": [
@@ -2110,24 +2108,25 @@
     "09:40",
     "09:50",
     "10:00",
-    "10:10"
+    "10:10",
+    "10:20"
    ],
-   "net": 0.0,
-   "net_pct": 0.0,
-   "fees": 0.0,
+   "net": -11.88,
+   "net_pct": -0.00594,
+   "fees": 10.0,
    "diag": {
-    "runs": 4,
-    "last": "10:10",
-    "spy_chg": 0.0043,
-    "spy_vs_vwap": 0.0015,
+    "runs": 5,
+    "last": "10:20",
+    "spy_chg": 0.005,
+    "spy_vs_vwap": 0.0018,
     "max_signals": 12,
     "funnel": {
      "liquid": 167,
      "with_data": 123,
-     "breakout": 18,
-     "above_vwap": 18,
-     "stronger": 12,
-     "not_chasing": 12,
+     "breakout": 25,
+     "above_vwap": 25,
+     "stronger": 14,
+     "not_chasing": 14,
      "signals": 12
     },
     "block": "",
