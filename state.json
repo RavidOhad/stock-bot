@@ -1041,16 +1041,18 @@
   {
    "d": "2026-12-15",
    "eq": 103768.5
+  },
+  {
+   "d": "2026-12-16",
+   "eq": 103768.5
   }
  ],
  "last_run": {
-  "at": "2026-12-15T15:50-05:00",
+  "at": "2026-12-16T01:14-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-15 15:50 NY | equity $103,768.50 cash $103,768.50 | open positions 0 | market OPEN",
-   "CLOSED ORCL 7 @ 109.43 (in 109.59) P/L -6.09 | סגירת סוף יום",
-   "Today after fees: $-16.28 (-0.81%) | fees $20.00",
-   "End of day – already flat."
+   "2026-12-16 01:14 NY | equity $103,768.50 cash $103,768.50 | open positions 0 | market closed",
+   "Market closed – snapshot only."
   ]
  },
  "swing_trades": [
@@ -2073,6 +2075,11 @@
     "block": "שעה וחצי אחרונה – בלי כניסות חדשות",
     "first_signal": "10:10"
    }
+  },
+  "2026-12-16": {
+   "start_equity": 103764.78,
+   "entries": 0,
+   "symbols": []
   }
  },
  "daytrade_since": "2026-11-18",
