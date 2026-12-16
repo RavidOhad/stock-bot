@@ -1,10 +1,10 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-16T15:50-05:00",
+ "generated_at": "2026-12-16T16:28-05:00",
  "mode": "paper",
  "paused": false,
- "market_open": true,
+ "market_open": false,
  "next_open": "2026-12-17T09:30:00-05:00",
  "account": {
   "equity": 103763.14,
@@ -1152,10 +1152,7 @@
   }
  ],
  "candidates": [],
- "actions": [
-  "הפסד TRMB: $-10 (סגירת סוף יום)",
-  "רווח EXTR: $24 (סגירת סוף יום)"
- ],
+ "actions": [],
  "diag": [
   {
    "date": "2026-12-16",
@@ -1347,14 +1344,11 @@
   "max_price": 250
  },
  "last_run": {
-  "at": "2026-12-16T15:50-05:00",
+  "at": "2026-12-16T16:28-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-16 15:50 NY | equity $103,763.14 cash $103,763.14 | open positions 0 | market OPEN",
-   "CLOSED TRMB 14 @ 55.61 (in 55.98) P/L -10.19 | סגירת סוף יום",
-   "CLOSED EXTR 32 @ 30.09 (in 29.17) P/L +24.44 | סגירת סוף יום",
-   "Today after fees: $-25.28 (-1.26%) | fees $20.00",
-   "End of day – already flat."
+   "2026-12-16 16:28 NY | equity $103,763.14 cash $103,763.14 | open positions 0 | market closed",
+   "Market closed – snapshot only."
   ]
  }
 }
