@@ -1,13 +1,13 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-16T15:30-05:00",
+ "generated_at": "2026-12-16T15:40-05:00",
  "mode": "paper",
  "paused": false,
  "market_open": true,
  "next_open": "2026-12-17T09:30:00-05:00",
  "account": {
-  "equity": 103766.04,
+  "equity": 103763.66,
   "cash": 102021.72,
   "last_equity": 103768.42
  },
@@ -18,12 +18,12 @@
  "virtual": {
   "capital": 2000,
   "since": "2026-12-09",
-  "equity": 1939.08
+  "equity": 1936.7
  },
  "eval_date": "2027-01-17",
  "perf": {
-  "total": -0.02433959881592418,
-  "day": -2.293568698463755e-05
+  "total": -0.02436197677074259,
+  "day": -4.587137396905305e-05
  },
  "stats": {
   "trades": 12,
@@ -34,8 +34,8 @@
   "avg_win": 18.82,
   "avg_loss": -16.06,
   "today_realized": -39.53,
-  "today_net": -22.38,
-  "today_net_pct": -0.01119,
+  "today_net": -24.76,
+  "today_net_pct": -0.01238,
   "today_fees": 20.0,
   "target_hit": null,
   "days_target_hit": 1,
@@ -49,10 +49,10 @@
    "group": "US",
    "qty": 32.0,
    "avg": 29.17,
-   "price": 30.08,
-   "value": 962.56,
-   "pl": 29.12,
-   "pl_pct": 0.0312,
+   "price": 30.115,
+   "value": 963.68,
+   "pl": 30.24,
+   "pl_pct": 0.0324,
    "stop": 28.53,
    "target": 30.41,
    "since": "11:10",
@@ -64,10 +64,10 @@
    "group": "US",
    "qty": 14.0,
    "avg": 55.980714,
-   "price": 55.84,
-   "value": 781.76,
-   "pl": -1.969996,
-   "pl_pct": -0.00251,
+   "price": 55.59,
+   "value": 778.26,
+   "pl": -5.469996,
+   "pl_pct": -0.00698,
    "stop": 54.5,
    "target": 58.7,
    "since": "10:50",
@@ -161,7 +161,7 @@
   },
   {
    "d": "2026-12-16",
-   "eq": 103766.04
+   "eq": 103763.66
   }
  ],
  "trades": [
@@ -1150,174 +1150,20 @@
    "exit_reason": "מעבר למסחר יומי"
   }
  ],
- "candidates": [
-  {
-   "symbol": "TER",
-   "name": "Teradyne",
-   "group": "US",
-   "price": 239.47,
-   "chg": 0.09863742716887636,
-   "rs": 0.08470900097936829,
-   "or_high": 237.27,
-   "or_low": 231.66,
-   "vwap": 233.61,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "SIMO",
-   "name": "Silicon Motion",
-   "group": "US",
-   "price": 156.56,
-   "chg": 0.09816230623553346,
-   "rs": 0.08423388004602539,
-   "or_high": 153.9,
-   "or_low": 149.27,
-   "vwap": 152.19,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "MRVL",
-   "name": "Marvell Technology",
-   "group": "US",
-   "price": 160.51,
-   "chg": 0.07522775991425501,
-   "rs": 0.06129933372474694,
-   "or_high": 158.85,
-   "or_low": 153.62,
-   "vwap": 156.05,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "ON",
-   "name": "ON Semiconductor",
-   "group": "US",
-   "price": 65.07,
-   "chg": 0.07340811613328935,
-   "rs": 0.05947968994378128,
-   "or_high": 64.43,
-   "or_low": 63.26,
-   "vwap": 64.2,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "APLD",
-   "name": "Applied Digital",
-   "group": "US",
-   "price": 11.05,
-   "chg": 0.0670849420849422,
-   "rs": 0.05315651589543413,
-   "or_high": 10.99,
-   "or_low": 10.48,
-   "vwap": 10.55,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "NVT",
-   "name": "nVent Electric",
-   "group": "US",
-   "price": 116.03,
-   "chg": 0.06171935764286052,
-   "rs": 0.04779093145335245,
-   "or_high": 114.96,
-   "or_low": 112.58,
-   "vwap": 114.5,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "APH",
-   "name": "Amphenol",
-   "group": "US",
-   "price": 73.61,
-   "chg": 0.045822676896845715,
-   "rs": 0.031894250707337646,
-   "or_high": 73.17,
-   "or_low": 70.61,
-   "vwap": 72.15,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "RDWR",
-   "name": "Radware",
-   "group": "IL",
-   "price": 44.62,
-   "chg": 0.045454545454545414,
-   "rs": 0.031526119265037345,
-   "or_high": 44.07,
-   "or_low": 43.12,
-   "vwap": 44.25,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "CAMT",
-   "name": "Camtek",
-   "group": "IL",
-   "price": 86.2,
-   "chg": 0.04043452021726024,
-   "rs": 0.02650609402775217,
-   "or_high": 86.04,
-   "or_low": 84.12,
-   "vwap": 85.25,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "PLTR",
-   "name": "Palantir",
-   "group": "US",
-   "price": 183.85,
-   "chg": 0.032951289398280625,
-   "rs": 0.019022863208772556,
-   "or_high": 181.5,
-   "or_low": 177.29,
-   "vwap": 180.71,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "ROST",
-   "name": "Ross Stores",
-   "group": "US",
-   "price": 198.32,
-   "chg": 0.030180250376603768,
-   "rs": 0.016251824187095698,
-   "or_high": 194.49,
-   "or_low": 191.9,
-   "vwap": 196.18,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "BWA",
-   "name": "BorgWarner",
-   "group": "US",
-   "price": 47.66,
-   "chg": 0.02704449951513843,
-   "rs": 0.013116073325630362,
-   "or_high": 46.86,
-   "or_low": 46.3,
-   "vwap": 46.97,
-   "breakout": true,
-   "signal": true
-  }
+ "candidates": [],
+ "actions": [
+  "מכירה EXTR – סגירת סוף יום",
+  "מכירה TRMB – סגירת סוף יום"
  ],
- "actions": [],
  "diag": [
   {
    "date": "2026-12-16",
    "entries": 4,
-   "net_pct": -0.01119,
+   "net_pct": -0.01238,
    "target_hit": null,
-   "market_runs": 37,
+   "market_runs": 38,
    "first_run": "09:30",
-   "last_run": "15:30",
+   "last_run": "15:40",
    "runs": 36,
    "last": "15:30",
    "spy_chg": 0.0139,
@@ -1500,14 +1346,14 @@
   "max_price": 250
  },
  "last_run": {
-  "at": "2026-12-16T15:30-05:00",
+  "at": "2026-12-16T15:40-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-16 15:30 NY | equity $103,766.04 cash $102,021.72 | open positions 2 | market OPEN",
-   "Today after fees: $-22.38 (-1.12%) | fees $20.00",
+   "2026-12-16 15:40 NY | equity $103,763.66 cash $102,021.72 | open positions 2 | market OPEN",
+   "Today after fees: $-24.76 (-1.24%) | fees $20.00",
    "breakeven EXTR: stop order not found",
-   "Too close to the close for new entries.",
-   "Funnel: liquid 167, with_data 121, breakout 67, above_vwap 60, stronger 35, not_chasing 21, signals 19"
+   "CLOSE EXTR | סגירת סוף יום",
+   "CLOSE TRMB | סגירת סוף יום"
   ]
  }
 }
