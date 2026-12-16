@@ -987,6 +987,38 @@
    "why": "פריצה מעל טווח הפתיחה $143.87, חזקה מה-S&P ב-7.0%",
    "exit_reason": "סטופ-לוס",
    "pl_net": -19.28
+  },
+  {
+   "date": "2026-12-16",
+   "in": "10:50",
+   "symbol": "TRMB",
+   "name": "Trimble",
+   "qty": 14.0,
+   "entry": 55.98,
+   "exit": 55.61,
+   "pl": -10.19,
+   "pl_gross": -5.19,
+   "fees": 5.0,
+   "pl_pct": -0.0066,
+   "why": "פריצה מעל טווח הפתיחה $55.21, חזקה מה-S&P ב-8.0%",
+   "exit_reason": "סגירת סוף יום",
+   "pl_net": -10.19
+  },
+  {
+   "date": "2026-12-16",
+   "in": "11:10",
+   "symbol": "EXTR",
+   "name": "Extreme Networks",
+   "qty": 32.0,
+   "entry": 29.17,
+   "exit": 30.09,
+   "pl": 24.44,
+   "pl_gross": 29.44,
+   "fees": 5.0,
+   "pl_pct": 0.0315,
+   "why": "פריצה מעל טווח הפתיחה $28.72, חזקה מה-S&P ב-4.2%",
+   "exit_reason": "סגירת סוף יום",
+   "pl_net": 24.44
   }
  ],
  "history": [
@@ -1076,18 +1108,18 @@
   },
   {
    "d": "2026-12-16",
-   "eq": 103763.66
+   "eq": 103763.14
   }
  ],
  "last_run": {
-  "at": "2026-12-16T15:40-05:00",
+  "at": "2026-12-16T15:50-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-16 15:40 NY | equity $103,763.66 cash $102,021.72 | open positions 2 | market OPEN",
-   "Today after fees: $-24.76 (-1.24%) | fees $20.00",
-   "breakeven EXTR: stop order not found",
-   "CLOSE EXTR | סגירת סוף יום",
-   "CLOSE TRMB | סגירת סוף יום"
+   "2026-12-16 15:50 NY | equity $103,763.14 cash $103,763.14 | open positions 0 | market OPEN",
+   "CLOSED TRMB 14 @ 55.61 (in 55.98) P/L -10.19 | סגירת סוף יום",
+   "CLOSED EXTR 32 @ 30.09 (in 29.17) P/L +24.44 | סגירת סוף יום",
+   "Today after fees: $-25.28 (-1.26%) | fees $20.00",
+   "End of day – already flat."
   ]
  },
  "swing_trades": [
@@ -1192,28 +1224,7 @@
   }
  ],
  "archived_swing": true,
- "open": {
-  "TRMB": {
-   "date": "2026-12-16",
-   "time": "10:50",
-   "entry": 55.9,
-   "qty": 14,
-   "stop": 54.5,
-   "target": 58.7,
-   "why": "פריצה מעל טווח הפתיחה $55.21, חזקה מה-S&P ב-8.0%",
-   "exit_reason": "סגירת סוף יום"
-  },
-  "EXTR": {
-   "date": "2026-12-16",
-   "time": "11:10",
-   "entry": 29.16,
-   "qty": 32,
-   "stop": 28.53,
-   "target": 30.41,
-   "why": "פריצה מעל טווח הפתיחה $28.72, חזקה מה-S&P ב-4.2%",
-   "exit_reason": "סגירת סוף יום"
-  }
- },
+ "open": {},
  "days": {
   "2026-11-18": {
    "start_equity": 106531.15,
@@ -2179,10 +2190,11 @@
     "15:10",
     "15:20",
     "15:30",
-    "15:40"
+    "15:40",
+    "15:50"
    ],
-   "net": -24.76,
-   "net_pct": -0.01238,
+   "net": -25.28,
+   "net_pct": -0.01264,
    "fees": 20.0,
    "diag": {
     "runs": 36,
