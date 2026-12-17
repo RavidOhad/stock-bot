@@ -1,10 +1,10 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-17T15:50-05:00",
+ "generated_at": "2026-12-17T16:59-05:00",
  "mode": "paper",
  "paused": false,
- "market_open": true,
+ "market_open": false,
  "next_open": "2026-12-18T09:30:00-05:00",
  "account": {
   "equity": 103777.93,
@@ -1188,10 +1188,7 @@
   }
  ],
  "candidates": [],
- "actions": [
-  "הפסד BE: $-13 (סגירת סוף יום)",
-  "רווח ALAB: $18 (סגירת סוף יום)"
- ],
+ "actions": [],
  "diag": [
   {
    "date": "2026-12-17",
@@ -1383,14 +1380,11 @@
   "max_price": 250
  },
  "last_run": {
-  "at": "2026-12-17T15:50-05:00",
+  "at": "2026-12-17T16:59-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-17 15:50 NY | equity $103,777.93 cash $103,777.93 | open positions 0 | market OPEN",
-   "CLOSED BE 3 @ 211.92 (in 214.70) P/L -13.35 | סגירת סוף יום",
-   "CLOSED ALAB 3 @ 237.56 (in 229.82) P/L +18.23 | סגירת סוף יום",
-   "Today after fees: $+4.88 (+0.24%) | fees $10.00",
-   "End of day – already flat."
+   "2026-12-17 16:59 NY | equity $103,777.93 cash $103,777.93 | open positions 0 | market closed",
+   "Market closed – snapshot only."
   ]
  }
 }
