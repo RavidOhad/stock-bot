@@ -1,14 +1,14 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-17T10:10-05:00",
+ "generated_at": "2026-12-17T10:20-05:00",
  "mode": "paper",
  "paused": false,
  "market_open": true,
  "next_open": "2026-12-18T09:30:00-05:00",
  "account": {
-  "equity": 103763.05,
-  "cash": 103763.05,
+  "equity": 103761.9,
+  "cash": 102429.49,
   "last_equity": 103763.05
  },
  "start": {
@@ -18,12 +18,12 @@
  "virtual": {
   "capital": 2000,
   "since": "2026-12-09",
-  "equity": 1926.18
+  "equity": 1925.03
  },
  "eval_date": "2027-01-17",
  "perf": {
-  "total": -0.02436771229697765,
-  "day": 0.0
+  "total": -0.024378525174305943,
+  "day": -1.1082943302209713e-05
  },
  "stats": {
   "trades": 14,
@@ -34,15 +34,46 @@
   "avg_win": 20.23,
   "avg_loss": -15.47,
   "today_realized": 0,
-  "today_net": 0.0,
-  "today_net_pct": 0.0,
-  "today_fees": 0.0,
+  "today_net": -10.11,
+  "today_net_pct": -0.00505,
+  "today_fees": 10.0,
   "target_hit": null,
   "days_target_hit": 1,
   "today_trades": 0,
   "today_entries": 2
  },
- "positions": [],
+ "positions": [
+  {
+   "symbol": "ALAB",
+   "name": "Astera Labs",
+   "group": "US",
+   "qty": 3.0,
+   "avg": 229.82,
+   "price": 230.0,
+   "value": 690.0,
+   "pl": 0.54,
+   "pl_pct": 0.00078,
+   "stop": 224.6,
+   "target": 241.88,
+   "since": "10:10",
+   "why": "פריצה מעל טווח הפתיחה $229.18, חזקה מה-S&P ב-8.8%"
+  },
+  {
+   "symbol": "BE",
+   "name": "Bloom Energy",
+   "group": "US",
+   "qty": 3.0,
+   "avg": 214.7,
+   "price": 214.135,
+   "value": 642.405,
+   "pl": -1.695,
+   "pl_pct": -0.00263,
+   "stop": 209.41,
+   "target": 225.52,
+   "since": "10:10",
+   "why": "פריצה מעל טווח הפתיחה $212.63, חזקה מה-S&P ב-9.6%"
+  }
+ ],
  "history": [
   {
    "d": "2026-11-18",
@@ -134,7 +165,7 @@
   },
   {
    "d": "2026-12-17",
-   "eq": 103763.05
+   "eq": 103761.9
   }
  ],
  "trades": [
@@ -1157,54 +1188,15 @@
  ],
  "candidates": [
   {
-   "symbol": "BE",
-   "name": "Bloom Energy",
-   "group": "US",
-   "price": 214.78,
-   "chg": 0.11893722323521749,
-   "rs": 0.09609600561156606,
-   "or_high": 212.63,
-   "or_low": 202.66,
-   "vwap": 209.66,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "ALAB",
-   "name": "Astera Labs",
-   "group": "US",
-   "price": 230.36,
-   "chg": 0.11089142333566415,
-   "rs": 0.08805020571201272,
-   "or_high": 229.18,
-   "or_low": 219.04,
-   "vwap": 227.24,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "OKLO",
-   "name": "Oklo",
-   "group": "US",
-   "price": 20.34,
-   "chg": 0.09354838709677415,
-   "rs": 0.07070716947312272,
-   "or_high": 20.17,
-   "or_low": 19.61,
-   "vwap": 20.13,
-   "breakout": true,
-   "signal": true
-  },
-  {
    "symbol": "HOOD",
    "name": "Robinhood",
    "group": "US",
-   "price": 70.47,
-   "chg": 0.09086687306501551,
-   "rs": 0.06802565544136407,
+   "price": 69.94,
+   "chg": 0.0827399380804954,
+   "rs": 0.05979097886427964,
    "or_high": 69.47,
    "or_low": 67.03,
-   "vwap": 68.63,
+   "vwap": 68.97,
    "breakout": true,
    "signal": true
   },
@@ -1214,7 +1206,7 @@
    "group": "US",
    "price": 83.86,
    "chg": 0.08241368183284936,
-   "rs": 0.05957246420919793,
+   "rs": 0.0594647226166336,
    "or_high": 83.84,
    "or_low": 82.17,
    "vwap": 83.05,
@@ -1225,38 +1217,12 @@
    "symbol": "MRVL",
    "name": "Marvell Technology",
    "group": "US",
-   "price": 170.04,
-   "chg": 0.06872819835957378,
-   "rs": 0.045886980735922345,
+   "price": 170.07,
+   "chg": 0.0689167530875836,
+   "rs": 0.045967793871367846,
    "or_high": 169.65,
    "or_low": 164.7,
-   "vwap": 168.45,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "ORCL",
-   "name": "Oracle",
-   "group": "US",
-   "price": 119.52,
-   "chg": 0.06315602206013149,
-   "rs": 0.040314804436480056,
-   "or_high": 119.08,
-   "or_low": 116.62,
-   "vwap": 118.39,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "APH",
-   "name": "Amphenol",
-   "group": "US",
-   "price": 77.84,
-   "chg": 0.06121336059986371,
-   "rs": 0.038372142976212276,
-   "or_high": 77.83,
-   "or_low": 75.77,
-   "vwap": 77.31,
+   "vwap": 168.74,
    "breakout": true,
    "signal": true
   },
@@ -1264,38 +1230,51 @@
    "symbol": "CAMT",
    "name": "Camtek",
    "group": "IL",
-   "price": 91.89,
-   "chg": 0.06114671747791456,
-   "rs": 0.038305499854263125,
+   "price": 92.12,
+   "chg": 0.06386050002887012,
+   "rs": 0.04091154081265436,
    "or_high": 91.78,
    "or_low": 90.31,
-   "vwap": 91.21,
+   "vwap": 91.27,
    "breakout": true,
    "signal": true
   },
   {
-   "symbol": "ZETA",
-   "name": "Zeta Global",
+   "symbol": "KLAC",
+   "name": "KLA",
    "group": "US",
-   "price": 36.23,
-   "chg": 0.055652680652680475,
-   "rs": 0.03281146302902904,
-   "or_high": 35.97,
-   "or_low": 35.39,
-   "vwap": 35.74,
+   "price": 149.65,
+   "chg": 0.0628196022727272,
+   "rs": 0.039870643056511446,
+   "or_high": 149.55,
+   "or_low": 146.84,
+   "vwap": 148.15,
    "breakout": true,
    "signal": true
   },
   {
-   "symbol": "ON",
-   "name": "ON Semiconductor",
+   "symbol": "APH",
+   "name": "Amphenol",
    "group": "US",
-   "price": 68.1,
-   "chg": 0.05287569573283846,
-   "rs": 0.030034478109187024,
-   "or_high": 68.02,
-   "or_low": 66.63,
-   "vwap": 67.7,
+   "price": 77.95,
+   "chg": 0.06271301976823462,
+   "rs": 0.039764060552018865,
+   "or_high": 77.83,
+   "or_low": 75.77,
+   "vwap": 77.43,
+   "breakout": true,
+   "signal": true
+  },
+  {
+   "symbol": "ORCL",
+   "name": "Oracle",
+   "group": "US",
+   "price": 119.13,
+   "chg": 0.0596868884540116,
+   "rs": 0.03673792923779584,
+   "or_high": 119.08,
+   "or_low": 116.62,
+   "vwap": 118.54,
    "breakout": true,
    "signal": true
   },
@@ -1303,42 +1282,91 @@
    "symbol": "DDOG",
    "name": "Datadog",
    "group": "US",
-   "price": 195.73,
-   "chg": 0.050871117553891176,
-   "rs": 0.028029899930239743,
+   "price": 197.25,
+   "chg": 0.05903197229604573,
+   "rs": 0.03608301307982997,
    "or_high": 194.53,
    "or_low": 189.08,
-   "vwap": 192.72,
+   "vwap": 193.54,
+   "breakout": true,
+   "signal": true
+  },
+  {
+   "symbol": "ON",
+   "name": "ON Semiconductor",
+   "group": "US",
+   "price": 68.36,
+   "chg": 0.05689548546691392,
+   "rs": 0.03394652625069816,
+   "or_high": 68.02,
+   "or_low": 66.63,
+   "vwap": 67.83,
+   "breakout": true,
+   "signal": true
+  },
+  {
+   "symbol": "ZETA",
+   "name": "Zeta Global",
+   "group": "US",
+   "price": 36.17,
+   "chg": 0.053904428904429036,
+   "rs": 0.030955469688213277,
+   "or_high": 35.97,
+   "or_low": 35.39,
+   "vwap": 35.8,
+   "breakout": true,
+   "signal": true
+  },
+  {
+   "symbol": "MCHP",
+   "name": "Microchip Technology",
+   "group": "US",
+   "price": 62.32,
+   "chg": 0.05092748735244523,
+   "rs": 0.027978528136229475,
+   "or_high": 62.16,
+   "or_low": 60.66,
+   "vwap": 61.83,
+   "breakout": true,
+   "signal": true
+  },
+  {
+   "symbol": "DIOD",
+   "name": "Diodes",
+   "group": "US",
+   "price": 83.97,
+   "chg": 0.045703611457036164,
+   "rs": 0.022754652240820405,
+   "or_high": 83.84,
+   "or_low": 82.95,
+   "vwap": 83.76,
    "breakout": true,
    "signal": true
   }
  ],
- "actions": [
-  "קנייה BE 3 מניות ~$214.78 | סטופ $209.41 | יעד $225.52",
-  "קנייה ALAB 3 מניות ~$230.36 | סטופ $224.60 | יעד $241.88"
- ],
+ "actions": [],
  "diag": [
   {
    "date": "2026-12-17",
    "entries": 2,
-   "net_pct": 0.0,
+   "net_pct": -0.00505,
    "target_hit": null,
-   "market_runs": 5,
+   "market_runs": 6,
    "first_run": "09:30",
-   "last_run": "10:10",
-   "runs": 4,
-   "last": "10:10",
-   "spy_chg": 0.0228,
-   "spy_vs_vwap": 0.0038,
-   "max_signals": 20,
+   "last_run": "10:20",
+   "runs": 5,
+   "last": "10:20",
+   "spy_chg": 0.0229,
+   "spy_vs_vwap": 0.0033,
+   "max_signals": 24,
    "funnel": {
     "liquid": 168,
     "with_data": 120,
-    "breakout": 46,
-    "above_vwap": 46,
-    "stronger": 20,
-    "not_chasing": 20,
-    "signals": 20
+    "breakout": 53,
+    "above_vwap": 52,
+    "stronger": 26,
+    "not_chasing": 26,
+    "signals": 24
    },
    "block": "",
    "first_signal": "10:10"
@@ -1508,14 +1536,12 @@
   "max_price": 250
  },
  "last_run": {
-  "at": "2026-12-17T10:10-05:00",
+  "at": "2026-12-17T10:20-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-17 10:10 NY | equity $103,763.05 cash $103,763.05 | open positions 0 | market OPEN",
-   "Today after fees: $+0.00 (+0.00%) | fees $0.00",
-   "Funnel: liquid 168, with_data 120, breakout 46, above_vwap 46, stronger 20, not_chasing 20, signals 20",
-   "BUY BE x3 @~214.78 stop 209.41 target 225.52",
-   "BUY ALAB x3 @~230.36 stop 224.60 target 241.88"
+   "2026-12-17 10:20 NY | equity $103,762.95 cash $102,429.49 | open positions 2 | market OPEN",
+   "Today after fees: $-10.11 (-0.51%) | fees $10.00",
+   "Funnel: liquid 168, with_data 120, breakout 53, above_vwap 52, stronger 26, not_chasing 26, signals 24"
   ]
  }
 }

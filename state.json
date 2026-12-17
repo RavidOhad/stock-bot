@@ -1112,18 +1112,16 @@
   },
   {
    "d": "2026-12-17",
-   "eq": 103763.05
+   "eq": 103761.9
   }
  ],
  "last_run": {
-  "at": "2026-12-17T10:10-05:00",
+  "at": "2026-12-17T10:20-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-17 10:10 NY | equity $103,763.05 cash $103,763.05 | open positions 0 | market OPEN",
-   "Today after fees: $+0.00 (+0.00%) | fees $0.00",
-   "Funnel: liquid 168, with_data 120, breakout 46, above_vwap 46, stronger 20, not_chasing 20, signals 20",
-   "BUY BE x3 @~214.78 stop 209.41 target 225.52",
-   "BUY ALAB x3 @~230.36 stop 224.60 target 241.88"
+   "2026-12-17 10:20 NY | equity $103,762.95 cash $102,429.49 | open positions 2 | market OPEN",
+   "Today after fees: $-10.11 (-0.51%) | fees $10.00",
+   "Funnel: liquid 168, with_data 120, breakout 53, above_vwap 52, stronger 26, not_chasing 26, signals 24"
   ]
  },
  "swing_trades": [
@@ -2250,25 +2248,26 @@
     "09:40",
     "09:50",
     "10:00",
-    "10:10"
+    "10:10",
+    "10:20"
    ],
-   "net": 0.0,
-   "net_pct": 0.0,
-   "fees": 0.0,
+   "net": -10.11,
+   "net_pct": -0.00505,
+   "fees": 10.0,
    "diag": {
-    "runs": 4,
-    "last": "10:10",
-    "spy_chg": 0.0228,
-    "spy_vs_vwap": 0.0038,
-    "max_signals": 20,
+    "runs": 5,
+    "last": "10:20",
+    "spy_chg": 0.0229,
+    "spy_vs_vwap": 0.0033,
+    "max_signals": 24,
     "funnel": {
      "liquid": 168,
      "with_data": 120,
-     "breakout": 46,
-     "above_vwap": 46,
-     "stronger": 20,
-     "not_chasing": 20,
-     "signals": 20
+     "breakout": 53,
+     "above_vwap": 52,
+     "stronger": 26,
+     "not_chasing": 26,
+     "signals": 24
     },
     "block": "",
     "first_signal": "10:10"
