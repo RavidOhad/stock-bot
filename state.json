@@ -1112,16 +1112,16 @@
   },
   {
    "d": "2026-12-17",
-   "eq": 103771.96
+   "eq": 103768.87
   }
  ],
  "last_run": {
-  "at": "2026-12-17T12:00-05:00",
+  "at": "2026-12-17T12:10-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-17 12:00 NY | equity $103,772.11 cash $102,429.49 | open positions 2 | market OPEN",
-   "Today after fees: $-0.64 (-0.03%) | fees $10.00",
-   "Funnel: liquid 168, with_data 120, breakout 61, above_vwap 61, stronger 32, not_chasing 24, signals 22"
+   "2026-12-17 12:10 NY | equity $103,768.89 cash $102,429.49 | open positions 2 | market OPEN",
+   "Today after fees: $-4.18 (-0.21%) | fees $10.00",
+   "Funnel: liquid 168, with_data 120, breakout 64, above_vwap 62, stronger 35, not_chasing 25, signals 23"
   ]
  },
  "swing_trades": [
@@ -2259,25 +2259,26 @@
     "11:30",
     "11:40",
     "11:50",
-    "12:00"
+    "12:00",
+    "12:10"
    ],
-   "net": -0.64,
-   "net_pct": -0.00032,
+   "net": -4.18,
+   "net_pct": -0.00209,
    "fees": 10.0,
    "diag": {
-    "runs": 15,
-    "last": "12:00",
-    "spy_chg": 0.0282,
-    "spy_vs_vwap": 0.0059,
+    "runs": 16,
+    "last": "12:10",
+    "spy_chg": 0.0288,
+    "spy_vs_vwap": 0.0062,
     "max_signals": 27,
     "funnel": {
      "liquid": 168,
      "with_data": 120,
-     "breakout": 61,
-     "above_vwap": 61,
-     "stronger": 32,
-     "not_chasing": 24,
-     "signals": 22
+     "breakout": 64,
+     "above_vwap": 62,
+     "stronger": 35,
+     "not_chasing": 25,
+     "signals": 23
     },
     "block": "",
     "first_signal": "10:10"
