@@ -1,14 +1,14 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-17T15:40-05:00",
+ "generated_at": "2026-12-17T15:50-05:00",
  "mode": "paper",
  "paused": false,
  "market_open": true,
  "next_open": "2026-12-18T09:30:00-05:00",
  "account": {
-  "equity": 103778.8,
-  "cash": 102429.49,
+  "equity": 103777.93,
+  "cash": 103777.93,
   "last_equity": 103763.05
  },
  "start": {
@@ -18,62 +18,31 @@
  "virtual": {
   "capital": 2000,
   "since": "2026-12-09",
-  "equity": 1941.9
+  "equity": 1931.06
  },
  "eval_date": "2027-01-17",
  "perf": {
-  "total": -0.024219622890090275,
-  "day": 0.00015178813652827472
+  "total": -0.024227803066851794,
+  "day": 0.00014340364898668412
  },
  "stats": {
-  "trades": 14,
-  "wins": 4,
-  "win_rate": 0.2857142857142857,
-  "realized": -73.82,
-  "fees_total": 70.0,
-  "avg_win": 20.23,
-  "avg_loss": -15.47,
-  "today_realized": 0,
-  "today_net": 5.75,
-  "today_net_pct": 0.00287,
+  "trades": 16,
+  "wins": 5,
+  "win_rate": 0.3125,
+  "realized": -68.94,
+  "fees_total": 80.0,
+  "avg_win": 19.83,
+  "avg_loss": -15.28,
+  "today_realized": 4.88,
+  "today_net": 4.88,
+  "today_net_pct": 0.00244,
   "today_fees": 10.0,
   "target_hit": null,
   "days_target_hit": 1,
-  "today_trades": 0,
+  "today_trades": 2,
   "today_entries": 2
  },
- "positions": [
-  {
-   "symbol": "ALAB",
-   "name": "Astera Labs",
-   "group": "US",
-   "qty": 3.0,
-   "avg": 229.82,
-   "price": 237.76,
-   "value": 713.28,
-   "pl": 23.82,
-   "pl_pct": 0.03455,
-   "stop": 224.6,
-   "target": 241.88,
-   "since": "10:10",
-   "why": "פריצה מעל טווח הפתיחה $229.18, חזקה מה-S&P ב-8.8%"
-  },
-  {
-   "symbol": "BE",
-   "name": "Bloom Energy",
-   "group": "US",
-   "qty": 3.0,
-   "avg": 214.7,
-   "price": 212.0,
-   "value": 636.0,
-   "pl": -8.1,
-   "pl_pct": -0.01258,
-   "stop": 209.41,
-   "target": 225.52,
-   "since": "10:10",
-   "why": "פריצה מעל טווח הפתיחה $212.63, חזקה מה-S&P ב-9.6%"
-  }
- ],
+ "positions": [],
  "history": [
   {
    "d": "2026-11-18",
@@ -165,10 +134,42 @@
   },
   {
    "d": "2026-12-17",
-   "eq": 103778.8
+   "eq": 103777.93
   }
  ],
  "trades": [
+  {
+   "date": "2026-12-17",
+   "in": "10:10",
+   "symbol": "ALAB",
+   "name": "Astera Labs",
+   "qty": 3.0,
+   "entry": 229.82,
+   "exit": 237.56,
+   "pl": 18.23,
+   "pl_gross": 23.23,
+   "fees": 5.0,
+   "pl_pct": 0.0337,
+   "why": "פריצה מעל טווח הפתיחה $229.18, חזקה מה-S&P ב-8.8%",
+   "exit_reason": "סגירת סוף יום",
+   "pl_net": 18.23
+  },
+  {
+   "date": "2026-12-17",
+   "in": "10:10",
+   "symbol": "BE",
+   "name": "Bloom Energy",
+   "qty": 3.0,
+   "entry": 214.7,
+   "exit": 211.92,
+   "pl": -13.35,
+   "pl_gross": -8.35,
+   "fees": 5.0,
+   "pl_pct": -0.013,
+   "why": "פריצה מעל טווח הפתיחה $212.63, חזקה מה-S&P ב-9.6%",
+   "exit_reason": "סגירת סוף יום",
+   "pl_net": -13.35
+  },
   {
    "date": "2026-12-16",
    "in": "11:10",
@@ -1188,18 +1189,18 @@
  ],
  "candidates": [],
  "actions": [
-  "מכירה ALAB – סגירת סוף יום",
-  "מכירה BE – סגירת סוף יום"
+  "הפסד BE: $-13 (סגירת סוף יום)",
+  "רווח ALAB: $18 (סגירת סוף יום)"
  ],
  "diag": [
   {
    "date": "2026-12-17",
    "entries": 2,
-   "net_pct": 0.00287,
+   "net_pct": 0.00244,
    "target_hit": null,
-   "market_runs": 39,
+   "market_runs": 40,
    "first_run": "09:30",
-   "last_run": "15:40",
+   "last_run": "15:50",
    "runs": 37,
    "last": "15:30",
    "spy_chg": 0.0322,
@@ -1382,14 +1383,14 @@
   "max_price": 250
  },
  "last_run": {
-  "at": "2026-12-17T15:40-05:00",
+  "at": "2026-12-17T15:50-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-17 15:40 NY | equity $103,778.80 cash $102,429.49 | open positions 2 | market OPEN",
-   "Today after fees: $+5.75 (+0.29%) | fees $10.00",
-   "breakeven ALAB: stop order not found",
-   "CLOSE ALAB | סגירת סוף יום",
-   "CLOSE BE | סגירת סוף יום"
+   "2026-12-17 15:50 NY | equity $103,777.93 cash $103,777.93 | open positions 0 | market OPEN",
+   "CLOSED BE 3 @ 211.92 (in 214.70) P/L -13.35 | סגירת סוף יום",
+   "CLOSED ALAB 3 @ 237.56 (in 229.82) P/L +18.23 | סגירת סוף יום",
+   "Today after fees: $+4.88 (+0.24%) | fees $10.00",
+   "End of day – already flat."
   ]
  }
 }
