@@ -1148,17 +1148,18 @@
   },
   {
    "d": "2026-12-18",
-   "eq": 103797.34
+   "eq": 103808.47
   }
  ],
  "last_run": {
-  "at": "2026-12-18T10:50-05:00",
+  "at": "2026-12-18T11:00-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-18 10:50 NY | equity $103,797.34 cash $101,827.79 | open positions 2 | market OPEN",
-   "Today after fees: $+9.45 (+0.47%) | fees $10.00",
-   "breakeven RDWR: stop order not found",
-   "Funnel: liquid 168, with_data 119, breakout 40, above_vwap 40, stronger 34, not_chasing 33, signals 32"
+   "2026-12-18 11:00 NY | equity $103,812.09 cash $101,827.79 | open positions 2 | market OPEN",
+   "Today after fees: $+24.20 (+1.21%) | fees $10.00",
+   "CLOSE RDWR | יעד יומי הושג (1.21% נטו) – רווח ננעל",
+   "CLOSE W | יעד יומי הושג (1.21% נטו) – רווח ננעל",
+   "Daily target reached (1.21% net) – closing everything, done for today."
   ]
  },
  "swing_trades": [
@@ -1271,7 +1272,8 @@
    "qty": 20,
    "stop": 47.22,
    "target": 50.12,
-   "why": "פריצה מעל טווח הפתיחה $48.04, חזקה מה-S&P ב-7.4%"
+   "why": "פריצה מעל טווח הפתיחה $48.04, חזקה מה-S&P ב-7.4%",
+   "exit_reason": "יעד יומי הושג (1.21% נטו) – רווח ננעל"
   },
   "W": {
    "date": "2026-12-18",
@@ -1280,7 +1282,8 @@
    "qty": 10,
    "stop": 97.26,
    "target": 101.11,
-   "why": "פריצה מעל טווח הפתיחה $98.17, חזקה מה-S&P ב-4.2%"
+   "why": "פריצה מעל טווח הפתיחה $98.17, חזקה מה-S&P ב-4.2%",
+   "exit_reason": "יעד יומי הושג (1.21% נטו) – רווח ננעל"
   }
  },
  "days": {
@@ -2360,10 +2363,11 @@
     "10:20",
     "10:30",
     "10:40",
-    "10:50"
+    "10:50",
+    "11:00"
    ],
-   "net": 9.45,
-   "net_pct": 0.00473,
+   "net": 24.2,
+   "net_pct": 0.0121,
    "fees": 10.0,
    "diag": {
     "runs": 8,
@@ -2382,7 +2386,8 @@
     },
     "block": "",
     "first_signal": "10:10"
-   }
+   },
+   "target_hit": "11:00"
   }
  },
  "daytrade_since": "2026-11-18",
