@@ -1,14 +1,14 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-18T11:00-05:00",
+ "generated_at": "2026-12-18T11:10-05:00",
  "mode": "paper",
  "paused": false,
  "market_open": true,
  "next_open": "2026-12-21T09:30:00-05:00",
  "account": {
-  "equity": 103808.47,
-  "cash": 103114.03,
+  "equity": 103806.59,
+  "cash": 103806.59,
   "last_equity": 103777.89
  },
  "start": {
@@ -18,62 +18,31 @@
  "virtual": {
   "capital": 2000,
   "since": "2026-12-09",
-  "equity": 1941.78
+  "equity": 1949.76
  },
  "eval_date": "2027-01-17",
  "perf": {
-  "total": -0.0239406506550206,
-  "day": 0.0002946677755732985
+  "total": -0.02395832735882686,
+  "day": 0.00027655216347133305
  },
  "stats": {
-  "trades": 16,
-  "wins": 5,
-  "win_rate": 0.3125,
-  "realized": -68.94,
-  "fees_total": 80.0,
-  "avg_win": 19.83,
-  "avg_loss": -15.28,
-  "today_realized": 0,
-  "today_net": 24.2,
-  "today_net_pct": 0.0121,
+  "trades": 18,
+  "wins": 6,
+  "win_rate": 0.3333333333333333,
+  "realized": -50.24,
+  "fees_total": 90.0,
+  "avg_win": 20.09,
+  "avg_loss": -14.23,
+  "today_realized": 18.7,
+  "today_net": 18.7,
+  "today_net_pct": 0.00935,
   "today_fees": 10.0,
   "target_hit": "11:00",
   "days_target_hit": 2,
-  "today_trades": 0,
+  "today_trades": 2,
   "today_entries": 2
  },
- "positions": [
-  {
-   "symbol": "RDWR",
-   "name": "Radware",
-   "group": "IL",
-   "qty": 6.0,
-   "avg": 48.16,
-   "price": 49.64,
-   "value": 297.84,
-   "pl": 8.88,
-   "pl_pct": 0.03073,
-   "stop": 47.22,
-   "target": 50.12,
-   "since": "10:10",
-   "why": "פריצה מעל טווח הפתיחה $48.04, חזקה מה-S&P ב-7.4%"
-  },
-  {
-   "symbol": "W",
-   "name": "Wayfair",
-   "group": "US",
-   "qty": 4.0,
-   "avg": 98.69,
-   "price": 99.15,
-   "value": 396.6,
-   "pl": 1.84,
-   "pl_pct": 0.00466,
-   "stop": 97.26,
-   "target": 101.11,
-   "since": "10:10",
-   "why": "פריצה מעל טווח הפתיחה $98.17, חזקה מה-S&P ב-4.2%"
-  }
- ],
+ "positions": [],
  "history": [
   {
    "d": "2026-11-18",
@@ -169,10 +138,42 @@
   },
   {
    "d": "2026-12-18",
-   "eq": 103808.47
+   "eq": 103806.59
   }
  ],
  "trades": [
+  {
+   "date": "2026-12-18",
+   "in": "10:10",
+   "symbol": "W",
+   "name": "Wayfair",
+   "qty": 10.0,
+   "entry": 98.69,
+   "exit": 98.92,
+   "pl": -2.7,
+   "pl_gross": 2.3,
+   "fees": 5.0,
+   "pl_pct": 0.0023,
+   "why": "פריצה מעל טווח הפתיחה $98.17, חזקה מה-S&P ב-4.2%",
+   "exit_reason": "יעד יומי הושג (1.21% נטו) – רווח ננעל",
+   "pl_net": -2.7
+  },
+  {
+   "date": "2026-12-18",
+   "in": "10:10",
+   "symbol": "RDWR",
+   "name": "Radware",
+   "qty": 20.0,
+   "entry": 48.16,
+   "exit": 49.48,
+   "pl": 21.4,
+   "pl_gross": 26.4,
+   "fees": 5.0,
+   "pl_pct": 0.0274,
+   "why": "פריצה מעל טווח הפתיחה $48.04, חזקה מה-S&P ב-7.4%",
+   "exit_reason": "יעד יומי הושג (1.21% נטו) – רווח ננעל",
+   "pl_net": 21.4
+  },
   {
    "date": "2026-12-17",
    "in": "10:10",
@@ -1222,35 +1223,192 @@
    "exit_reason": "מעבר למסחר יומי"
   }
  ],
- "candidates": [],
+ "candidates": [
+  {
+   "symbol": "PLTR",
+   "name": "Palantir",
+   "group": "US",
+   "price": 204.78,
+   "chg": 0.051501925545571314,
+   "rs": 0.042643260881491285,
+   "or_high": 204.72,
+   "or_low": 194.56,
+   "vwap": 202.72,
+   "breakout": true,
+   "signal": true
+  },
+  {
+   "symbol": "SUPN",
+   "name": "Supernus Pharmaceuticals",
+   "group": "US",
+   "price": 31.61,
+   "chg": 0.048424543946931964,
+   "rs": 0.039565879282851935,
+   "or_high": 31.08,
+   "or_low": 30.47,
+   "vwap": 31.21,
+   "breakout": true,
+   "signal": true
+  },
+  {
+   "symbol": "AKAM",
+   "name": "Akamai",
+   "group": "US",
+   "price": 117.7,
+   "chg": 0.04701329893697448,
+   "rs": 0.03815463427289445,
+   "or_high": 117.56,
+   "or_low": 112.86,
+   "vwap": 116.72,
+   "breakout": true,
+   "signal": true
+  },
+  {
+   "symbol": "VG",
+   "name": "Venture Global",
+   "group": "US",
+   "price": 11.11,
+   "chg": 0.04174484052532845,
+   "rs": 0.03288617586124842,
+   "or_high": 11.1,
+   "or_low": 10.78,
+   "vwap": 11.03,
+   "breakout": true,
+   "signal": true
+  },
+  {
+   "symbol": "REZI",
+   "name": "Resideo Technologies",
+   "group": "US",
+   "price": 20.62,
+   "chg": 0.03904282115869018,
+   "rs": 0.030184156494610148,
+   "or_high": 20.39,
+   "or_low": 19.93,
+   "vwap": 20.43,
+   "breakout": true,
+   "signal": true
+  },
+  {
+   "symbol": "TMUS",
+   "name": "T-Mobile US",
+   "group": "US",
+   "price": 162.46,
+   "chg": 0.038680391279330095,
+   "rs": 0.029821726615250066,
+   "or_high": 162.37,
+   "or_low": 158.96,
+   "vwap": 161.82,
+   "breakout": true,
+   "signal": true
+  },
+  {
+   "symbol": "TKO",
+   "name": "TKO Group",
+   "group": "US",
+   "price": 217.17,
+   "chg": 0.031221064127828324,
+   "rs": 0.022362399463748295,
+   "or_high": 213.79,
+   "or_low": 212.46,
+   "vwap": 214.83,
+   "breakout": true,
+   "signal": true
+  },
+  {
+   "symbol": "CPNG",
+   "name": "Coupang",
+   "group": "US",
+   "price": 18.05,
+   "chg": 0.028791334093500653,
+   "rs": 0.019932669429420624,
+   "or_high": 17.88,
+   "or_low": 17.5,
+   "vwap": 17.97,
+   "breakout": true,
+   "signal": true
+  },
+  {
+   "symbol": "HAL",
+   "name": "Halliburton",
+   "group": "US",
+   "price": 29.39,
+   "chg": 0.02564549895324486,
+   "rs": 0.01678683428916483,
+   "or_high": 29.16,
+   "or_low": 28.74,
+   "vwap": 29.17,
+   "breakout": true,
+   "signal": true
+  },
+  {
+   "symbol": "NFLX",
+   "name": "Netflix",
+   "group": "US",
+   "price": 62.01,
+   "chg": 0.025045462059844592,
+   "rs": 0.016186797395764563,
+   "or_high": 61.06,
+   "or_low": 60.4,
+   "vwap": 61.22,
+   "breakout": true,
+   "signal": true
+  },
+  {
+   "symbol": "NDAQ",
+   "name": "Nasdaq Inc",
+   "group": "US",
+   "price": 112.97,
+   "chg": 0.02240021721422769,
+   "rs": 0.013541552550147662,
+   "or_high": 112.14,
+   "or_low": 110.82,
+   "vwap": 112.21,
+   "breakout": true,
+   "signal": true
+  },
+  {
+   "symbol": "EAT",
+   "name": "Brinker International",
+   "group": "US",
+   "price": 211.04,
+   "chg": 0.022182936575206424,
+   "rs": 0.013324271911126395,
+   "or_high": 210.99,
+   "or_low": 206.13,
+   "vwap": 208.68,
+   "breakout": true,
+   "signal": true
+  }
+ ],
  "actions": [
-  "מכירה RDWR – יעד יומי הושג (1.21% נטו) – רווח ננעל",
-  "מכירה W – יעד יומי הושג (1.21% נטו) – רווח ננעל"
+  "רווח RDWR: $21 (יעד יומי הושג (1.21% נטו) – רווח ננעל)",
+  "הפסד W: $-3 (יעד יומי הושג (1.21% נטו) – רווח ננעל)"
  ],
  "diag": [
   {
    "date": "2026-12-18",
    "entries": 2,
-   "net_pct": 0.0121,
+   "net_pct": 0.00935,
    "target_hit": "11:00",
-   "market_runs": 10,
+   "market_runs": 11,
    "first_run": "09:30",
-   "last_run": "11:00",
-   "runs": 8,
-   "last": "10:50",
-   "spy_chg": 0.0063,
-   "spy_vs_vwap": 0.0059,
-   "max_signals": 32,
+   "last_run": "11:10",
+   "runs": 9,
+   "last": "11:10",
+   "spy_chg": 0.0089,
+   "spy_vs_vwap": 0.0074,
+   "max_signals": 39,
    "funnel": {
     "liquid": 168,
-    "with_data": 119,
-    "breakout": 40,
-    "above_vwap": 40,
-    "stronger": 34,
-    "not_chasing": 33,
-    "signals": 32
+    "with_data": 120,
+    "breakout": 53,
+    "above_vwap": 53,
+    "stronger": 41,
+    "not_chasing": 40,
+    "signals": 39
    },
-   "block": "",
+   "block": "היעד היומי הושג – סיים להיום",
    "first_signal": "10:10"
   },
   {
@@ -1418,14 +1576,15 @@
   "max_price": 250
  },
  "last_run": {
-  "at": "2026-12-18T11:00-05:00",
+  "at": "2026-12-18T11:10-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-18 11:00 NY | equity $103,812.09 cash $101,827.79 | open positions 2 | market OPEN",
-   "Today after fees: $+24.20 (+1.21%) | fees $10.00",
-   "CLOSE RDWR | יעד יומי הושג (1.21% נטו) – רווח ננעל",
-   "CLOSE W | יעד יומי הושג (1.21% נטו) – רווח ננעל",
-   "Daily target reached (1.21% net) – closing everything, done for today."
+   "2026-12-18 11:10 NY | equity $103,806.59 cash $103,806.59 | open positions 0 | market OPEN",
+   "CLOSED RDWR 20 @ 49.48 (in 48.16) P/L +21.40 | יעד יומי הושג (1.21% נטו) – רווח ננעל",
+   "CLOSED W 10 @ 98.92 (in 98.69) P/L -2.70 | יעד יומי הושג (1.21% נטו) – רווח ננעל",
+   "Today after fees: $+18.70 (+0.93%) | fees $10.00",
+   "Daily target already reached – done for today.",
+   "Funnel: liquid 168, with_data 120, breakout 53, above_vwap 53, stronger 41, not_chasing 40, signals 39"
   ]
  }
 }

@@ -1051,6 +1051,38 @@
    "why": "פריצה מעל טווח הפתיחה $229.18, חזקה מה-S&P ב-8.8%",
    "exit_reason": "סגירת סוף יום",
    "pl_net": 18.23
+  },
+  {
+   "date": "2026-12-18",
+   "in": "10:10",
+   "symbol": "RDWR",
+   "name": "Radware",
+   "qty": 20.0,
+   "entry": 48.16,
+   "exit": 49.48,
+   "pl": 21.4,
+   "pl_gross": 26.4,
+   "fees": 5.0,
+   "pl_pct": 0.0274,
+   "why": "פריצה מעל טווח הפתיחה $48.04, חזקה מה-S&P ב-7.4%",
+   "exit_reason": "יעד יומי הושג (1.21% נטו) – רווח ננעל",
+   "pl_net": 21.4
+  },
+  {
+   "date": "2026-12-18",
+   "in": "10:10",
+   "symbol": "W",
+   "name": "Wayfair",
+   "qty": 10.0,
+   "entry": 98.69,
+   "exit": 98.92,
+   "pl": -2.7,
+   "pl_gross": 2.3,
+   "fees": 5.0,
+   "pl_pct": 0.0023,
+   "why": "פריצה מעל טווח הפתיחה $98.17, חזקה מה-S&P ב-4.2%",
+   "exit_reason": "יעד יומי הושג (1.21% נטו) – רווח ננעל",
+   "pl_net": -2.7
   }
  ],
  "history": [
@@ -1148,18 +1180,19 @@
   },
   {
    "d": "2026-12-18",
-   "eq": 103808.47
+   "eq": 103806.59
   }
  ],
  "last_run": {
-  "at": "2026-12-18T11:00-05:00",
+  "at": "2026-12-18T11:10-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-18 11:00 NY | equity $103,812.09 cash $101,827.79 | open positions 2 | market OPEN",
-   "Today after fees: $+24.20 (+1.21%) | fees $10.00",
-   "CLOSE RDWR | יעד יומי הושג (1.21% נטו) – רווח ננעל",
-   "CLOSE W | יעד יומי הושג (1.21% נטו) – רווח ננעל",
-   "Daily target reached (1.21% net) – closing everything, done for today."
+   "2026-12-18 11:10 NY | equity $103,806.59 cash $103,806.59 | open positions 0 | market OPEN",
+   "CLOSED RDWR 20 @ 49.48 (in 48.16) P/L +21.40 | יעד יומי הושג (1.21% נטו) – רווח ננעל",
+   "CLOSED W 10 @ 98.92 (in 98.69) P/L -2.70 | יעד יומי הושג (1.21% נטו) – רווח ננעל",
+   "Today after fees: $+18.70 (+0.93%) | fees $10.00",
+   "Daily target already reached – done for today.",
+   "Funnel: liquid 168, with_data 120, breakout 53, above_vwap 53, stronger 41, not_chasing 40, signals 39"
   ]
  },
  "swing_trades": [
@@ -1264,28 +1297,7 @@
   }
  ],
  "archived_swing": true,
- "open": {
-  "RDWR": {
-   "date": "2026-12-18",
-   "time": "10:10",
-   "entry": 48.19,
-   "qty": 20,
-   "stop": 47.22,
-   "target": 50.12,
-   "why": "פריצה מעל טווח הפתיחה $48.04, חזקה מה-S&P ב-7.4%",
-   "exit_reason": "יעד יומי הושג (1.21% נטו) – רווח ננעל"
-  },
-  "W": {
-   "date": "2026-12-18",
-   "time": "10:10",
-   "entry": 98.54,
-   "qty": 10,
-   "stop": 97.26,
-   "target": 101.11,
-   "why": "פריצה מעל טווח הפתיחה $98.17, חזקה מה-S&P ב-4.2%",
-   "exit_reason": "יעד יומי הושג (1.21% נטו) – רווח ננעל"
-  }
- },
+ "open": {},
  "days": {
   "2026-11-18": {
    "start_equity": 106531.15,
@@ -2364,27 +2376,28 @@
     "10:30",
     "10:40",
     "10:50",
-    "11:00"
+    "11:00",
+    "11:10"
    ],
-   "net": 24.2,
-   "net_pct": 0.0121,
+   "net": 18.7,
+   "net_pct": 0.00935,
    "fees": 10.0,
    "diag": {
-    "runs": 8,
-    "last": "10:50",
-    "spy_chg": 0.0063,
-    "spy_vs_vwap": 0.0059,
-    "max_signals": 32,
+    "runs": 9,
+    "last": "11:10",
+    "spy_chg": 0.0089,
+    "spy_vs_vwap": 0.0074,
+    "max_signals": 39,
     "funnel": {
      "liquid": 168,
-     "with_data": 119,
-     "breakout": 40,
-     "above_vwap": 40,
-     "stronger": 34,
-     "not_chasing": 33,
-     "signals": 32
+     "with_data": 120,
+     "breakout": 53,
+     "above_vwap": 53,
+     "stronger": 41,
+     "not_chasing": 40,
+     "signals": 39
     },
-    "block": "",
+    "block": "היעד היומי הושג – סיים להיום",
     "first_signal": "10:10"
    },
    "target_hit": "11:00"
