@@ -1,7 +1,7 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-18T09:30-05:00",
+ "generated_at": "2026-12-18T09:40-05:00",
  "mode": "paper",
  "paused": false,
  "market_open": true,
@@ -1191,7 +1191,164 @@
    "exit_reason": "מעבר למסחר יומי"
   }
  ],
- "candidates": [],
+ "candidates": [
+  {
+   "symbol": "RBRK",
+   "name": "Rubrik",
+   "group": "US",
+   "price": 129.65,
+   "chg": 0.08330548128342241,
+   "rs": 0.08644842981416367,
+   "or_high": 131.27,
+   "or_low": 122.47,
+   "vwap": 128.34,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "CRWV",
+   "name": "CoreWeave",
+   "group": "US",
+   "price": 54.2,
+   "chg": 0.050387596899224896,
+   "rs": 0.05353054542996616,
+   "or_high": 54.42,
+   "or_low": 50.55,
+   "vwap": 52.97,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "CHKP",
+   "name": "Check Point Software",
+   "group": "IL",
+   "price": 174.82,
+   "chg": 0.048018703914633365,
+   "rs": 0.05116165244537463,
+   "or_high": 175.07,
+   "or_low": 171.6,
+   "vwap": 174.0,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "RDWR",
+   "name": "Radware",
+   "group": "IL",
+   "price": 46.87,
+   "chg": 0.044689624428841945,
+   "rs": 0.04783257295958321,
+   "or_high": 47.01,
+   "or_low": 46.41,
+   "vwap": 46.81,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "AKAM",
+   "name": "Akamai",
+   "group": "US",
+   "price": 116.1,
+   "chg": 0.03278032291064359,
+   "rs": 0.03592327144138485,
+   "or_high": 116.1,
+   "or_low": 112.86,
+   "vwap": 114.94,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "W",
+   "name": "Wayfair",
+   "group": "US",
+   "price": 97.7,
+   "chg": 0.03276955602537002,
+   "rs": 0.03591250455611128,
+   "or_high": 97.79,
+   "or_low": 96.34,
+   "vwap": 97.18,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "DOCN",
+   "name": "DigitalOcean",
+   "group": "US",
+   "price": 86.2,
+   "chg": 0.03023783912991518,
+   "rs": 0.03338078766065644,
+   "or_high": 86.2,
+   "or_low": 84,
+   "vwap": 85.14,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "VG",
+   "name": "Venture Global",
+   "group": "US",
+   "price": 10.98,
+   "chg": 0.030018761726078758,
+   "rs": 0.03316171025682002,
+   "or_high": 11.01,
+   "or_low": 10.78,
+   "vwap": 10.93,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "SMTC",
+   "name": "Semtech",
+   "group": "US",
+   "price": 126.92,
+   "chg": 0.02648712038497325,
+   "rs": 0.029630068915714514,
+   "or_high": 126.92,
+   "or_low": 121.33,
+   "vwap": 124.7,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "KVYO",
+   "name": "Klaviyo",
+   "group": "US",
+   "price": 19.25,
+   "chg": 0.02639999999999998,
+   "rs": 0.029542948530741242,
+   "or_high": 19.29,
+   "or_low": 19.03,
+   "vwap": 19.19,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "TMUS",
+   "name": "T-Mobile US",
+   "group": "US",
+   "price": 160.23,
+   "chg": 0.024422990857362104,
+   "rs": 0.027565939388103367,
+   "or_high": 160.76,
+   "or_low": 158.96,
+   "vwap": 160.12,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "PLTR",
+   "name": "Palantir",
+   "group": "US",
+   "price": 199.44,
+   "chg": 0.02408215661103985,
+   "rs": 0.027225105141781114,
+   "or_high": 199.47,
+   "or_low": 194.56,
+   "vwap": 197.47,
+   "breakout": false,
+   "signal": false
+  }
+ ],
  "actions": [],
  "diag": [
   {
@@ -1199,10 +1356,24 @@
    "entries": 0,
    "net_pct": 0.0,
    "target_hit": null,
-   "market_runs": 1,
+   "market_runs": 2,
    "first_run": "09:30",
-   "last_run": "09:30",
-   "runs": 0
+   "last_run": "09:40",
+   "runs": 1,
+   "last": "09:40",
+   "spy_chg": -0.0031,
+   "spy_vs_vwap": 0.0005,
+   "max_signals": 0,
+   "funnel": {
+    "liquid": 168,
+    "with_data": 113,
+    "breakout": 0,
+    "above_vwap": 0,
+    "stronger": 0,
+    "not_chasing": 0,
+    "signals": 0
+   },
+   "block": "30 הדקות הראשונות – עדיין לא נכנסים"
   },
   {
    "date": "2026-12-17",
@@ -1369,13 +1540,13 @@
   "max_price": 250
  },
  "last_run": {
-  "at": "2026-12-18T09:30-05:00",
+  "at": "2026-12-18T09:40-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-18 09:30 NY | equity $103,777.89 cash $103,777.89 | open positions 0 | market OPEN",
+   "2026-12-18 09:40 NY | equity $103,777.89 cash $103,777.89 | open positions 0 | market OPEN",
    "Today after fees: $+0.00 (+0.00%) | fees $0.00",
-   "Opening range still forming (0 min since open).",
-   "Daily filter: 168 liquid stocks ≥ $10"
+   "Opening range still forming (10 min since open).",
+   "Funnel: liquid 168, with_data 113, breakout 0, above_vwap 0, stronger 0, not_chasing 0, signals 0"
   ]
  }
 }
