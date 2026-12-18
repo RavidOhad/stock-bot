@@ -1148,18 +1148,16 @@
   },
   {
    "d": "2026-12-18",
-   "eq": 103777.89
+   "eq": 103787.54
   }
  ],
  "last_run": {
-  "at": "2026-12-18T10:10-05:00",
+  "at": "2026-12-18T10:20-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-18 10:10 NY | equity $103,777.89 cash $103,777.89 | open positions 0 | market OPEN",
-   "Today after fees: $+0.00 (+0.00%) | fees $0.00",
-   "Funnel: liquid 168, with_data 120, breakout 21, above_vwap 21, stronger 20, not_chasing 20, signals 20",
-   "BUY RDWR x20 @~48.19 stop 47.22 target 50.12",
-   "BUY W x10 @~98.54 stop 97.26 target 101.11"
+   "2026-12-18 10:20 NY | equity $103,787.74 cash $101,827.79 | open positions 2 | market OPEN",
+   "Today after fees: $-0.15 (-0.01%) | fees $10.00",
+   "Funnel: liquid 168, with_data 120, breakout 23, above_vwap 23, stronger 22, not_chasing 22, signals 20"
   ]
  },
  "swing_trades": [
@@ -2357,24 +2355,25 @@
     "09:40",
     "09:50",
     "10:00",
-    "10:10"
+    "10:10",
+    "10:20"
    ],
-   "net": 0.0,
-   "net_pct": 0.0,
-   "fees": 0.0,
+   "net": -0.15,
+   "net_pct": -7e-05,
+   "fees": 10.0,
    "diag": {
-    "runs": 4,
-    "last": "10:10",
-    "spy_chg": -0.0003,
-    "spy_vs_vwap": 0.0016,
+    "runs": 5,
+    "last": "10:20",
+    "spy_chg": 0.0008,
+    "spy_vs_vwap": 0.0024,
     "max_signals": 20,
     "funnel": {
      "liquid": 168,
      "with_data": 120,
-     "breakout": 21,
-     "above_vwap": 21,
-     "stronger": 20,
-     "not_chasing": 20,
+     "breakout": 23,
+     "above_vwap": 23,
+     "stronger": 22,
+     "not_chasing": 22,
      "signals": 20
     },
     "block": "",
