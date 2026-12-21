@@ -1,14 +1,14 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-21T15:40-05:00",
+ "generated_at": "2026-12-21T15:50-05:00",
  "mode": "paper",
  "paused": false,
  "market_open": true,
  "next_open": "2026-12-22T09:30:00-05:00",
  "account": {
-  "equity": 103829.06,
-  "cash": 101991.09,
+  "equity": 103828.5,
+  "cash": 103828.5,
   "last_equity": 103806.53
  },
  "start": {
@@ -18,62 +18,31 @@
  "virtual": {
   "capital": 2000,
   "since": "2026-12-09",
-  "equity": 1967.29
+  "equity": 1956.73
  },
  "eval_date": "2027-01-17",
  "perf": {
-  "total": -0.02374705313833425,
-  "day": 0.00021703836935893506
+  "total": -0.02375231853946802,
+  "day": 0.00021164371836723817
  },
  "stats": {
-  "trades": 19,
+  "trades": 21,
   "wins": 7,
-  "win_rate": 0.3684210526315789,
-  "realized": -30.94,
-  "fees_total": 95.0,
+  "win_rate": 0.3333333333333333,
+  "realized": -43.27,
+  "fees_total": 105.0,
   "avg_win": 19.98,
-  "avg_loss": -14.23,
-  "today_realized": 19.3,
-  "today_net": 7.69,
-  "today_net_pct": 0.00385,
+  "avg_loss": -13.08,
+  "today_realized": 6.97,
+  "today_net": 6.97,
+  "today_net_pct": 0.00349,
   "today_fees": 15.0,
   "target_hit": null,
   "days_target_hit": 2,
-  "today_trades": 1,
+  "today_trades": 3,
   "today_entries": 3
  },
- "positions": [
-  {
-   "symbol": "NFLX",
-   "name": "Netflix",
-   "group": "US",
-   "qty": 15.0,
-   "avg": 62.93,
-   "price": 62.995,
-   "value": 944.925,
-   "pl": 0.975,
-   "pl_pct": 0.00103,
-   "stop": 62.08,
-   "target": 64.5,
-   "since": "10:10",
-   "why": "פריצה מעל טווח הפתיחה $62.87, חזקה מה-S&P ב-2.0%"
-  },
-  {
-   "symbol": "VST",
-   "name": "Vistra",
-   "group": "US",
-   "qty": 6.0,
-   "avg": 149.298333,
-   "price": 148.84,
-   "value": 893.04,
-   "pl": -2.749998,
-   "pl_pct": -0.00307,
-   "stop": 147.01,
-   "target": 153.64,
-   "since": "12:10",
-   "why": "פריצה מעל טווח הפתיחה $149.06, חזקה מה-S&P ב-6.5%"
-  }
- ],
+ "positions": [],
  "history": [
   {
    "d": "2026-11-18",
@@ -173,10 +142,42 @@
   },
   {
    "d": "2026-12-21",
-   "eq": 103829.06
+   "eq": 103828.5
   }
  ],
  "trades": [
+  {
+   "date": "2026-12-21",
+   "in": "12:10",
+   "symbol": "VST",
+   "name": "Vistra",
+   "qty": 6.0,
+   "entry": 149.3,
+   "exit": 148.76,
+   "pl": -8.23,
+   "pl_gross": -3.23,
+   "fees": 5.0,
+   "pl_pct": -0.0036,
+   "why": "פריצה מעל טווח הפתיחה $149.06, חזקה מה-S&P ב-6.5%",
+   "exit_reason": "סגירת סוף יום",
+   "pl_net": -8.23
+  },
+  {
+   "date": "2026-12-21",
+   "in": "10:10",
+   "symbol": "NFLX",
+   "name": "Netflix",
+   "qty": 15.0,
+   "entry": 62.93,
+   "exit": 62.99,
+   "pl": -4.1,
+   "pl_gross": 0.9,
+   "fees": 5.0,
+   "pl_pct": 0.001,
+   "why": "פריצה מעל טווח הפתיחה $62.87, חזקה מה-S&P ב-2.0%",
+   "exit_reason": "סגירת סוף יום",
+   "pl_net": -4.1
+  },
   {
    "date": "2026-12-21",
    "in": "10:10",
@@ -1276,18 +1277,18 @@
  ],
  "candidates": [],
  "actions": [
-  "מכירה NFLX – סגירת סוף יום",
-  "מכירה VST – סגירת סוף יום"
+  "הפסד NFLX: $-4 (סגירת סוף יום)",
+  "הפסד VST: $-8 (סגירת סוף יום)"
  ],
  "diag": [
   {
    "date": "2026-12-21",
    "entries": 3,
-   "net_pct": 0.00385,
+   "net_pct": 0.00349,
    "target_hit": null,
-   "market_runs": 38,
+   "market_runs": 39,
    "first_run": "09:30",
-   "last_run": "15:40",
+   "last_run": "15:50",
    "runs": 36,
    "last": "15:30",
    "spy_chg": 0.0052,
@@ -1470,13 +1471,14 @@
   "max_price": 250
  },
  "last_run": {
-  "at": "2026-12-21T15:40-05:00",
+  "at": "2026-12-21T15:50-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-21 15:40 NY | equity $103,829.22 cash $101,991.09 | open positions 2 | market OPEN",
-   "Today after fees: $+7.69 (+0.38%) | fees $15.00",
-   "CLOSE NFLX | סגירת סוף יום",
-   "CLOSE VST | סגירת סוף יום"
+   "2026-12-21 15:50 NY | equity $103,828.50 cash $103,828.50 | open positions 0 | market OPEN",
+   "CLOSED NFLX 15 @ 62.99 (in 62.93) P/L -4.10 | סגירת סוף יום",
+   "CLOSED VST 6 @ 148.76 (in 149.30) P/L -8.23 | סגירת סוף יום",
+   "Today after fees: $+6.97 (+0.35%) | fees $15.00",
+   "End of day – already flat."
   ]
  }
 }
