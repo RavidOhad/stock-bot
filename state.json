@@ -1083,6 +1083,22 @@
    "why": "פריצה מעל טווח הפתיחה $98.17, חזקה מה-S&P ב-4.2%",
    "exit_reason": "יעד יומי הושג (1.21% נטו) – רווח ננעל",
    "pl_net": -2.7
+  },
+  {
+   "date": "2026-12-21",
+   "in": "10:10",
+   "symbol": "SUPN",
+   "name": "Supernus Pharmaceuticals",
+   "qty": 30.0,
+   "entry": 32.6,
+   "exit": 33.41,
+   "pl": 19.3,
+   "pl_gross": 24.3,
+   "fees": 5.0,
+   "pl_pct": 0.0248,
+   "why": "פריצה מעל טווח הפתיחה $32.38, חזקה מה-S&P ב-1.6%",
+   "exit_reason": "הגיעה ליעד – רווח",
+   "pl_net": 19.3
   }
  ],
  "history": [
@@ -1184,17 +1200,18 @@
   },
   {
    "d": "2026-12-21",
-   "eq": 103823.63
+   "eq": 103826.93
   }
  ],
  "last_run": {
-  "at": "2026-12-21T12:00-05:00",
+  "at": "2026-12-21T12:10-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-21 12:00 NY | equity $103,824.16 cash $101,884.58 | open positions 2 | market OPEN",
-   "Today after fees: $+7.62 (+0.38%) | fees $10.00",
-   "breakeven SUPN: stop order not found",
-   "Funnel: liquid 168, with_data 119, breakout 31, above_vwap 29, stronger 26, not_chasing 25, signals 25"
+   "2026-12-21 12:10 NY | equity $103,826.93 cash $102,886.88 | open positions 1 | market OPEN",
+   "CLOSED SUPN 30 @ 33.41 (in 32.60) P/L +19.30 | הגיעה ליעד – רווח",
+   "Today after fees: $+10.40 (+0.52%) | fees $10.00",
+   "Funnel: liquid 168, with_data 119, breakout 30, above_vwap 26, stronger 24, not_chasing 23, signals 23",
+   "BUY VST x6 @~149.22 stop 147.01 target 153.64"
   ]
  },
  "swing_trades": [
@@ -1309,14 +1326,14 @@
    "target": 64.5,
    "why": "פריצה מעל טווח הפתיחה $62.87, חזקה מה-S&P ב-2.0%"
   },
-  "SUPN": {
+  "VST": {
    "date": "2026-12-21",
-   "time": "10:10",
-   "entry": 32.48,
-   "qty": 30,
-   "stop": 32.02,
-   "target": 33.4,
-   "why": "פריצה מעל טווח הפתיחה $32.38, חזקה מה-S&P ב-1.6%"
+   "time": "12:10",
+   "entry": 149.22,
+   "qty": 6,
+   "stop": 147.01,
+   "target": 153.64,
+   "why": "פריצה מעל טווח הפתיחה $149.06, חזקה מה-S&P ב-6.5%"
   }
  },
  "days": {
@@ -2454,10 +2471,11 @@
   },
   "2026-12-21": {
    "start_equity": 103806.53,
-   "entries": 2,
+   "entries": 3,
    "symbols": [
     "NFLX",
-    "SUPN"
+    "SUPN",
+    "VST"
    ],
    "market_runs": [
     "09:30",
@@ -2475,25 +2493,26 @@
     "11:30",
     "11:40",
     "11:50",
-    "12:00"
+    "12:00",
+    "12:10"
    ],
-   "net": 7.62,
-   "net_pct": 0.00381,
+   "net": 10.4,
+   "net_pct": 0.0052,
    "fees": 10.0,
    "diag": {
-    "runs": 15,
-    "last": "12:00",
-    "spy_chg": 0.0028,
-    "spy_vs_vwap": -0.0022,
+    "runs": 16,
+    "last": "12:10",
+    "spy_chg": 0.0024,
+    "spy_vs_vwap": -0.0024,
     "max_signals": 28,
     "funnel": {
      "liquid": 168,
      "with_data": 119,
-     "breakout": 31,
-     "above_vwap": 29,
-     "stronger": 26,
-     "not_chasing": 25,
-     "signals": 25
+     "breakout": 30,
+     "above_vwap": 26,
+     "stronger": 24,
+     "not_chasing": 23,
+     "signals": 23
     },
     "block": "",
     "first_signal": "10:10"
