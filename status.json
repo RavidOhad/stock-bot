@@ -1,14 +1,14 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-21T12:10-05:00",
+ "generated_at": "2026-12-21T12:20-05:00",
  "mode": "paper",
  "paused": false,
  "market_open": true,
  "next_open": "2026-12-22T09:30:00-05:00",
  "account": {
-  "equity": 103826.93,
-  "cash": 102886.88,
+  "equity": 103825.46,
+  "cash": 101991.09,
   "last_equity": 103806.53
  },
  "start": {
@@ -18,12 +18,12 @@
  "virtual": {
   "capital": 2000,
   "since": "2026-12-09",
-  "equity": 1965.16
+  "equity": 1963.69
  },
  "eval_date": "2027-01-17",
  "perf": {
-  "total": -0.02376708046764664,
-  "day": 0.00019651942897991326
+  "total": -0.023780902145622673,
+  "day": 0.00018235847012704198
  },
  "stats": {
   "trades": 19,
@@ -34,9 +34,9 @@
   "avg_win": 19.98,
   "avg_loss": -14.23,
   "today_realized": 19.3,
-  "today_net": 10.4,
-  "today_net_pct": 0.0052,
-  "today_fees": 10.0,
+  "today_net": 3.85,
+  "today_net_pct": 0.00193,
+  "today_fees": 15.0,
   "target_hit": null,
   "days_target_hit": 2,
   "today_trades": 1,
@@ -49,14 +49,29 @@
    "group": "US",
    "qty": 15.0,
    "avg": 62.93,
-   "price": 62.67,
-   "value": 940.05,
-   "pl": -3.9,
-   "pl_pct": -0.00413,
+   "price": 62.705,
+   "value": 940.575,
+   "pl": -3.375,
+   "pl_pct": -0.00358,
    "stop": 62.08,
    "target": 64.5,
    "since": "10:10",
    "why": "פריצה מעל טווח הפתיחה $62.87, חזקה מה-S&P ב-2.0%"
+  },
+  {
+   "symbol": "VST",
+   "name": "Vistra",
+   "group": "US",
+   "qty": 6.0,
+   "avg": 149.298333,
+   "price": 148.965,
+   "value": 893.79,
+   "pl": -1.999998,
+   "pl_pct": -0.00223,
+   "stop": 147.01,
+   "target": 153.64,
+   "since": "12:10",
+   "why": "פריצה מעל טווח הפתיחה $149.06, חזקה מה-S&P ב-6.5%"
   }
  ],
  "history": [
@@ -158,7 +173,7 @@
   },
   {
    "d": "2026-12-21",
-   "eq": 103826.93
+   "eq": 103825.46
   }
  ],
  "trades": [
@@ -1261,41 +1276,15 @@
  ],
  "candidates": [
   {
-   "symbol": "VST",
-   "name": "Vistra",
-   "group": "US",
-   "price": 149.22,
-   "chg": 0.06707665903890159,
-   "rs": 0.06464303376219682,
-   "or_high": 149.06,
-   "or_low": 144.96,
-   "vwap": 147.94,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "RBRK",
-   "name": "Rubrik",
-   "group": "US",
-   "price": 138.93,
-   "chg": 0.05891768292682942,
-   "rs": 0.05648405765012465,
-   "or_high": 136.84,
-   "or_low": 133.63,
-   "vwap": 137.03,
-   "breakout": true,
-   "signal": true
-  },
-  {
    "symbol": "FOXA",
    "name": "Fox Corporation",
    "group": "US",
-   "price": 71.15,
-   "chg": 0.039748648253689955,
-   "rs": 0.03731502297698519,
+   "price": 71.31,
+   "chg": 0.04208680403331866,
+   "rs": 0.040519384363576494,
    "or_high": 70.19,
    "or_low": 69.28,
-   "vwap": 70.38,
+   "vwap": 70.45,
    "breakout": true,
    "signal": true
   },
@@ -1303,25 +1292,12 @@
    "symbol": "ALB",
    "name": "Albemarle",
    "group": "US",
-   "price": 84.24,
-   "chg": 0.036799999999999944,
-   "rs": 0.03436637472329518,
+   "price": 84.16,
+   "chg": 0.03581538461538458,
+   "rs": 0.03424796494564242,
    "or_high": 83.81,
    "or_low": 82.7,
-   "vwap": 83.92,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "RSI",
-   "name": "Rush Street Interactive",
-   "group": "US",
-   "price": 13.64,
-   "chg": 0.03608051652107869,
-   "rs": 0.03364689124437392,
-   "or_high": 13.54,
-   "or_low": 13.26,
-   "vwap": 13.54,
+   "vwap": 83.93,
    "breakout": true,
    "signal": true
   },
@@ -1329,51 +1305,12 @@
    "symbol": "HOOD",
    "name": "Robinhood",
    "group": "US",
-   "price": 75.49,
-   "chg": 0.031848004373974836,
-   "rs": 0.02941437909727007,
+   "price": 75.33,
+   "chg": 0.029661016949152463,
+   "rs": 0.0280935972794103,
    "or_high": 74.88,
    "or_low": 72.78,
-   "vwap": 74.51,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "PINS",
-   "name": "Pinterest",
-   "group": "US",
-   "price": 20.39,
-   "chg": 0.030586450960566225,
-   "rs": 0.02815282568386146,
-   "or_high": 20.37,
-   "or_low": 19.92,
-   "vwap": 20.35,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "TKO",
-   "name": "TKO Group",
-   "group": "US",
-   "price": 218.5,
-   "chg": 0.026929855481141907,
-   "rs": 0.02449623020443714,
-   "or_high": 215.43,
-   "or_low": 213.19,
-   "vwap": 217.53,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "BA",
-   "name": "Boeing",
-   "group": "US",
-   "price": 160.49,
-   "chg": 0.026479053405820352,
-   "rs": 0.024045428129115587,
-   "or_high": 158.83,
-   "or_low": 157.15,
-   "vwap": 159.21,
+   "vwap": 74.55,
    "breakout": true,
    "signal": true
   },
@@ -1381,12 +1318,12 @@
    "symbol": "W",
    "name": "Wayfair",
    "group": "US",
-   "price": 99.93,
-   "chg": 0.026186075169439382,
-   "rs": 0.023752449892734617,
+   "price": 99.96,
+   "chg": 0.026494146642020988,
+   "rs": 0.024926726972278823,
    "or_high": 99.17,
    "or_low": 98.42,
-   "vwap": 99.21,
+   "vwap": 99.25,
    "breakout": true,
    "signal": true
   },
@@ -1394,12 +1331,51 @@
    "symbol": "DASH",
    "name": "DoorDash",
    "group": "US",
-   "price": 175.78,
-   "chg": 0.024209054361125748,
-   "rs": 0.021775429084420983,
+   "price": 176.17,
+   "chg": 0.026452251937306936,
+   "rs": 0.02488483226756477,
    "or_high": 174.5,
    "or_low": 171.59,
-   "vwap": 174.58,
+   "vwap": 174.7,
+   "breakout": true,
+   "signal": true
+  },
+  {
+   "symbol": "TKO",
+   "name": "TKO Group",
+   "group": "US",
+   "price": 218.26,
+   "chg": 0.025778404417812206,
+   "rs": 0.02421098474807004,
+   "or_high": 215.43,
+   "or_low": 213.19,
+   "vwap": 217.64,
+   "breakout": true,
+   "signal": true
+  },
+  {
+   "symbol": "BA",
+   "name": "Boeing",
+   "group": "US",
+   "price": 160.26,
+   "chg": 0.025007994883274653,
+   "rs": 0.02344057521353249,
+   "or_high": 158.83,
+   "or_low": 157.15,
+   "vwap": 159.28,
+   "breakout": true,
+   "signal": true
+  },
+  {
+   "symbol": "ARHS",
+   "name": "Arhaus",
+   "group": "US",
+   "price": 10.89,
+   "chg": 0.02396616541353369,
+   "rs": 0.022398745743791526,
+   "or_high": 10.73,
+   "or_low": 10.52,
+   "vwap": 10.74,
    "breakout": true,
    "signal": true
   },
@@ -1407,42 +1383,78 @@
    "symbol": "TMUS",
    "name": "T-Mobile US",
    "group": "US",
-   "price": 168.71,
-   "chg": 0.022763784062320047,
-   "rs": 0.020330158785615282,
+   "price": 168.74,
+   "chg": 0.02291534054742206,
+   "rs": 0.021347920877679893,
    "or_high": 167.94,
    "or_low": 164.21,
-   "vwap": 168.27,
+   "vwap": 168.28,
+   "breakout": true,
+   "signal": true
+  },
+  {
+   "symbol": "SHOP",
+   "name": "Shopify",
+   "group": "US",
+   "price": 169.45,
+   "chg": 0.02170636116973168,
+   "rs": 0.020138941499989516,
+   "or_high": 168.62,
+   "or_low": 164.29,
+   "vwap": 167.94,
+   "breakout": true,
+   "signal": true
+  },
+  {
+   "symbol": "ORA",
+   "name": "Ormat Technologies",
+   "group": "IL",
+   "price": 90.9,
+   "chg": 0.02146308573997091,
+   "rs": 0.019895666070228746,
+   "or_high": 89.89,
+   "or_low": 89.47,
+   "vwap": 90.4,
+   "breakout": true,
+   "signal": true
+  },
+  {
+   "symbol": "GLBE",
+   "name": "Global-E Online",
+   "group": "IL",
+   "price": 38.24,
+   "chg": 0.012040222281026747,
+   "rs": 0.010472802611284582,
+   "or_high": 37.98,
+   "or_low": 37.97,
+   "vwap": 38.12,
    "breakout": true,
    "signal": true
   }
  ],
- "actions": [
-  "רווח SUPN: $19 (הגיעה ליעד – רווח)",
-  "קנייה VST 6 מניות ~$149.22 | סטופ $147.01 | יעד $153.64"
- ],
+ "actions": [],
  "diag": [
   {
    "date": "2026-12-21",
    "entries": 3,
-   "net_pct": 0.0052,
+   "net_pct": 0.00193,
    "target_hit": null,
-   "market_runs": 17,
+   "market_runs": 18,
    "first_run": "09:30",
-   "last_run": "12:10",
-   "runs": 16,
-   "last": "12:10",
-   "spy_chg": 0.0024,
-   "spy_vs_vwap": -0.0024,
+   "last_run": "12:20",
+   "runs": 17,
+   "last": "12:20",
+   "spy_chg": 0.0016,
+   "spy_vs_vwap": -0.0031,
    "max_signals": 28,
    "funnel": {
     "liquid": 168,
     "with_data": 119,
-    "breakout": 30,
-    "above_vwap": 26,
-    "stronger": 24,
-    "not_chasing": 23,
-    "signals": 23
+    "breakout": 28,
+    "above_vwap": 23,
+    "stronger": 21,
+    "not_chasing": 19,
+    "signals": 19
    },
    "block": "",
    "first_signal": "10:10"
@@ -1612,14 +1624,12 @@
   "max_price": 250
  },
  "last_run": {
-  "at": "2026-12-21T12:10-05:00",
+  "at": "2026-12-21T12:20-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-21 12:10 NY | equity $103,826.93 cash $102,886.88 | open positions 1 | market OPEN",
-   "CLOSED SUPN 30 @ 33.41 (in 32.60) P/L +19.30 | הגיעה ליעד – רווח",
-   "Today after fees: $+10.40 (+0.52%) | fees $10.00",
-   "Funnel: liquid 168, with_data 119, breakout 30, above_vwap 26, stronger 24, not_chasing 23, signals 23",
-   "BUY VST x6 @~149.22 stop 147.01 target 153.64"
+   "2026-12-21 12:20 NY | equity $103,825.38 cash $101,991.09 | open positions 2 | market OPEN",
+   "Today after fees: $+3.85 (+0.19%) | fees $15.00",
+   "Funnel: liquid 168, with_data 119, breakout 28, above_vwap 23, stronger 21, not_chasing 19, signals 19"
   ]
  }
 }
