@@ -1,13 +1,13 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-22T13:30-05:00",
+ "generated_at": "2026-12-22T13:40-05:00",
  "mode": "paper",
  "paused": false,
  "market_open": true,
  "next_open": "2026-12-23T09:30:00-05:00",
  "account": {
-  "equity": 103819.31,
+  "equity": 103820.42,
   "cash": 102987.11,
   "last_equity": 103828.43
  },
@@ -18,12 +18,12 @@
  "virtual": {
   "capital": 2000,
   "since": "2026-12-09",
-  "equity": 1942.61
+  "equity": 1943.72
  },
  "eval_date": "2027-01-17",
  "perf": {
-  "total": -0.023838727533074033,
-  "day": -8.783721375726916e-05
+  "total": -0.02382829075582671,
+  "day": -7.714650024082115e-05
  },
  "stats": {
   "trades": 22,
@@ -34,8 +34,8 @@
   "avg_win": 19.98,
   "avg_loss": -13.09,
   "today_realized": -13.19,
-  "today_net": -19.12,
-  "today_net_pct": -0.00956,
+  "today_net": -18.01,
+  "today_net_pct": -0.00901,
   "today_fees": 10.0,
   "target_hit": null,
   "days_target_hit": 2,
@@ -49,10 +49,10 @@
    "group": "US",
    "qty": 4.0,
    "avg": 208.2825,
-   "price": 208.05,
-   "value": 832.2,
-   "pl": -0.93,
-   "pl_pct": -0.00112,
+   "price": 208.3265,
+   "value": 833.306,
+   "pl": 0.176,
+   "pl_pct": 0.00021,
    "stop": 207.28,
    "target": 210.41,
    "since": "10:20",
@@ -162,7 +162,7 @@
   },
   {
    "d": "2026-12-22",
-   "eq": 103819.31
+   "eq": 103820.42
   }
  ],
  "trades": [
@@ -1316,9 +1316,9 @@
    "symbol": "TEVA",
    "name": "Teva Pharmaceutical",
    "group": "IL",
-   "price": 40.62,
-   "chg": 0.023047858942065513,
-   "rs": 0.029048815814459727,
+   "price": 40.59,
+   "chg": 0.022544080604533834,
+   "rs": 0.027957244434757222,
    "or_high": 40.19,
    "or_low": 39.8,
    "vwap": 40.39,
@@ -1326,12 +1326,25 @@
    "signal": true
   },
   {
+   "symbol": "GXO",
+   "name": "GXO Logistics",
+   "group": "US",
+   "price": 57,
+   "chg": 0.014957264957265126,
+   "rs": 0.020370428787488515,
+   "or_high": 56.18,
+   "or_low": 56.03,
+   "vwap": 56.45,
+   "breakout": true,
+   "signal": true
+  },
+  {
    "symbol": "MNDY",
    "name": "monday.com",
    "group": "IL",
-   "price": 67.16,
-   "chg": 0.015728977616454864,
-   "rs": 0.02172993448884908,
+   "price": 67.03,
+   "chg": 0.013762855414398034,
+   "rs": 0.019176019244621423,
    "or_high": 66.72,
    "or_low": 66.5,
    "vwap": 66.99,
@@ -1342,25 +1355,12 @@
    "symbol": "SUPN",
    "name": "Supernus Pharmaceuticals",
    "group": "US",
-   "price": 33.66,
-   "chg": 0.012789647908516555,
-   "rs": 0.01879060478091077,
+   "price": 33.65,
+   "chg": 0.012488715016551577,
+   "rs": 0.017901878846774966,
    "or_high": 33.5,
    "or_low": 33.23,
    "vwap": 33.59,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "GXO",
-   "name": "GXO Logistics",
-   "group": "US",
-   "price": 56.87,
-   "chg": 0.012642450142450246,
-   "rs": 0.01864340701484446,
-   "or_high": 56.18,
-   "or_low": 56.03,
-   "vwap": 56.39,
    "breakout": true,
    "signal": true
   },
@@ -1370,7 +1370,7 @@
    "group": "US",
    "price": 63.45,
    "chg": 0.011639030612244916,
-   "rs": 0.01763998748463913,
+   "rs": 0.017052194442468305,
    "or_high": 63.2,
    "or_low": 62.95,
    "vwap": 63.32,
@@ -1378,12 +1378,25 @@
    "signal": true
   },
   {
+   "symbol": "UBER",
+   "name": "Uber Technologies",
+   "group": "US",
+   "price": 60.94,
+   "chg": 0.00860642171466397,
+   "rs": 0.014019585544887359,
+   "or_high": 60.93,
+   "or_low": 60.33,
+   "vwap": 60.76,
+   "breakout": true,
+   "signal": true
+  },
+  {
    "symbol": "HTO",
    "name": "H2O America",
    "group": "US",
-   "price": 54.72,
-   "chg": 0.00792042733468401,
-   "rs": 0.013921384207078225,
+   "price": 54.74,
+   "chg": 0.008288819303739148,
+   "rs": 0.013701983133962536,
    "or_high": 54.47,
    "or_low": 54.22,
    "vwap": 54.68,
@@ -1391,41 +1404,28 @@
    "signal": true
   },
   {
+   "symbol": "LKQ",
+   "name": "LKQ",
+   "group": "US",
+   "price": 18.82,
+   "chg": 0.007223113964687,
+   "rs": 0.012636277794910389,
+   "or_high": 18.81,
+   "or_low": 18.69,
+   "vwap": 18.82,
+   "breakout": true,
+   "signal": true
+  },
+  {
    "symbol": "MCHP",
    "name": "Microchip Technology",
    "group": "US",
-   "price": 65.35,
-   "chg": 0.0058488533169154255,
-   "rs": 0.01184981018930964,
+   "price": 65.33,
+   "chg": 0.005541018931814579,
+   "rs": 0.010954182762037967,
    "or_high": 64.49,
    "or_low": 62.77,
-   "vwap": 64.28,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "TXRH",
-   "name": "Texas Roadhouse",
-   "group": "US",
-   "price": 180.6,
-   "chg": 0.004840594224670314,
-   "rs": 0.010841551097064528,
-   "or_high": 179.56,
-   "or_low": 179.45,
-   "vwap": 179.91,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "CHKP",
-   "name": "Check Point Software",
-   "group": "IL",
-   "price": 178.34,
-   "chg": 0.004279881740109959,
-   "rs": 0.010280838612504173,
-   "or_high": 178.2,
-   "or_low": 177.5,
-   "vwap": 178.22,
+   "vwap": 64.3,
    "breakout": true,
    "signal": true
   },
@@ -1433,12 +1433,25 @@
    "symbol": "PLD",
    "name": "Prologis",
    "group": "US",
-   "price": 129.26,
-   "chg": 0.003727286845783384,
-   "rs": 0.009728243718177598,
+   "price": 129.48,
+   "chg": 0.005435626650100778,
+   "rs": 0.010848790480324166,
    "or_high": 129.21,
    "or_low": 128.62,
-   "vwap": 129.12,
+   "vwap": 129.14,
+   "breakout": true,
+   "signal": true
+  },
+  {
+   "symbol": "TXRH",
+   "name": "Texas Roadhouse",
+   "group": "US",
+   "price": 180.67,
+   "chg": 0.005230067323207077,
+   "rs": 0.010643231153430466,
+   "or_high": 179.56,
+   "or_low": 179.45,
+   "vwap": 179.92,
    "breakout": true,
    "signal": true
   },
@@ -1446,25 +1459,12 @@
    "symbol": "MHK",
    "name": "Mohawk Industries",
    "group": "US",
-   "price": 134.94,
-   "chg": 0.003644477500929888,
-   "rs": 0.009645434373324102,
+   "price": 135.03,
+   "chg": 0.004313871327631169,
+   "rs": 0.009727035157854558,
    "or_high": 134.25,
    "or_low": 133.5,
-   "vwap": 134.25,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "URGN",
-   "name": "UroGen Pharma",
-   "group": "IL",
-   "price": 29.75,
-   "chg": 0.002865329512893977,
-   "rs": 0.008866286385288191,
-   "or_high": 29.5,
-   "or_low": 29.3,
-   "vwap": 29.7,
+   "vwap": 134.26,
    "breakout": true,
    "signal": true
   }
@@ -1474,26 +1474,26 @@
   {
    "date": "2026-12-22",
    "entries": 2,
-   "net_pct": -0.00956,
+   "net_pct": -0.00901,
    "target_hit": null,
-   "market_runs": 25,
+   "market_runs": 26,
    "first_run": "09:30",
-   "last_run": "13:30",
-   "runs": 24,
-   "last": "13:30",
-   "spy_chg": -0.006,
-   "spy_vs_vwap": 0.0005,
+   "last_run": "13:40",
+   "runs": 25,
+   "last": "13:40",
+   "spy_chg": -0.0054,
+   "spy_vs_vwap": 0.0011,
    "max_signals": 24,
    "funnel": {
     "liquid": 168,
-    "with_data": 118,
-    "breakout": 24,
-    "above_vwap": 20,
-    "stronger": 15,
-    "not_chasing": 15,
-    "signals": 15
+    "with_data": 119,
+    "breakout": 27,
+    "above_vwap": 23,
+    "stronger": 17,
+    "not_chasing": 17,
+    "signals": 16
    },
-   "block": "השוק חלש היום (S&P -0.6%) – לא נכנסים",
+   "block": "השוק חלש היום (S&P -0.5%) – לא נכנסים",
    "first_signal": "10:10"
   },
   {
@@ -1676,13 +1676,13 @@
   "max_price": 250
  },
  "last_run": {
-  "at": "2026-12-22T13:30-05:00",
+  "at": "2026-12-22T13:40-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-22 13:30 NY | equity $103,819.31 cash $102,987.11 | open positions 1 | market OPEN",
-   "Today after fees: $-19.12 (-0.96%) | fees $10.00",
-   "Market filter (soft): SPY -0.60% today – no new long entries.",
-   "Funnel: liquid 168, with_data 118, breakout 24, above_vwap 20, stronger 15, not_chasing 15, signals 15"
+   "2026-12-22 13:40 NY | equity $103,820.42 cash $102,987.11 | open positions 1 | market OPEN",
+   "Today after fees: $-18.01 (-0.90%) | fees $10.00",
+   "Market filter (soft): SPY -0.54% today – no new long entries.",
+   "Funnel: liquid 168, with_data 119, breakout 27, above_vwap 23, stronger 17, not_chasing 17, signals 16"
   ]
  }
 }
