@@ -1,7 +1,7 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-22T09:30-05:00",
+ "generated_at": "2026-12-22T09:40-05:00",
  "mode": "paper",
  "paused": false,
  "market_open": true,
@@ -1279,7 +1279,164 @@
    "exit_reason": "מעבר למסחר יומי"
   }
  ],
- "candidates": [],
+ "candidates": [
+  {
+   "symbol": "VG",
+   "name": "Venture Global",
+   "group": "US",
+   "price": 11.45,
+   "chg": 0.025985663082437105,
+   "rs": 0.031398826912660494,
+   "or_high": 11.46,
+   "or_low": 11.31,
+   "vwap": 11.41,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "CVX",
+   "name": "Chevron",
+   "group": "US",
+   "price": 207.51,
+   "chg": 0.015463665280156524,
+   "rs": 0.020876829110379913,
+   "or_high": 207.56,
+   "or_low": 206.88,
+   "vwap": 207.21,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "FOXA",
+   "name": "Fox Corporation",
+   "group": "US",
+   "price": 72.87,
+   "chg": 0.01518528838116473,
+   "rs": 0.02059845221138812,
+   "or_high": 72.92,
+   "or_low": 72.29,
+   "vwap": 72.76,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "HAL",
+   "name": "Halliburton",
+   "group": "US",
+   "price": 30.52,
+   "chg": 0.0146276595744681,
+   "rs": 0.020040823404691488,
+   "or_high": 30.59,
+   "or_low": 30.33,
+   "vwap": 30.46,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "EW",
+   "name": "Edwards Lifesciences",
+   "group": "US",
+   "price": 107.19,
+   "chg": 0.013425356906495267,
+   "rs": 0.018838520736718656,
+   "or_high": 107.34,
+   "or_low": 106.9,
+   "vwap": 107.13,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "RSI",
+   "name": "Rush Street Interactive",
+   "group": "US",
+   "price": 13.77,
+   "chg": 0.01287237955130549,
+   "rs": 0.01828554338152888,
+   "or_high": 13.82,
+   "or_low": 13.48,
+   "vwap": 13.69,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "GPN",
+   "name": "Global Payments",
+   "group": "US",
+   "price": 88.89,
+   "chg": 0.011838360842344908,
+   "rs": 0.017251524672568297,
+   "or_high": 88.97,
+   "or_low": 88.84,
+   "vwap": 88.9,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "LQDA",
+   "name": "Liquidia",
+   "group": "US",
+   "price": 65.06,
+   "chg": 0.010562286424355527,
+   "rs": 0.015975450254578916,
+   "or_high": 65.06,
+   "or_low": 65.06,
+   "vwap": 65.06,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "NFLX",
+   "name": "Netflix",
+   "group": "US",
+   "price": 63.73,
+   "chg": 0.010545512210593078,
+   "rs": 0.015958676040816466,
+   "or_high": 64.22,
+   "or_low": 63.33,
+   "vwap": 63.84,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "KVYO",
+   "name": "Klaviyo",
+   "group": "US",
+   "price": 19.43,
+   "chg": 0.009350649350649443,
+   "rs": 0.014763813180872831,
+   "or_high": 19.5,
+   "or_low": 19.27,
+   "vwap": 19.43,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "BKNG",
+   "name": "Booking Holdings",
+   "group": "US",
+   "price": 152.67,
+   "chg": 0.009121554630180384,
+   "rs": 0.014534718460403773,
+   "or_high": 153.53,
+   "or_low": 151.75,
+   "vwap": 152.68,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "AEP",
+   "name": "American Electric Power",
+   "group": "US",
+   "price": 125.11,
+   "chg": 0.008544941555824304,
+   "rs": 0.013958105386047692,
+   "or_high": 125.34,
+   "or_low": 124.86,
+   "vwap": 125.14,
+   "breakout": false,
+   "signal": false
+  }
+ ],
  "actions": [],
  "diag": [
   {
@@ -1287,10 +1444,24 @@
    "entries": 0,
    "net_pct": 0.0,
    "target_hit": null,
-   "market_runs": 1,
+   "market_runs": 2,
    "first_run": "09:30",
-   "last_run": "09:30",
-   "runs": 0
+   "last_run": "09:40",
+   "runs": 1,
+   "last": "09:40",
+   "spy_chg": -0.0054,
+   "spy_vs_vwap": -0.0002,
+   "max_signals": 0,
+   "funnel": {
+    "liquid": 168,
+    "with_data": 108,
+    "breakout": 0,
+    "above_vwap": 0,
+    "stronger": 0,
+    "not_chasing": 0,
+    "signals": 0
+   },
+   "block": "30 הדקות הראשונות – עדיין לא נכנסים"
   },
   {
    "date": "2026-12-21",
@@ -1472,13 +1643,13 @@
   "max_price": 250
  },
  "last_run": {
-  "at": "2026-12-22T09:30-05:00",
+  "at": "2026-12-22T09:40-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-22 09:30 NY | equity $103,828.43 cash $103,828.43 | open positions 0 | market OPEN",
+   "2026-12-22 09:40 NY | equity $103,828.43 cash $103,828.43 | open positions 0 | market OPEN",
    "Today after fees: $+0.00 (+0.00%) | fees $0.00",
-   "Opening range still forming (1 min since open).",
-   "Daily filter: 168 liquid stocks ≥ $10"
+   "Opening range still forming (10 min since open).",
+   "Funnel: liquid 168, with_data 108, breakout 0, above_vwap 0, stronger 0, not_chasing 0, signals 0"
   ]
  }
 }
