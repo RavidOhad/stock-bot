@@ -1236,18 +1236,16 @@
   },
   {
    "d": "2026-12-22",
-   "eq": 103828.43
+   "eq": 103827.33
   }
  ],
  "last_run": {
-  "at": "2026-12-22T10:20-05:00",
+  "at": "2026-12-22T10:30-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-22 10:20 NY | equity $103,828.43 cash $103,828.43 | open positions 0 | market OPEN",
-   "Today after fees: $+0.00 (+0.00%) | fees $0.00",
-   "Funnel: liquid 168, with_data 119, breakout 32, above_vwap 32, stronger 25, not_chasing 24, signals 24",
-   "BUY FOXA x13 @~73.22 stop 72.68 target 74.28",
-   "BUY CVX x4 @~208.32 stop 207.28 target 210.41"
+   "2026-12-22 10:30 NY | equity $103,827.25 cash $102,042.66 | open positions 2 | market OPEN",
+   "Today after fees: $-11.18 (-0.56%) | fees $10.00",
+   "Funnel: liquid 168, with_data 119, breakout 37, above_vwap 37, stronger 28, not_chasing 26, signals 24"
   ]
  },
  "swing_trades": [
@@ -2589,24 +2587,25 @@
     "09:50",
     "10:00",
     "10:10",
-    "10:20"
+    "10:20",
+    "10:30"
    ],
-   "net": 0.0,
-   "net_pct": 0.0,
-   "fees": 0.0,
+   "net": -11.18,
+   "net_pct": -0.00559,
+   "fees": 10.0,
    "diag": {
-    "runs": 5,
-    "last": "10:20",
-    "spy_chg": -0.0046,
-    "spy_vs_vwap": 0.0014,
+    "runs": 6,
+    "last": "10:30",
+    "spy_chg": -0.004,
+    "spy_vs_vwap": 0.0018,
     "max_signals": 24,
     "funnel": {
      "liquid": 168,
      "with_data": 119,
-     "breakout": 32,
-     "above_vwap": 32,
-     "stronger": 25,
-     "not_chasing": 24,
+     "breakout": 37,
+     "above_vwap": 37,
+     "stronger": 28,
+     "not_chasing": 26,
      "signals": 24
     },
     "block": "",
