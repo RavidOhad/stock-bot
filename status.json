@@ -1,13 +1,13 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-22T15:30-05:00",
+ "generated_at": "2026-12-22T15:40-05:00",
  "mode": "paper",
  "paused": false,
  "market_open": true,
  "next_open": "2026-12-23T09:30:00-05:00",
  "account": {
-  "equity": 103819.55,
+  "equity": 103822.87,
   "cash": 102012.23,
   "last_equity": 103828.43
  },
@@ -18,12 +18,12 @@
  "virtual": {
   "capital": 2000,
   "since": "2026-12-09",
-  "equity": 1942.85
+  "equity": 1946.17
  },
  "eval_date": "2027-01-17",
  "perf": {
-  "total": -0.023836470932588005,
-  "day": -8.55257081320282e-05
+  "total": -0.023805254625866468,
+  "day": -5.354988031691654e-05
  },
  "stats": {
   "trades": 22,
@@ -34,8 +34,8 @@
   "avg_win": 19.98,
   "avg_loss": -13.09,
   "today_realized": -13.19,
-  "today_net": -23.88,
-  "today_net_pct": -0.01194,
+  "today_net": -20.56,
+  "today_net_pct": -0.01028,
   "today_fees": 15.0,
   "target_hit": null,
   "days_target_hit": 2,
@@ -49,10 +49,10 @@
    "group": "US",
    "qty": 4.0,
    "avg": 208.2825,
-   "price": 208.14,
-   "value": 832.56,
-   "pl": -0.57,
-   "pl_pct": -0.00068,
+   "price": 208.37,
+   "value": 833.48,
+   "pl": 0.35,
+   "pl_pct": 0.00042,
    "stop": 207.28,
    "target": 210.41,
    "since": "10:20",
@@ -64,10 +64,10 @@
    "group": "IL",
    "qty": 24.0,
    "avg": 40.62,
-   "price": 40.615,
-   "value": 974.76,
-   "pl": -0.12,
-   "pl_pct": -0.00012,
+   "price": 40.715,
+   "value": 977.16,
+   "pl": 2.28,
+   "pl_pct": 0.00234,
    "stop": 40.0,
    "target": 41.85,
    "since": "13:50",
@@ -177,7 +177,7 @@
   },
   {
    "d": "2026-12-22",
-   "eq": 103819.55
+   "eq": 103822.87
   }
  ],
  "trades": [
@@ -1326,174 +1326,20 @@
    "exit_reason": "מעבר למסחר יומי"
   }
  ],
- "candidates": [
-  {
-   "symbol": "MNDY",
-   "name": "monday.com",
-   "group": "IL",
-   "price": 67.98,
-   "chg": 0.028130671506352067,
-   "rs": 0.03352333092812765,
-   "or_high": 66.72,
-   "or_low": 66.5,
-   "vwap": 67.25,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "HTO",
-   "name": "H2O America",
-   "group": "US",
-   "price": 55.19,
-   "chg": 0.016577638607478296,
-   "rs": 0.021970298029253876,
-   "or_high": 54.47,
-   "or_low": 54.22,
-   "vwap": 54.73,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "GXO",
-   "name": "GXO Logistics",
-   "group": "US",
-   "price": 57.05,
-   "chg": 0.01584757834757844,
-   "rs": 0.02124023776935402,
-   "or_high": 56.18,
-   "or_low": 56.03,
-   "vwap": 56.69,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "TKO",
-   "name": "TKO Group",
-   "group": "US",
-   "price": 223.41,
-   "chg": 0.014025054466231035,
-   "rs": 0.019417713888006616,
-   "or_high": 222.7,
-   "or_low": 221.15,
-   "vwap": 222.33,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "GPN",
-   "name": "Global Payments",
-   "group": "US",
-   "price": 89,
-   "chg": 0.013090495162208393,
-   "rs": 0.018483154583983974,
-   "or_high": 88.97,
-   "or_low": 88.36,
-   "vwap": 88.53,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "PINS",
-   "name": "Pinterest",
-   "group": "US",
-   "price": 20.7,
-   "chg": 0.012221950623319433,
-   "rs": 0.017614610045095014,
-   "or_high": 20.51,
-   "or_low": 20.26,
-   "vwap": 20.68,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "UBER",
-   "name": "Uber Technologies",
-   "group": "US",
-   "price": 61.12,
-   "chg": 0.011502813637868314,
-   "rs": 0.016895473059643895,
-   "or_high": 60.93,
-   "or_low": 60.33,
-   "vwap": 60.9,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "BALL",
-   "name": "Ball Corporation",
-   "group": "US",
-   "price": 63.38,
-   "chg": 0.010602678571428603,
-   "rs": 0.015995337993204184,
-   "or_high": 63.2,
-   "or_low": 62.95,
-   "vwap": 63.3,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "MCHP",
-   "name": "Microchip Technology",
-   "group": "US",
-   "price": 65.65,
-   "chg": 0.010466369093427907,
-   "rs": 0.015859028515203488,
-   "or_high": 64.49,
-   "or_low": 62.77,
-   "vwap": 64.57,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "NDAQ",
-   "name": "Nasdaq Inc",
-   "group": "US",
-   "price": 113.41,
-   "chg": 0.010244076251558765,
-   "rs": 0.015636735673334345,
-   "or_high": 113.34,
-   "or_low": 112.54,
-   "vwap": 113.02,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "TXRH",
-   "name": "Texas Roadhouse",
-   "group": "US",
-   "price": 181.18,
-   "chg": 0.008039837534079108,
-   "rs": 0.01343249695585469,
-   "or_high": 179.56,
-   "or_low": 179.45,
-   "vwap": 180.53,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "PLD",
-   "name": "Prologis",
-   "group": "US",
-   "price": 129.72,
-   "chg": 0.007260444168349034,
-   "rs": 0.012653103590124615,
-   "or_high": 129.21,
-   "or_low": 128.62,
-   "vwap": 129.37,
-   "breakout": true,
-   "signal": true
-  }
+ "candidates": [],
+ "actions": [
+  "מכירה CVX – סגירת סוף יום",
+  "מכירה TEVA – סגירת סוף יום"
  ],
- "actions": [],
  "diag": [
   {
    "date": "2026-12-22",
    "entries": 3,
-   "net_pct": -0.01194,
+   "net_pct": -0.01028,
    "target_hit": null,
-   "market_runs": 38,
+   "market_runs": 39,
    "first_run": "09:30",
-   "last_run": "15:30",
+   "last_run": "15:40",
    "runs": 37,
    "last": "15:30",
    "spy_chg": -0.0054,
@@ -1691,13 +1537,13 @@
   "max_price": 250
  },
  "last_run": {
-  "at": "2026-12-22T15:30-05:00",
+  "at": "2026-12-22T15:40-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-22 15:30 NY | equity $103,819.55 cash $102,012.23 | open positions 2 | market OPEN",
-   "Today after fees: $-23.88 (-1.19%) | fees $15.00",
-   "Too close to the close for new entries.",
-   "Funnel: liquid 168, with_data 119, breakout 29, above_vwap 26, stronger 18, not_chasing 18, signals 16"
+   "2026-12-22 15:40 NY | equity $103,822.87 cash $102,012.23 | open positions 2 | market OPEN",
+   "Today after fees: $-20.56 (-1.03%) | fees $15.00",
+   "CLOSE CVX | סגירת סוף יום",
+   "CLOSE TEVA | סגירת סוף יום"
   ]
  }
 }
