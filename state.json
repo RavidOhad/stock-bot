@@ -1131,6 +1131,22 @@
    "why": "פריצה מעל טווח הפתיחה $149.06, חזקה מה-S&P ב-6.5%",
    "exit_reason": "סגירת סוף יום",
    "pl_net": -8.23
+  },
+  {
+   "date": "2026-12-22",
+   "in": "10:20",
+   "symbol": "FOXA",
+   "name": "Fox Corporation",
+   "qty": 13.0,
+   "entry": 73.28,
+   "exit": 72.65,
+   "pl": -13.19,
+   "pl_gross": -8.19,
+   "fees": 5.0,
+   "pl_pct": -0.0086,
+   "why": "פריצה מעל טווח הפתיחה $73.08, חזקה מה-S&P ב-2.5%",
+   "exit_reason": "סטופ-לוס",
+   "pl_net": -13.19
   }
  ],
  "history": [
@@ -1236,17 +1252,18 @@
   },
   {
    "d": "2026-12-22",
-   "eq": 103821.77
+   "eq": 103819.61
   }
  ],
  "last_run": {
-  "at": "2026-12-22T11:50-05:00",
+  "at": "2026-12-22T12:00-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-22 11:50 NY | equity $103,821.77 cash $102,042.66 | open positions 2 | market OPEN",
-   "Today after fees: $-16.66 (-0.83%) | fees $10.00",
-   "Market filter (soft): SPY -0.66% today – no new long entries.",
-   "Funnel: liquid 168, with_data 118, breakout 29, above_vwap 25, stronger 20, not_chasing 19, signals 18"
+   "2026-12-22 12:00 NY | equity $103,819.71 cash $102,987.11 | open positions 1 | market OPEN",
+   "CLOSED FOXA 13 @ 72.65 (in 73.28) P/L -13.19 | סטופ-לוס",
+   "Today after fees: $-18.72 (-0.94%) | fees $10.00",
+   "Market filter (soft): SPY -0.69% today – no new long entries.",
+   "Funnel: liquid 168, with_data 118, breakout 26, above_vwap 22, stronger 20, not_chasing 19, signals 19"
   ]
  },
  "swing_trades": [
@@ -1352,15 +1369,6 @@
  ],
  "archived_swing": true,
  "open": {
-  "FOXA": {
-   "date": "2026-12-22",
-   "time": "10:20",
-   "entry": 73.22,
-   "qty": 13,
-   "stop": 72.68,
-   "target": 74.28,
-   "why": "פריצה מעל טווח הפתיחה $73.08, חזקה מה-S&P ב-2.5%"
-  },
   "CVX": {
    "date": "2026-12-22",
    "time": "10:20",
@@ -2597,25 +2605,26 @@
     "11:20",
     "11:30",
     "11:40",
-    "11:50"
+    "11:50",
+    "12:00"
    ],
-   "net": -16.66,
-   "net_pct": -0.00833,
+   "net": -18.72,
+   "net_pct": -0.00936,
    "fees": 10.0,
    "diag": {
-    "runs": 14,
-    "last": "11:50",
-    "spy_chg": -0.0066,
-    "spy_vs_vwap": -0.0006,
+    "runs": 15,
+    "last": "12:00",
+    "spy_chg": -0.0069,
+    "spy_vs_vwap": -0.001,
     "max_signals": 24,
     "funnel": {
      "liquid": 168,
      "with_data": 118,
-     "breakout": 29,
-     "above_vwap": 25,
+     "breakout": 26,
+     "above_vwap": 22,
      "stronger": 20,
      "not_chasing": 19,
-     "signals": 18
+     "signals": 19
     },
     "block": "השוק חלש היום (S&P -0.7%) – לא נכנסים",
     "first_signal": "10:10"
