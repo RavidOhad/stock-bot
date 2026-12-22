@@ -1236,17 +1236,17 @@
   },
   {
    "d": "2026-12-22",
-   "eq": 103824.1
+   "eq": 103821.77
   }
  ],
  "last_run": {
-  "at": "2026-12-22T11:40-05:00",
+  "at": "2026-12-22T11:50-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-22 11:40 NY | equity $103,824.10 cash $102,042.66 | open positions 2 | market OPEN",
-   "Today after fees: $-14.33 (-0.72%) | fees $10.00",
+   "2026-12-22 11:50 NY | equity $103,821.77 cash $102,042.66 | open positions 2 | market OPEN",
+   "Today after fees: $-16.66 (-0.83%) | fees $10.00",
    "Market filter (soft): SPY -0.66% today – no new long entries.",
-   "Funnel: liquid 168, with_data 118, breakout 26, above_vwap 21, stronger 18, not_chasing 17, signals 16"
+   "Funnel: liquid 168, with_data 118, breakout 29, above_vwap 25, stronger 20, not_chasing 19, signals 18"
   ]
  },
  "swing_trades": [
@@ -2596,25 +2596,26 @@
     "11:10",
     "11:20",
     "11:30",
-    "11:40"
+    "11:40",
+    "11:50"
    ],
-   "net": -14.33,
-   "net_pct": -0.00717,
+   "net": -16.66,
+   "net_pct": -0.00833,
    "fees": 10.0,
    "diag": {
-    "runs": 13,
-    "last": "11:40",
+    "runs": 14,
+    "last": "11:50",
     "spy_chg": -0.0066,
-    "spy_vs_vwap": -0.0007,
+    "spy_vs_vwap": -0.0006,
     "max_signals": 24,
     "funnel": {
      "liquid": 168,
      "with_data": 118,
-     "breakout": 26,
-     "above_vwap": 21,
-     "stronger": 18,
-     "not_chasing": 17,
-     "signals": 16
+     "breakout": 29,
+     "above_vwap": 25,
+     "stronger": 20,
+     "not_chasing": 19,
+     "signals": 18
     },
     "block": "השוק חלש היום (S&P -0.7%) – לא נכנסים",
     "first_signal": "10:10"
