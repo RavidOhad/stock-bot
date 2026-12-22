@@ -1288,14 +1288,11 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-22T15:50-05:00",
+  "at": "2026-12-22T18:58-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-22 15:50 NY | equity $103,822.65 cash $103,822.65 | open positions 0 | market OPEN",
-   "CLOSED CVX 4 @ 208.34 (in 208.28) P/L -4.75 | סגירת סוף יום",
-   "CLOSED TEVA 24 @ 40.71 (in 40.62) P/L -2.84 | סגירת סוף יום",
-   "Today after fees: $-20.78 (-1.04%) | fees $15.00",
-   "End of day – already flat."
+   "2026-12-22 18:58 NY | equity $103,822.65 cash $103,822.65 | open positions 0 | market closed",
+   "Market closed – snapshot only."
   ]
  },
  "swing_trades": [
