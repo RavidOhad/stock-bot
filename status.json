@@ -1,7 +1,7 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-23T09:30-05:00",
+ "generated_at": "2026-12-23T09:40-05:00",
  "mode": "paper",
  "paused": false,
  "market_open": true,
@@ -1305,7 +1305,164 @@
    "exit_reason": "מעבר למסחר יומי"
   }
  ],
- "candidates": [],
+ "candidates": [
+  {
+   "symbol": "NBIX",
+   "name": "Neurocrine Biosciences",
+   "group": "US",
+   "price": 163.74,
+   "chg": 0.011802508805536682,
+   "rs": 0.011514292725824271,
+   "or_high": 163.74,
+   "or_low": 163.74,
+   "vwap": 163.74,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "BALL",
+   "name": "Ball Corporation",
+   "group": "US",
+   "price": 63.99,
+   "chg": 0.01089961298475628,
+   "rs": 0.010611396905043868,
+   "or_high": 63.99,
+   "or_low": 63.66,
+   "vwap": 63.88,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "INCY",
+   "name": "Incyte",
+   "group": "US",
+   "price": 115.21,
+   "chg": 0.010170977641385415,
+   "rs": 0.009882761561673004,
+   "or_high": 115.21,
+   "or_low": 115,
+   "vwap": 115.05,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "EAT",
+   "name": "Brinker International",
+   "group": "US",
+   "price": 215.37,
+   "chg": 0.009846673231115544,
+   "rs": 0.009558457151403132,
+   "or_high": 215.61,
+   "or_low": 215.16,
+   "vwap": 215.38,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "ALB",
+   "name": "Albemarle",
+   "group": "US",
+   "price": 83.69,
+   "chg": 0.009407791581232727,
+   "rs": 0.009119575501520316,
+   "or_high": 84.19,
+   "or_low": 83.69,
+   "vwap": 83.89,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "LKQ",
+   "name": "LKQ",
+   "group": "US",
+   "price": 18.93,
+   "chg": 0.009061833688699172,
+   "rs": 0.008773617608986761,
+   "or_high": 18.93,
+   "or_low": 18.93,
+   "vwap": 18.93,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "SUPN",
+   "name": "Supernus Pharmaceuticals",
+   "group": "US",
+   "price": 33.72,
+   "chg": 0.00837320574162681,
+   "rs": 0.008084989661914399,
+   "or_high": 33.74,
+   "or_low": 33.71,
+   "vwap": 33.72,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "ALLE",
+   "name": "Allegion",
+   "group": "US",
+   "price": 181.97,
+   "chg": 0.0075858250276854555,
+   "rs": 0.007297608947973044,
+   "or_high": 181.97,
+   "or_low": 181.97,
+   "vwap": 181.97,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "CP",
+   "name": "Canadian Pacific Kansas City",
+   "group": "US",
+   "price": 91.69,
+   "chg": 0.007305685251304483,
+   "rs": 0.007017469171592072,
+   "or_high": 91.71,
+   "or_low": 91.04,
+   "vwap": 91.35,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "VFC",
+   "name": "V.F. Corporation",
+   "group": "US",
+   "price": 17.52,
+   "chg": 0.007183908045977017,
+   "rs": 0.0068956919662646055,
+   "or_high": 17.6,
+   "or_low": 17.51,
+   "vwap": 17.53,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "HTO",
+   "name": "H2O America",
+   "group": "US",
+   "price": 55.54,
+   "chg": 0.007071622846781533,
+   "rs": 0.006783406767069122,
+   "or_high": 55.69,
+   "or_low": 55.54,
+   "vwap": 55.62,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "GPN",
+   "name": "Global Payments",
+   "group": "US",
+   "price": 89.47,
+   "chg": 0.006920999324780519,
+   "rs": 0.006632783245068108,
+   "or_high": 89.47,
+   "or_low": 89.4,
+   "vwap": 89.45,
+   "breakout": false,
+   "signal": false
+  }
+ ],
  "actions": [],
  "diag": [
   {
@@ -1313,10 +1470,24 @@
    "entries": 0,
    "net_pct": 0.0,
    "target_hit": null,
-   "market_runs": 1,
+   "market_runs": 2,
    "first_run": "09:30",
-   "last_run": "09:30",
-   "runs": 0
+   "last_run": "09:40",
+   "runs": 1,
+   "last": "09:40",
+   "spy_chg": 0.0003,
+   "spy_vs_vwap": 0.0007,
+   "max_signals": 0,
+   "funnel": {
+    "liquid": 168,
+    "with_data": 107,
+    "breakout": 0,
+    "above_vwap": 0,
+    "stronger": 0,
+    "not_chasing": 0,
+    "signals": 0
+   },
+   "block": "30 הדקות הראשונות – עדיין לא נכנסים"
   },
   {
    "date": "2026-12-22",
@@ -1498,13 +1669,13 @@
   "max_price": 250
  },
  "last_run": {
-  "at": "2026-12-23T09:30-05:00",
+  "at": "2026-12-23T09:40-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-23 09:30 NY | equity $103,822.58 cash $103,822.58 | open positions 0 | market OPEN",
+   "2026-12-23 09:40 NY | equity $103,822.58 cash $103,822.58 | open positions 0 | market OPEN",
    "Today after fees: $+0.00 (+0.00%) | fees $0.00",
-   "Opening range still forming (0 min since open).",
-   "Daily filter: 168 liquid stocks ≥ $10"
+   "Opening range still forming (10 min since open).",
+   "Funnel: liquid 168, with_data 107, breakout 0, above_vwap 0, stronger 0, not_chasing 0, signals 0"
   ]
  }
 }
