@@ -1,13 +1,13 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-23T15:30-05:00",
+ "generated_at": "2026-12-23T15:40-05:00",
  "mode": "paper",
  "paused": false,
  "market_open": true,
  "next_open": "2026-12-24T09:30:00-05:00",
  "account": {
-  "equity": 103819.19,
+  "equity": 103820.93,
   "cash": 101930.66,
   "last_equity": 103822.58
  },
@@ -18,12 +18,12 @@
  "virtual": {
   "capital": 2000,
   "since": "2026-12-09",
-  "equity": 1932.56
+  "equity": 1934.3
  },
  "eval_date": "2027-01-17",
  "perf": {
-  "total": -0.023839855833316936,
-  "day": -3.265185665779491e-05
+  "total": -0.023823495479794232,
+  "day": -1.5892496603386874e-05
  },
  "stats": {
   "trades": 24,
@@ -34,8 +34,8 @@
   "avg_win": 19.98,
   "avg_loss": -11.99,
   "today_realized": 0,
-  "today_net": -13.61,
-  "today_net_pct": -0.0068,
+  "today_net": -11.66,
+  "today_net_pct": -0.00583,
   "today_fees": 10.0,
   "target_hit": null,
   "days_target_hit": 2,
@@ -49,10 +49,10 @@
    "group": "US",
    "qty": 4.0,
    "avg": 232.38,
-   "price": 230.875,
-   "value": 923.5,
-   "pl": -6.02,
-   "pl_pct": -0.00648,
+   "price": 231.01,
+   "value": 924.04,
+   "pl": -5.48,
+   "pl_pct": -0.0059,
    "stop": 227.91,
    "target": 240.09,
    "since": "10:10",
@@ -64,10 +64,10 @@
    "group": "US",
    "qty": 15.0,
    "avg": 64.16,
-   "price": 64.335,
-   "value": 965.025,
-   "pl": 2.625,
-   "pl_pct": 0.00273,
+   "price": 64.415,
+   "value": 966.225,
+   "pl": 3.825,
+   "pl_pct": 0.00397,
    "stop": 63.78,
    "target": 64.99,
    "since": "10:10",
@@ -181,7 +181,7 @@
   },
   {
    "d": "2026-12-23",
-   "eq": 103819.19
+   "eq": 103820.93
   }
  ],
  "trades": [
@@ -1336,174 +1336,20 @@
    "exit_reason": "מעבר למסחר יומי"
   }
  ],
- "candidates": [
-  {
-   "symbol": "SN",
-   "name": "SharkNinja",
-   "group": "US",
-   "price": 243.02,
-   "chg": 0.031800619878571856,
-   "rs": 0.025624561027593362,
-   "or_high": 238.33,
-   "or_low": 232.82,
-   "vwap": 239.79,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "CNM",
-   "name": "Core & Main",
-   "group": "US",
-   "price": 38.19,
-   "chg": 0.022629887520085656,
-   "rs": 0.016453828669107162,
-   "or_high": 37.7,
-   "or_low": 37.48,
-   "vwap": 37.83,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "NBIX",
-   "name": "Neurocrine Biosciences",
-   "group": "US",
-   "price": 165.42,
-   "chg": 0.022183773095223236,
-   "rs": 0.016007714244244742,
-   "or_high": 163.74,
-   "or_low": 162.51,
-   "vwap": 164.35,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "NVT",
-   "name": "nVent Electric",
-   "group": "US",
-   "price": 120.71,
-   "chg": 0.018563834275588498,
-   "rs": 0.012387775424610004,
-   "or_high": 118.79,
-   "or_low": 117.47,
-   "vwap": 119.49,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "CP",
-   "name": "Canadian Pacific Kansas City",
-   "group": "US",
-   "price": 92.62,
-   "chg": 0.017522658610271913,
-   "rs": 0.011346599759293419,
-   "or_high": 92.02,
-   "or_low": 91.04,
-   "vwap": 92.0,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "SHOP",
-   "name": "Shopify",
-   "group": "US",
-   "price": 178.95,
-   "chg": 0.016819137450991395,
-   "rs": 0.0106430786000129,
-   "or_high": 176.01,
-   "or_low": 173.38,
-   "vwap": 176.81,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "HWM",
-   "name": "Howmet Aerospace",
-   "group": "US",
-   "price": 247.92,
-   "chg": 0.016565524028210543,
-   "rs": 0.010389465177232049,
-   "or_high": 246.14,
-   "or_low": 244.93,
-   "vwap": 247.0,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "RSI",
-   "name": "Rush Street Interactive",
-   "group": "US",
-   "price": 13.17,
-   "chg": 0.01581180100269952,
-   "rs": 0.009635742151721027,
-   "or_high": 13.1,
-   "or_low": 12.82,
-   "vwap": 12.97,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "VFC",
-   "name": "V.F. Corporation",
-   "group": "US",
-   "price": 17.67,
-   "chg": 0.015517241379310542,
-   "rs": 0.009341182528332048,
-   "or_high": 17.64,
-   "or_low": 17.51,
-   "vwap": 17.55,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "DLR",
-   "name": "Digital Realty",
-   "group": "US",
-   "price": 173.63,
-   "chg": 0.014964634360203455,
-   "rs": 0.00878857550922496,
-   "or_high": 172.34,
-   "or_low": 171.26,
-   "vwap": 172.9,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "BWA",
-   "name": "BorgWarner",
-   "group": "US",
-   "price": 49.88,
-   "chg": 0.014955743208871608,
-   "rs": 0.008779684357893114,
-   "or_high": 49.53,
-   "or_low": 49.16,
-   "vwap": 49.55,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "AU",
-   "name": "AngloGold Ashanti",
-   "group": "US",
-   "price": 75.62,
-   "chg": 0.01448886503890523,
-   "rs": 0.008312806187926736,
-   "or_high": 75.14,
-   "or_low": 74.74,
-   "vwap": 74.87,
-   "breakout": true,
-   "signal": true
-  }
+ "candidates": [],
+ "actions": [
+  "מכירה ANET – סגירת סוף יום",
+  "מכירה NFLX – סגירת סוף יום"
  ],
- "actions": [],
  "diag": [
   {
    "date": "2026-12-23",
    "entries": 2,
-   "net_pct": -0.0068,
+   "net_pct": -0.00583,
    "target_hit": null,
-   "market_runs": 38,
+   "market_runs": 39,
    "first_run": "09:30",
-   "last_run": "15:30",
+   "last_run": "15:40",
    "runs": 37,
    "last": "15:30",
    "spy_chg": 0.0062,
@@ -1701,13 +1547,13 @@
   "max_price": 250
  },
  "last_run": {
-  "at": "2026-12-23T15:30-05:00",
+  "at": "2026-12-23T15:40-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-23 15:30 NY | equity $103,819.07 cash $101,930.66 | open positions 2 | market OPEN",
-   "Today after fees: $-13.61 (-0.68%) | fees $10.00",
-   "Too close to the close for new entries.",
-   "Funnel: liquid 168, with_data 120, breakout 51, above_vwap 49, stronger 36, not_chasing 30, signals 30"
+   "2026-12-23 15:40 NY | equity $103,820.93 cash $101,930.66 | open positions 2 | market OPEN",
+   "Today after fees: $-11.66 (-0.58%) | fees $10.00",
+   "CLOSE ANET | סגירת סוף יום",
+   "CLOSE NFLX | סגירת סוף יום"
   ]
  }
 }
