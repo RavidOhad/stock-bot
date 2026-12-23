@@ -1,10 +1,10 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-23T15:50-05:00",
+ "generated_at": "2026-12-23T18:47-05:00",
  "mode": "paper",
  "paused": false,
- "market_open": true,
+ "market_open": false,
  "next_open": "2026-12-24T09:30:00-05:00",
  "account": {
   "equity": 103820.21,
@@ -1312,10 +1312,7 @@
   }
  ],
  "candidates": [],
- "actions": [
-  "הפסד ANET: $-11 (סגירת סוף יום)",
-  "הפסד NFLX: $-1 (סגירת סוף יום)"
- ],
+ "actions": [],
  "diag": [
   {
    "date": "2026-12-23",
@@ -1522,14 +1519,11 @@
   "max_price": 250
  },
  "last_run": {
-  "at": "2026-12-23T15:50-05:00",
+  "at": "2026-12-23T18:47-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-23 15:50 NY | equity $103,820.21 cash $103,820.21 | open positions 0 | market OPEN",
-   "CLOSED ANET 4 @ 230.85 (in 232.38) P/L -11.12 | סגירת סוף יום",
-   "CLOSED NFLX 15 @ 64.41 (in 64.16) P/L -1.25 | סגירת סוף יום",
-   "Today after fees: $-12.37 (-0.62%) | fees $10.00",
-   "End of day – already flat."
+   "2026-12-23 18:47 NY | equity $103,820.21 cash $103,820.21 | open positions 0 | market closed",
+   "Market closed – snapshot only."
   ]
  }
 }
