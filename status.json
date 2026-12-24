@@ -1,7 +1,7 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-24T09:30-05:00",
+ "generated_at": "2026-12-24T09:40-05:00",
  "mode": "paper",
  "paused": false,
  "market_open": true,
@@ -1315,7 +1315,164 @@
    "exit_reason": "מעבר למסחר יומי"
   }
  ],
- "candidates": [],
+ "candidates": [
+  {
+   "symbol": "ETOR",
+   "name": "eToro",
+   "group": "IL",
+   "price": 18.46,
+   "chg": 0.03591470258136931,
+   "rs": 0.030822664677001566,
+   "or_high": 18.51,
+   "or_low": 18.23,
+   "vwap": 18.38,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "KVYO",
+   "name": "Klaviyo",
+   "group": "US",
+   "price": 19.3,
+   "chg": 0.031533939070016004,
+   "rs": 0.026441901165648263,
+   "or_high": 19.36,
+   "or_low": 18.95,
+   "vwap": 19.18,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "SHOP",
+   "name": "Shopify",
+   "group": "US",
+   "price": 182.88,
+   "chg": 0.024824880919025016,
+   "rs": 0.019732843014657275,
+   "or_high": 182.88,
+   "or_low": 178.75,
+   "vwap": 181.23,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "ORA",
+   "name": "Ormat Technologies",
+   "group": "IL",
+   "price": 90.29,
+   "chg": 0.022073805750509434,
+   "rs": 0.016981767846141693,
+   "or_high": 90.29,
+   "or_low": 90.08,
+   "vwap": 90.22,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "WIX",
+   "name": "Wix.com",
+   "group": "IL",
+   "price": 57.64,
+   "chg": 0.021261516654854873,
+   "rs": 0.016169478750487132,
+   "or_high": 57.64,
+   "or_low": 57.63,
+   "vwap": 57.64,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "PGY",
+   "name": "Pagaya Technologies",
+   "group": "IL",
+   "price": 14.96,
+   "chg": 0.021167634004779723,
+   "rs": 0.016075596100411982,
+   "or_high": 14.96,
+   "or_low": 14.64,
+   "vwap": 14.82,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "EAT",
+   "name": "Brinker International",
+   "group": "US",
+   "price": 219.84,
+   "chg": 0.01997355417913571,
+   "rs": 0.01488151627476797,
+   "or_high": 219.84,
+   "or_low": 215.62,
+   "vwap": 218.59,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "ORCL",
+   "name": "Oracle",
+   "group": "US",
+   "price": 120.11,
+   "chg": 0.01934991088856819,
+   "rs": 0.014257872984200448,
+   "or_high": 120.44,
+   "or_low": 118.97,
+   "vwap": 119.82,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "W",
+   "name": "Wayfair",
+   "group": "US",
+   "price": 99.3,
+   "chg": 0.01908866995073888,
+   "rs": 0.013996632046371138,
+   "or_high": 99.3,
+   "or_low": 98.39,
+   "vwap": 99.0,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "ARHS",
+   "name": "Arhaus",
+   "group": "US",
+   "price": 10.68,
+   "chg": 0.01908396946564883,
+   "rs": 0.01399193156128109,
+   "or_high": 10.68,
+   "or_low": 10.68,
+   "vwap": 10.68,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "RSI",
+   "name": "Rush Street Interactive",
+   "group": "US",
+   "price": 13.13,
+   "chg": 0.018619084561675825,
+   "rs": 0.013527046657308084,
+   "or_high": 13.13,
+   "or_low": 12.97,
+   "vwap": 13.07,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "CRM",
+   "name": "Salesforce",
+   "group": "US",
+   "price": 156.5,
+   "chg": 0.01758834812575194,
+   "rs": 0.0124963102213842,
+   "or_high": 156.69,
+   "or_low": 154.79,
+   "vwap": 155.77,
+   "breakout": false,
+   "signal": false
+  }
+ ],
  "actions": [],
  "diag": [
   {
@@ -1323,10 +1480,24 @@
    "entries": 0,
    "net_pct": 0.0,
    "target_hit": null,
-   "market_runs": 1,
+   "market_runs": 2,
    "first_run": "09:30",
-   "last_run": "09:30",
-   "runs": 0
+   "last_run": "09:40",
+   "runs": 1,
+   "last": "09:40",
+   "spy_chg": 0.0051,
+   "spy_vs_vwap": 0.0012,
+   "max_signals": 0,
+   "funnel": {
+    "liquid": 168,
+    "with_data": 109,
+    "breakout": 0,
+    "above_vwap": 0,
+    "stronger": 0,
+    "not_chasing": 0,
+    "signals": 0
+   },
+   "block": "30 הדקות הראשונות – עדיין לא נכנסים"
   },
   {
    "date": "2026-12-23",
@@ -1508,13 +1679,13 @@
   "max_price": 250
  },
  "last_run": {
-  "at": "2026-12-24T09:30-05:00",
+  "at": "2026-12-24T09:40-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-24 09:30 NY | equity $103,820.16 cash $103,820.16 | open positions 0 | market OPEN",
+   "2026-12-24 09:40 NY | equity $103,820.16 cash $103,820.16 | open positions 0 | market OPEN",
    "Today after fees: $+0.00 (+0.00%) | fees $0.00",
-   "Opening range still forming (1 min since open).",
-   "Daily filter: 168 liquid stocks ≥ $10"
+   "Opening range still forming (10 min since open).",
+   "Funnel: liquid 168, with_data 109, breakout 0, above_vwap 0, stronger 0, not_chasing 0, signals 0"
   ]
  }
 }
