@@ -1,14 +1,14 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-24T12:40-05:00",
+ "generated_at": "2026-12-24T12:50-05:00",
  "mode": "paper",
  "paused": false,
  "market_open": true,
  "next_open": "2026-12-28T09:30:00-05:00",
  "account": {
-  "equity": 103808.63,
-  "cash": 101884.3,
+  "equity": 103808.21,
+  "cash": 103808.21,
   "last_equity": 103820.16
  },
  "start": {
@@ -18,62 +18,31 @@
  "virtual": {
   "capital": 2000,
   "since": "2026-12-09",
-  "equity": 1907.05
+  "equity": 1896.63
  },
  "eval_date": "2027-01-17",
  "perf": {
-  "total": -0.02393914625469662,
-  "day": -0.00011105742853800837
+  "total": -0.023943095305546946,
+  "day": -0.00011510288560523385
  },
  "stats": {
-  "trades": 27,
-  "wins": 7,
-  "win_rate": 0.25925925925925924,
-  "realized": -92.67,
-  "fees_total": 135.0,
-  "avg_win": 19.98,
-  "avg_loss": -11.62,
-  "today_realized": -16.25,
-  "today_net": -26.53,
-  "today_net_pct": -0.01327,
+  "trades": 29,
+  "wins": 8,
+  "win_rate": 0.27586206896551724,
+  "realized": -103.37,
+  "fees_total": 145.0,
+  "avg_win": 17.7,
+  "avg_loss": -11.67,
+  "today_realized": -26.95,
+  "today_net": -26.95,
+  "today_net_pct": -0.01347,
   "today_fees": 15.0,
   "target_hit": null,
   "days_target_hit": 2,
-  "today_trades": 1,
+  "today_trades": 3,
   "today_entries": 3
  },
- "positions": [
-  {
-   "symbol": "TRMB",
-   "name": "Trimble",
-   "group": "US",
-   "qty": 17.0,
-   "avg": 57.83,
-   "price": 58.24,
-   "value": 990.08,
-   "pl": 6.97,
-   "pl_pct": 0.00709,
-   "stop": 57.15,
-   "target": 59.16,
-   "since": "10:30",
-   "why": "פריצה מעל טווח הפתיחה $57.30, חזקה מה-S&P ב-1.8%"
-  },
-  {
-   "symbol": "ZETA",
-   "name": "Zeta Global",
-   "group": "US",
-   "qty": 25.0,
-   "avg": 37.66,
-   "price": 37.37,
-   "value": 934.25,
-   "pl": -7.25,
-   "pl_pct": -0.0077,
-   "stop": 37.09,
-   "target": 38.99,
-   "since": "10:10",
-   "why": "פריצה מעל טווח הפתיחה $37.41, חזקה מה-S&P ב-1.9%"
-  }
- ],
+ "positions": [],
  "history": [
   {
    "d": "2026-11-18",
@@ -185,10 +154,42 @@
   },
   {
    "d": "2026-12-24",
-   "eq": 103808.63
+   "eq": 103808.21
   }
  ],
  "trades": [
+  {
+   "date": "2026-12-24",
+   "in": "10:30",
+   "symbol": "TRMB",
+   "name": "Trimble",
+   "qty": 17.0,
+   "entry": 57.83,
+   "exit": 58.23,
+   "pl": 1.8,
+   "pl_gross": 6.8,
+   "fees": 5.0,
+   "pl_pct": 0.0069,
+   "why": "פריצה מעל טווח הפתיחה $57.30, חזקה מה-S&P ב-1.8%",
+   "exit_reason": "סגירת סוף יום",
+   "pl_net": 1.8
+  },
+  {
+   "date": "2026-12-24",
+   "in": "10:10",
+   "symbol": "ZETA",
+   "name": "Zeta Global",
+   "qty": 25.0,
+   "entry": 37.66,
+   "exit": 37.36,
+   "pl": -12.5,
+   "pl_gross": -7.5,
+   "fees": 5.0,
+   "pl_pct": -0.008,
+   "why": "פריצה מעל טווח הפתיחה $37.41, חזקה מה-S&P ב-1.9%",
+   "exit_reason": "סגירת סוף יום",
+   "pl_net": -12.5
+  },
   {
    "date": "2026-12-24",
    "in": "10:10",
@@ -1321,48 +1322,22 @@
    "pl_pct": -0.0356,
    "why": "פוזיציה קודמת",
    "exit_reason": "מעבר למסחר יומי"
-  },
-  {
-   "date": "2026-11-18",
-   "in": "",
-   "symbol": "GS",
-   "name": "Goldman Sachs",
-   "qty": 2.0,
-   "entry": 451.5,
-   "exit": 876.26,
-   "pl": 849.52,
-   "pl_pct": 0.9408,
-   "why": "פוזיציה קודמת",
-   "exit_reason": "מעבר למסחר יומי"
-  },
-  {
-   "date": "2026-11-18",
-   "in": "",
-   "symbol": "DIS",
-   "name": "DIS",
-   "qty": 9.0,
-   "entry": 102.42,
-   "exit": 119.31,
-   "pl": 152.01,
-   "pl_pct": 0.1649,
-   "why": "פוזיציה קודמת",
-   "exit_reason": "מעבר למסחר יומי"
   }
  ],
  "candidates": [],
  "actions": [
-  "מכירה TRMB – סגירת סוף יום",
-  "מכירה ZETA – סגירת סוף יום"
+  "הפסד ZETA: $-12 (סגירת סוף יום)",
+  "רווח TRMB: $2 (סגירת סוף יום)"
  ],
  "diag": [
   {
    "date": "2026-12-24",
    "entries": 3,
-   "net_pct": -0.01327,
+   "net_pct": -0.01347,
    "target_hit": null,
-   "market_runs": 20,
+   "market_runs": 21,
    "first_run": "09:30",
-   "last_run": "12:40",
+   "last_run": "12:50",
    "runs": 18,
    "last": "12:30",
    "spy_chg": 0.0078,
@@ -1560,13 +1535,14 @@
   "max_price": 250
  },
  "last_run": {
-  "at": "2026-12-24T12:40-05:00",
+  "at": "2026-12-24T12:50-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-24 12:40 NY | equity $103,808.63 cash $101,884.30 | open positions 2 | market OPEN",
-   "Today after fees: $-26.53 (-1.33%) | fees $15.00",
-   "CLOSE TRMB | סגירת סוף יום",
-   "CLOSE ZETA | סגירת סוף יום"
+   "2026-12-24 12:50 NY | equity $103,808.21 cash $103,808.21 | open positions 0 | market OPEN",
+   "CLOSED ZETA 25 @ 37.36 (in 37.66) P/L -12.50 | סגירת סוף יום",
+   "CLOSED TRMB 17 @ 58.23 (in 57.83) P/L +1.80 | סגירת סוף יום",
+   "Today after fees: $-26.95 (-1.35%) | fees $15.00",
+   "End of day – already flat."
   ]
  }
 }
