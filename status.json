@@ -1,15 +1,15 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-23T18:47-05:00",
+ "generated_at": "2026-12-24T08:00-05:00",
  "mode": "paper",
  "paused": false,
  "market_open": false,
  "next_open": "2026-12-24T09:30:00-05:00",
  "account": {
-  "equity": 103820.21,
-  "cash": 103820.21,
-  "last_equity": 103822.58
+  "equity": 103820.16,
+  "cash": 103820.16,
+  "last_equity": 103820.16
  },
  "start": {
   "date": "2026-11-18",
@@ -22,8 +22,8 @@
  },
  "eval_date": "2027-01-17",
  "perf": {
-  "total": -0.02383026528125176,
-  "day": -2.2827404212000246e-05
+  "total": -0.023830735406353054,
+  "day": 0.0
  },
  "stats": {
   "trades": 26,
@@ -33,14 +33,14 @@
   "fees_total": 130.0,
   "avg_win": 19.98,
   "avg_loss": -11.38,
-  "today_realized": -12.37,
-  "today_net": -12.37,
-  "today_net_pct": -0.00618,
-  "today_fees": 10.0,
+  "today_realized": 0,
+  "today_net": null,
+  "today_net_pct": null,
+  "today_fees": null,
   "target_hit": null,
   "days_target_hit": 2,
-  "today_trades": 2,
-  "today_entries": 2
+  "today_trades": 0,
+  "today_entries": 0
  },
  "positions": [],
  "history": [
@@ -151,6 +151,10 @@
   {
    "d": "2026-12-23",
    "eq": 103820.21
+  },
+  {
+   "d": "2026-12-24",
+   "eq": 103820.16
   }
  ],
  "trades": [
@@ -1315,6 +1319,16 @@
  "actions": [],
  "diag": [
   {
+   "date": "2026-12-24",
+   "entries": 0,
+   "net_pct": null,
+   "target_hit": null,
+   "market_runs": 0,
+   "first_run": "",
+   "last_run": "",
+   "runs": 0
+  },
+  {
    "date": "2026-12-23",
    "entries": 2,
    "net_pct": -0.00618,
@@ -1463,31 +1477,6 @@
    },
    "block": "שעה וחצי אחרונה – בלי כניסות חדשות",
    "first_signal": "10:10"
-  },
-  {
-   "date": "2026-12-15",
-   "entries": 4,
-   "net_pct": -0.00814,
-   "target_hit": null,
-   "market_runs": 39,
-   "first_run": "09:30",
-   "last_run": "15:50",
-   "runs": 36,
-   "last": "15:30",
-   "spy_chg": -0.0074,
-   "spy_vs_vwap": -0.0042,
-   "max_signals": 21,
-   "funnel": {
-    "liquid": 167,
-    "with_data": 121,
-    "breakout": 15,
-    "above_vwap": 14,
-    "stronger": 14,
-    "not_chasing": 9,
-    "signals": 9
-   },
-   "block": "שעה וחצי אחרונה – בלי כניסות חדשות",
-   "first_signal": "10:10"
   }
  ],
  "rules": {
@@ -1519,10 +1508,10 @@
   "max_price": 250
  },
  "last_run": {
-  "at": "2026-12-23T18:47-05:00",
+  "at": "2026-12-24T08:00-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-23 18:47 NY | equity $103,820.21 cash $103,820.21 | open positions 0 | market closed",
+   "2026-12-24 08:00 NY | equity $103,820.16 cash $103,820.16 | open positions 0 | market closed",
    "Market closed – snapshot only."
   ]
  }

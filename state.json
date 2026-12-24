@@ -1321,13 +1321,17 @@
   {
    "d": "2026-12-23",
    "eq": 103820.21
+  },
+  {
+   "d": "2026-12-24",
+   "eq": 103820.16
   }
  ],
  "last_run": {
-  "at": "2026-12-23T18:47-05:00",
+  "at": "2026-12-24T08:00-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-23 18:47 NY | equity $103,820.21 cash $103,820.21 | open positions 0 | market closed",
+   "2026-12-24 08:00 NY | equity $103,820.16 cash $103,820.16 | open positions 0 | market closed",
    "Market closed – snapshot only."
   ]
  },
@@ -2780,6 +2784,11 @@
     "block": "שעה וחצי אחרונה – בלי כניסות חדשות",
     "first_signal": "10:10"
    }
+  },
+  "2026-12-24": {
+   "start_equity": 103820.16,
+   "entries": 0,
+   "symbols": []
   }
  },
  "daytrade_since": "2026-11-18",
