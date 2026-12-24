@@ -1,14 +1,14 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-24T10:10-05:00",
+ "generated_at": "2026-12-24T10:20-05:00",
  "mode": "paper",
  "paused": false,
  "market_open": true,
  "next_open": "2026-12-28T09:30:00-05:00",
  "account": {
-  "equity": 103820.16,
-  "cash": 103820.16,
+  "equity": 103807.66,
+  "cash": 101884.91,
   "last_equity": 103820.16
  },
  "start": {
@@ -18,12 +18,12 @@
  "virtual": {
   "capital": 2000,
   "since": "2026-12-09",
-  "equity": 1923.58
+  "equity": 1911.08
  },
  "eval_date": "2027-01-17",
  "perf": {
-  "total": -0.023830735406353054,
-  "day": 0.0
+  "total": -0.0239482666816605,
+  "day": -0.00012040050795525392
  },
  "stats": {
   "trades": 26,
@@ -34,15 +34,46 @@
   "avg_win": 19.98,
   "avg_loss": -11.38,
   "today_realized": 0,
-  "today_net": 0.0,
-  "today_net_pct": 0.0,
-  "today_fees": 0.0,
+  "today_net": -22.5,
+  "today_net_pct": -0.01125,
+  "today_fees": 10.0,
   "target_hit": null,
   "days_target_hit": 2,
   "today_trades": 0,
   "today_entries": 2
  },
- "positions": [],
+ "positions": [
+  {
+   "symbol": "RSI",
+   "name": "Rush Street Interactive",
+   "group": "US",
+   "qty": 75.0,
+   "avg": 13.25,
+   "price": 13.13,
+   "value": 984.75,
+   "pl": -9.0,
+   "pl_pct": -0.00906,
+   "stop": 13.11,
+   "target": 13.54,
+   "since": "10:10",
+   "why": "פריצה מעל טווח הפתיחה $13.24, חזקה מה-S&P ב-2.1%"
+  },
+  {
+   "symbol": "ZETA",
+   "name": "Zeta Global",
+   "group": "US",
+   "qty": 25.0,
+   "avg": 37.66,
+   "price": 37.52,
+   "value": 938.0,
+   "pl": -3.5,
+   "pl_pct": -0.00372,
+   "stop": 37.09,
+   "target": 38.99,
+   "since": "10:10",
+   "why": "פריצה מעל טווח הפתיחה $37.41, חזקה מה-S&P ב-1.9%"
+  }
+ ],
  "history": [
   {
    "d": "2026-11-18",
@@ -154,7 +185,7 @@
   },
   {
    "d": "2026-12-24",
-   "eq": 103820.16
+   "eq": 103807.66
   }
  ],
  "trades": [
@@ -1317,41 +1348,41 @@
  ],
  "candidates": [
   {
-   "symbol": "RSI",
-   "name": "Rush Street Interactive",
-   "group": "US",
-   "price": 13.25,
-   "chg": 0.027928626842513626,
-   "rs": 0.02123001013409409,
-   "or_high": 13.24,
-   "or_low": 12.97,
-   "vwap": 13.22,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "ZETA",
-   "name": "Zeta Global",
-   "group": "US",
-   "price": 37.73,
-   "chg": 0.02569331158238164,
-   "rs": 0.018994694873962104,
-   "or_high": 37.41,
-   "or_low": 36.77,
-   "vwap": 37.25,
-   "breakout": true,
-   "signal": true
-  },
-  {
    "symbol": "TRMB",
    "name": "Trimble",
    "group": "US",
-   "price": 57.43,
-   "chg": 0.01790145338532434,
-   "rs": 0.011202836676904804,
+   "price": 57.79,
+   "chg": 0.024282169443459622,
+   "rs": 0.01737932661588104,
    "or_high": 57.3,
    "or_low": 57,
-   "vwap": 57.19,
+   "vwap": 57.27,
+   "breakout": true,
+   "signal": true
+  },
+  {
+   "symbol": "IONS",
+   "name": "Ionis Pharmaceuticals",
+   "group": "US",
+   "price": 27.14,
+   "chg": 0.022410546139359555,
+   "rs": 0.015507703311780974,
+   "or_high": 27.03,
+   "or_low": 26.44,
+   "vwap": 26.89,
+   "breakout": true,
+   "signal": true
+  },
+  {
+   "symbol": "EAT",
+   "name": "Brinker International",
+   "group": "US",
+   "price": 220.27,
+   "chg": 0.021968589788201598,
+   "rs": 0.015065746960623017,
+   "or_high": 219.84,
+   "or_low": 215.62,
+   "vwap": 217.98,
    "breakout": true,
    "signal": true
   },
@@ -1361,7 +1392,7 @@
    "group": "US",
    "price": 248.88,
    "chg": 0.017664376840039298,
-   "rs": 0.010965760131619762,
+   "rs": 0.010761534012460716,
    "or_high": 248.29,
    "or_low": 245.37,
    "vwap": 247.39,
@@ -1369,67 +1400,15 @@
    "signal": true
   },
   {
-   "symbol": "LQDA",
-   "name": "Liquidia",
-   "group": "US",
-   "price": 65.9,
-   "chg": 0.01626956588788664,
-   "rs": 0.009570949179467103,
-   "or_high": 65.53,
-   "or_low": 65.53,
-   "vwap": 65.78,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "ONON",
-   "name": "On Holding",
-   "group": "US",
-   "price": 28.61,
-   "chg": 0.01579975146458379,
-   "rs": 0.009101134756164253,
-   "or_high": 28.59,
-   "or_low": 28.2,
-   "vwap": 28.47,
-   "breakout": true,
-   "signal": true
-  },
-  {
    "symbol": "TMUS",
    "name": "T-Mobile US",
    "group": "US",
-   "price": 171.97,
-   "chg": 0.014751873487933054,
-   "rs": 0.008053256779513518,
+   "price": 172.05,
+   "chg": 0.015223933439546977,
+   "rs": 0.008321090611968396,
    "or_high": 171.32,
    "or_low": 170.1,
-   "vwap": 171.13,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "HTO",
-   "name": "H2O America",
-   "group": "US",
-   "price": 55.51,
-   "chg": 0.013419755340514872,
-   "rs": 0.006721138632095336,
-   "or_high": 55.21,
-   "or_low": 55.21,
-   "vwap": 55.39,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "AAOI",
-   "name": "Applied Optoelectronics",
-   "group": "US",
-   "price": 32.74,
-   "chg": 0.01236858379715522,
-   "rs": 0.0056699670887356834,
-   "or_high": 32.53,
-   "or_low": 31.64,
-   "vwap": 32.36,
+   "vwap": 171.55,
    "breakout": true,
    "signal": true
   },
@@ -1437,68 +1416,117 @@
    "symbol": "REZI",
    "name": "Resideo Technologies",
    "group": "US",
-   "price": 20.75,
-   "chg": 0.012195121951219523,
-   "rs": 0.005496505242799987,
+   "price": 20.8,
+   "chg": 0.014634146341463428,
+   "rs": 0.007731303513884846,
    "or_high": 20.66,
    "or_low": 20.38,
-   "vwap": 20.62,
+   "vwap": 20.67,
    "breakout": true,
    "signal": true
   },
   {
-   "symbol": "MCHP",
-   "name": "Microchip Technology",
+   "symbol": "SUPN",
+   "name": "Supernus Pharmaceuticals",
    "group": "US",
-   "price": 67.65,
-   "chg": 0.01174007328198634,
-   "rs": 0.005041456573566805,
-   "or_high": 67.31,
-   "or_low": 66.44,
-   "vwap": 67.13,
+   "price": 34.05,
+   "chg": 0.013392857142856984,
+   "rs": 0.006490014315278403,
+   "or_high": 33.92,
+   "or_low": 33.7,
+   "vwap": 33.95,
    "breakout": true,
    "signal": true
   },
   {
-   "symbol": "APLD",
-   "name": "Applied Digital",
+   "symbol": "HTO",
+   "name": "H2O America",
    "group": "US",
-   "price": 11.73,
-   "chg": 0.011206896551724244,
-   "rs": 0.004508279843304708,
-   "or_high": 11.7,
-   "or_low": 11.43,
-   "vwap": 11.62,
+   "price": 55.47,
+   "chg": 0.012780719371918936,
+   "rs": 0.005877876544340355,
+   "or_high": 55.21,
+   "or_low": 55.21,
+   "vwap": 55.41,
+   "breakout": true,
+   "signal": true
+  },
+  {
+   "symbol": "VG",
+   "name": "Venture Global",
+   "group": "US",
+   "price": 11.52,
+   "chg": 0.012302284710017375,
+   "rs": 0.0053994418824387935,
+   "or_high": 11.48,
+   "or_low": 11.36,
+   "vwap": 11.42,
+   "breakout": true,
+   "signal": true
+  },
+  {
+   "symbol": "GPN",
+   "name": "Global Payments",
+   "group": "US",
+   "price": 90.48,
+   "chg": 0.011627906976744207,
+   "rs": 0.004725064149165625,
+   "or_high": 90.46,
+   "or_low": 90.22,
+   "vwap": 90.38,
+   "breakout": true,
+   "signal": true
+  },
+  {
+   "symbol": "TXRH",
+   "name": "Texas Roadhouse",
+   "group": "US",
+   "price": 178.89,
+   "chg": 0.011306461642828891,
+   "rs": 0.00440361881525031,
+   "or_high": 176.76,
+   "or_low": 176.12,
+   "vwap": 177.7,
+   "breakout": true,
+   "signal": true
+  },
+  {
+   "symbol": "TKO",
+   "name": "TKO Group",
+   "group": "US",
+   "price": 226.34,
+   "chg": 0.011281638853517517,
+   "rs": 0.004378796025938936,
+   "or_high": 226.27,
+   "or_low": 224.82,
+   "vwap": 225.57,
    "breakout": true,
    "signal": true
   }
  ],
- "actions": [
-  "קנייה RSI 75 מניות ~$13.25 | סטופ $13.11 | יעד $13.54",
-  "קנייה ZETA 25 מניות ~$37.73 | סטופ $37.09 | יעד $38.99"
- ],
+ "actions": [],
  "diag": [
   {
    "date": "2026-12-24",
    "entries": 2,
-   "net_pct": 0.0,
+   "net_pct": -0.01125,
    "target_hit": null,
-   "market_runs": 5,
+   "market_runs": 6,
    "first_run": "09:30",
-   "last_run": "10:10",
-   "runs": 4,
-   "last": "10:10",
-   "spy_chg": 0.0067,
-   "spy_vs_vwap": 0.0017,
-   "max_signals": 21,
+   "last_run": "10:20",
+   "runs": 5,
+   "last": "10:20",
+   "spy_chg": 0.0069,
+   "spy_vs_vwap": 0.0016,
+   "max_signals": 26,
    "funnel": {
     "liquid": 168,
-    "with_data": 117,
-    "breakout": 29,
-    "above_vwap": 28,
-    "stronger": 21,
-    "not_chasing": 21,
-    "signals": 21
+    "with_data": 118,
+    "breakout": 37,
+    "above_vwap": 37,
+    "stronger": 27,
+    "not_chasing": 27,
+    "signals": 26
    },
    "block": "",
    "first_signal": "10:10"
@@ -1683,14 +1711,12 @@
   "max_price": 250
  },
  "last_run": {
-  "at": "2026-12-24T10:10-05:00",
+  "at": "2026-12-24T10:20-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-24 10:10 NY | equity $103,820.16 cash $103,820.16 | open positions 0 | market OPEN",
-   "Today after fees: $+0.00 (+0.00%) | fees $0.00",
-   "Funnel: liquid 168, with_data 117, breakout 29, above_vwap 28, stronger 21, not_chasing 21, signals 21",
-   "BUY RSI x75 @~13.25 stop 13.11 target 13.54",
-   "BUY ZETA x25 @~37.73 stop 37.09 target 38.99"
+   "2026-12-24 10:20 NY | equity $103,807.66 cash $101,884.91 | open positions 2 | market OPEN",
+   "Today after fees: $-22.50 (-1.12%) | fees $10.00",
+   "Funnel: liquid 168, with_data 118, breakout 37, above_vwap 37, stronger 27, not_chasing 27, signals 26"
   ]
  }
 }

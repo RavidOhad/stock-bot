@@ -1324,18 +1324,16 @@
   },
   {
    "d": "2026-12-24",
-   "eq": 103820.16
+   "eq": 103807.66
   }
  ],
  "last_run": {
-  "at": "2026-12-24T10:10-05:00",
+  "at": "2026-12-24T10:20-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-24 10:10 NY | equity $103,820.16 cash $103,820.16 | open positions 0 | market OPEN",
-   "Today after fees: $+0.00 (+0.00%) | fees $0.00",
-   "Funnel: liquid 168, with_data 117, breakout 29, above_vwap 28, stronger 21, not_chasing 21, signals 21",
-   "BUY RSI x75 @~13.25 stop 13.11 target 13.54",
-   "BUY ZETA x25 @~37.73 stop 37.09 target 38.99"
+   "2026-12-24 10:20 NY | equity $103,807.66 cash $101,884.91 | open positions 2 | market OPEN",
+   "Today after fees: $-22.50 (-1.12%) | fees $10.00",
+   "Funnel: liquid 168, with_data 118, breakout 37, above_vwap 37, stronger 27, not_chasing 27, signals 26"
   ]
  },
  "swing_trades": [
@@ -2819,25 +2817,26 @@
     "09:40",
     "09:50",
     "10:00",
-    "10:10"
+    "10:10",
+    "10:20"
    ],
-   "net": 0.0,
-   "net_pct": 0.0,
-   "fees": 0.0,
+   "net": -22.5,
+   "net_pct": -0.01125,
+   "fees": 10.0,
    "diag": {
-    "runs": 4,
-    "last": "10:10",
-    "spy_chg": 0.0067,
-    "spy_vs_vwap": 0.0017,
-    "max_signals": 21,
+    "runs": 5,
+    "last": "10:20",
+    "spy_chg": 0.0069,
+    "spy_vs_vwap": 0.0016,
+    "max_signals": 26,
     "funnel": {
      "liquid": 168,
-     "with_data": 117,
-     "breakout": 29,
-     "above_vwap": 28,
-     "stronger": 21,
-     "not_chasing": 21,
-     "signals": 21
+     "with_data": 118,
+     "breakout": 37,
+     "above_vwap": 37,
+     "stronger": 27,
+     "not_chasing": 27,
+     "signals": 26
     },
     "block": "",
     "first_signal": "10:10"
