@@ -1,13 +1,13 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-24T12:30-05:00",
+ "generated_at": "2026-12-24T12:40-05:00",
  "mode": "paper",
  "paused": false,
  "market_open": true,
  "next_open": "2026-12-28T09:30:00-05:00",
  "account": {
-  "equity": 103809.9,
+  "equity": 103808.63,
   "cash": 101884.3,
   "last_equity": 103820.16
  },
@@ -18,12 +18,12 @@
  "virtual": {
   "capital": 2000,
   "since": "2026-12-09",
-  "equity": 1908.32
+  "equity": 1907.05
  },
  "eval_date": "2027-01-17",
  "perf": {
-  "total": -0.023927205077125424,
-  "day": -9.882473692979232e-05
+  "total": -0.02393914625469662,
+  "day": -0.00011105742853800837
  },
  "stats": {
   "trades": 27,
@@ -34,8 +34,8 @@
   "avg_win": 19.98,
   "avg_loss": -11.62,
   "today_realized": -16.25,
-  "today_net": -25.26,
-  "today_net_pct": -0.01263,
+  "today_net": -26.53,
+  "today_net_pct": -0.01327,
   "today_fees": 15.0,
   "target_hit": null,
   "days_target_hit": 2,
@@ -49,10 +49,10 @@
    "group": "US",
    "qty": 17.0,
    "avg": 57.83,
-   "price": 58.2925,
-   "value": 990.9725,
-   "pl": 7.8625,
-   "pl_pct": 0.008,
+   "price": 58.24,
+   "value": 990.08,
+   "pl": 6.97,
+   "pl_pct": 0.00709,
    "stop": 57.15,
    "target": 59.16,
    "since": "10:30",
@@ -64,10 +64,10 @@
    "group": "US",
    "qty": 25.0,
    "avg": 37.66,
-   "price": 37.385,
-   "value": 934.625,
-   "pl": -6.875,
-   "pl_pct": -0.0073,
+   "price": 37.37,
+   "value": 934.25,
+   "pl": -7.25,
+   "pl_pct": -0.0077,
    "stop": 37.09,
    "target": 38.99,
    "since": "10:10",
@@ -185,7 +185,7 @@
   },
   {
    "d": "2026-12-24",
-   "eq": 103809.9
+   "eq": 103808.63
   }
  ],
  "trades": [
@@ -1349,174 +1349,20 @@
    "exit_reason": "מעבר למסחר יומי"
   }
  ],
- "candidates": [
-  {
-   "symbol": "ETOR",
-   "name": "eToro",
-   "group": "IL",
-   "price": 18.66,
-   "chg": 0.047138047138047146,
-   "rs": 0.039309379236946995,
-   "or_high": 18.51,
-   "or_low": 18.23,
-   "vwap": 18.51,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "CRWV",
-   "name": "CoreWeave",
-   "group": "US",
-   "price": 58,
-   "chg": 0.04091888011486011,
-   "rs": 0.03309021221375996,
-   "or_high": 57.15,
-   "or_low": 55.08,
-   "vwap": 57.18,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "OKLO",
-   "name": "Oklo",
-   "group": "US",
-   "price": 21.06,
-   "chg": 0.028822667318026296,
-   "rs": 0.020993999416926146,
-   "or_high": 20.77,
-   "or_low": 20.12,
-   "vwap": 20.79,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "ONON",
-   "name": "On Holding",
-   "group": "US",
-   "price": 28.79,
-   "chg": 0.022190662169359054,
-   "rs": 0.014361994268258904,
-   "or_high": 28.59,
-   "or_low": 28.2,
-   "vwap": 28.62,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "BYD",
-   "name": "Boyd Gaming",
-   "group": "US",
-   "price": 77.98,
-   "chg": 0.021014729950900257,
-   "rs": 0.013186062049800107,
-   "or_high": 77.33,
-   "or_low": 76.5,
-   "vwap": 77.64,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "ARHS",
-   "name": "Arhaus",
-   "group": "US",
-   "price": 10.69,
-   "chg": 0.020038167938931206,
-   "rs": 0.012209500037831056,
-   "or_high": 10.68,
-   "or_low": 10.55,
-   "vwap": 10.64,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "HAL",
-   "name": "Halliburton",
-   "group": "US",
-   "price": 31.07,
-   "chg": 0.01885245901639343,
-   "rs": 0.01102379111529328,
-   "or_high": 30.76,
-   "or_low": 30.45,
-   "vwap": 30.86,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "TMUS",
-   "name": "T-Mobile US",
-   "group": "US",
-   "price": 172.62,
-   "chg": 0.018587360594795488,
-   "rs": 0.010758692693695338,
-   "or_high": 171.32,
-   "or_low": 170.1,
-   "vwap": 172.31,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "SMG",
-   "name": "Scotts Miracle-Gro",
-   "group": "US",
-   "price": 52.12,
-   "chg": 0.018069935534284154,
-   "rs": 0.010241267633184004,
-   "or_high": 51.52,
-   "or_low": 51.44,
-   "vwap": 51.7,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "HTO",
-   "name": "H2O America",
-   "group": "US",
-   "price": 55.66,
-   "chg": 0.016341062625524927,
-   "rs": 0.008512394724424777,
-   "or_high": 55.21,
-   "or_low": 55.21,
-   "vwap": 55.52,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "TKO",
-   "name": "TKO Group",
-   "group": "US",
-   "price": 227.26,
-   "chg": 0.01539217657440295,
-   "rs": 0.007563508673302799,
-   "or_high": 226.27,
-   "or_low": 224.82,
-   "vwap": 226.85,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "FOXA",
-   "name": "Fox Corporation",
-   "group": "US",
-   "price": 73.86,
-   "chg": 0.014629120879120938,
-   "rs": 0.006800452978020788,
-   "or_high": 73.86,
-   "or_low": 73.53,
-   "vwap": 73.86,
-   "breakout": true,
-   "signal": true
-  }
+ "candidates": [],
+ "actions": [
+  "מכירה TRMB – סגירת סוף יום",
+  "מכירה ZETA – סגירת סוף יום"
  ],
- "actions": [],
  "diag": [
   {
    "date": "2026-12-24",
    "entries": 3,
-   "net_pct": -0.01263,
+   "net_pct": -0.01327,
    "target_hit": null,
-   "market_runs": 19,
+   "market_runs": 20,
    "first_run": "09:30",
-   "last_run": "12:30",
+   "last_run": "12:40",
    "runs": 18,
    "last": "12:30",
    "spy_chg": 0.0078,
@@ -1714,13 +1560,13 @@
   "max_price": 250
  },
  "last_run": {
-  "at": "2026-12-24T12:30-05:00",
+  "at": "2026-12-24T12:40-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-24 12:30 NY | equity $103,810.02 cash $101,884.30 | open positions 2 | market OPEN",
-   "Today after fees: $-25.26 (-1.26%) | fees $15.00",
-   "Too close to the close for new entries.",
-   "Funnel: liquid 168, with_data 117, breakout 53, above_vwap 47, stronger 34, not_chasing 33, signals 32"
+   "2026-12-24 12:40 NY | equity $103,808.63 cash $101,884.30 | open positions 2 | market OPEN",
+   "Today after fees: $-26.53 (-1.33%) | fees $15.00",
+   "CLOSE TRMB | סגירת סוף יום",
+   "CLOSE ZETA | סגירת סוף יום"
   ]
  }
 }
