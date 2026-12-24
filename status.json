@@ -1,10 +1,10 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-24T12:50-05:00",
+ "generated_at": "2026-12-24T13:00-05:00",
  "mode": "paper",
  "paused": false,
- "market_open": true,
+ "market_open": false,
  "next_open": "2026-12-28T09:30:00-05:00",
  "account": {
   "equity": 103808.21,
@@ -1325,10 +1325,7 @@
   }
  ],
  "candidates": [],
- "actions": [
-  "הפסד ZETA: $-12 (סגירת סוף יום)",
-  "רווח TRMB: $2 (סגירת סוף יום)"
- ],
+ "actions": [],
  "diag": [
   {
    "date": "2026-12-24",
@@ -1535,14 +1532,11 @@
   "max_price": 250
  },
  "last_run": {
-  "at": "2026-12-24T12:50-05:00",
+  "at": "2026-12-24T13:00-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-24 12:50 NY | equity $103,808.21 cash $103,808.21 | open positions 0 | market OPEN",
-   "CLOSED ZETA 25 @ 37.36 (in 37.66) P/L -12.50 | סגירת סוף יום",
-   "CLOSED TRMB 17 @ 58.23 (in 57.83) P/L +1.80 | סגירת סוף יום",
-   "Today after fees: $-26.95 (-1.35%) | fees $15.00",
-   "End of day – already flat."
+   "2026-12-24 13:00 NY | equity $103,808.21 cash $103,808.21 | open positions 0 | market closed",
+   "Market closed – snapshot only."
   ]
  }
 }
