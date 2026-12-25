@@ -1,7 +1,7 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-25T14:50-05:00",
+ "generated_at": "2026-12-25T15:00-05:00",
  "mode": "paper",
  "paused": false,
  "market_open": false,
@@ -1521,10 +1521,10 @@
   "max_price": 250
  },
  "last_run": {
-  "at": "2026-12-25T14:50-05:00",
+  "at": "2026-12-25T15:00-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-25 14:50 NY | equity $103,808.14 cash $103,808.14 | open positions 0 | market closed",
+   "2026-12-25 15:00 NY | equity $103,808.14 cash $103,808.14 | open positions 0 | market closed",
    "Market closed – snapshot only."
   ]
  }
