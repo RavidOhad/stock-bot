@@ -1412,17 +1412,17 @@
   },
   {
    "d": "2026-12-28",
-   "eq": 103777.98
+   "eq": 103776.75
   }
  ],
  "last_run": {
-  "at": "2026-12-28T15:30-05:00",
+  "at": "2026-12-28T15:40-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-28 15:30 NY | equity $103,777.98 cash $102,003.94 | open positions 2 | market OPEN",
-   "Today after fees: $-50.16 (-2.51%) | fees $20.00",
-   "Too close to the close for new entries.",
-   "Funnel: liquid 167, with_data 117, breakout 53, above_vwap 49, stronger 34, not_chasing 32, signals 30"
+   "2026-12-28 15:40 NY | equity $103,776.77 cash $102,003.94 | open positions 2 | market OPEN",
+   "Today after fees: $-51.37 (-2.57%) | fees $20.00",
+   "CLOSE CVX | סגירת סוף יום",
+   "CLOSE TXRH | סגירת סוף יום"
   ]
  },
  "swing_trades": [
@@ -1535,7 +1535,8 @@
    "qty": 5,
    "stop": 181.19,
    "target": 190.19,
-   "why": "פריצה מעל טווח הפתיחה $181.19, חזקה מה-S&P ב-4.0%"
+   "why": "פריצה מעל טווח הפתיחה $181.19, חזקה מה-S&P ב-4.0%",
+   "exit_reason": "סגירת סוף יום"
   },
   "CVX": {
    "date": "2026-12-28",
@@ -1544,7 +1545,8 @@
    "qty": 4,
    "stop": 211.21,
    "target": 214.39,
-   "why": "פריצה מעל טווח הפתיחה $211.93, חזקה מה-S&P ב-1.6%"
+   "why": "פריצה מעל טווח הפתיחה $211.93, חזקה מה-S&P ב-1.6%",
+   "exit_reason": "סגירת סוף יום"
   }
  },
  "days": {
@@ -2998,10 +3000,11 @@
     "15:00",
     "15:10",
     "15:20",
-    "15:30"
+    "15:30",
+    "15:40"
    ],
-   "net": -50.16,
-   "net_pct": -0.02508,
+   "net": -51.37,
+   "net_pct": -0.02569,
    "fees": 20.0,
    "diag": {
     "runs": 36,
