@@ -1448,14 +1448,11 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-28T15:50-05:00",
+  "at": "2026-12-28T18:07-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-28 15:50 NY | equity $103,776.28 cash $103,776.28 | open positions 0 | market OPEN",
-   "CLOSED TXRH 5 @ 184.22 (in 184.57) P/L -6.75 | סגירת סוף יום",
-   "CLOSED CVX 4 @ 212.81 (in 212.35) P/L -3.16 | סגירת סוף יום",
-   "Today after fees: $-51.86 (-2.59%) | fees $20.00",
-   "End of day – already flat."
+   "2026-12-28 18:07 NY | equity $103,776.28 cash $103,776.28 | open positions 0 | market closed",
+   "Market closed – snapshot only."
   ]
  },
  "swing_trades": [

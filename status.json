@@ -1,10 +1,10 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-28T15:50-05:00",
+ "generated_at": "2026-12-28T18:07-05:00",
  "mode": "paper",
  "paused": false,
- "market_open": true,
+ "market_open": false,
  "next_open": "2026-12-29T09:30:00-05:00",
  "account": {
   "equity": 103776.28,
@@ -1345,10 +1345,7 @@
   }
  ],
  "candidates": [],
- "actions": [
-  "הפסד TXRH: $-7 (סגירת סוף יום)",
-  "הפסד CVX: $-3 (סגירת סוף יום)"
- ],
+ "actions": [],
  "diag": [
   {
    "date": "2026-12-28",
@@ -1540,14 +1537,11 @@
   "max_price": 250
  },
  "last_run": {
-  "at": "2026-12-28T15:50-05:00",
+  "at": "2026-12-28T18:07-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-28 15:50 NY | equity $103,776.28 cash $103,776.28 | open positions 0 | market OPEN",
-   "CLOSED TXRH 5 @ 184.22 (in 184.57) P/L -6.75 | סגירת סוף יום",
-   "CLOSED CVX 4 @ 212.81 (in 212.35) P/L -3.16 | סגירת סוף יום",
-   "Today after fees: $-51.86 (-2.59%) | fees $20.00",
-   "End of day – already flat."
+   "2026-12-28 18:07 NY | equity $103,776.28 cash $103,776.28 | open positions 0 | market closed",
+   "Market closed – snapshot only."
   ]
  }
 }
