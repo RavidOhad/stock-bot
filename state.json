@@ -1380,18 +1380,16 @@
   },
   {
    "d": "2026-12-28",
-   "eq": 103808.14
+   "eq": 103800.72
   }
  ],
  "last_run": {
-  "at": "2026-12-28T10:20-05:00",
+  "at": "2026-12-28T10:30-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-28 10:20 NY | equity $103,808.14 cash $103,808.14 | open positions 0 | market OPEN",
-   "Today after fees: $+0.00 (+0.00%) | fees $0.00",
-   "Funnel: liquid 167, with_data 117, breakout 37, above_vwap 37, stronger 22, not_chasing 22, signals 22",
-   "BUY TXRH x5 @~184.19 stop 181.19 target 190.19",
-   "BUY TER x3 @~227.89 stop 222.19 target 239.28"
+   "2026-12-28 10:30 NY | equity $103,800.23 cash $102,202.70 | open positions 2 | market OPEN",
+   "Today after fees: $-17.42 (-0.87%) | fees $10.00",
+   "Funnel: liquid 167, with_data 117, breakout 38, above_vwap 37, stronger 25, not_chasing 25, signals 24"
   ]
  },
  "swing_trades": [
@@ -2934,25 +2932,26 @@
     "09:50",
     "10:00",
     "10:10",
-    "10:20"
+    "10:20",
+    "10:30"
    ],
-   "net": 0.0,
-   "net_pct": 0.0,
-   "fees": 0.0,
+   "net": -17.42,
+   "net_pct": -0.00871,
+   "fees": 10.0,
    "diag": {
-    "runs": 5,
-    "last": "10:20",
-    "spy_chg": -0.0039,
+    "runs": 6,
+    "last": "10:30",
+    "spy_chg": -0.0037,
     "spy_vs_vwap": 0.0018,
-    "max_signals": 22,
+    "max_signals": 24,
     "funnel": {
      "liquid": 167,
      "with_data": 117,
-     "breakout": 37,
+     "breakout": 38,
      "above_vwap": 37,
-     "stronger": 22,
-     "not_chasing": 22,
-     "signals": 22
+     "stronger": 25,
+     "not_chasing": 25,
+     "signals": 24
     },
     "block": "",
     "first_signal": "10:10"
