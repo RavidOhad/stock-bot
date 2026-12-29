@@ -1464,17 +1464,17 @@
   },
   {
    "d": "2026-12-29",
-   "eq": 103768.18
+   "eq": 103768.51
   }
  ],
  "last_run": {
-  "at": "2026-12-29T15:30-05:00",
+  "at": "2026-12-29T15:34-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-29 15:30 NY | equity $103,768.18 cash $101,987.75 | open positions 2 | market OPEN",
-   "Today after fees: $-23.01 (-1.15%) | fees $15.00",
+   "2026-12-29 15:34 NY | equity $103,768.51 cash $101,987.75 | open positions 2 | market OPEN",
+   "Today after fees: $-22.68 (-1.13%) | fees $15.00",
    "Too close to the close for new entries.",
-   "Funnel: liquid 168, with_data 122, breakout 18, above_vwap 18, stronger 18, not_chasing 17, signals 15"
+   "Funnel: liquid 168, with_data 122, breakout 17, above_vwap 17, stronger 17, not_chasing 16, signals 14"
   ]
  },
  "swing_trades": [
@@ -3116,25 +3116,26 @@
     "15:00",
     "15:10",
     "15:20",
-    "15:30"
+    "15:30",
+    "15:34"
    ],
-   "net": -23.01,
-   "net_pct": -0.0115,
+   "net": -22.68,
+   "net_pct": -0.01134,
    "fees": 15.0,
    "diag": {
-    "runs": 36,
-    "last": "15:30",
-    "spy_chg": -0.0032,
-    "spy_vs_vwap": 0.0,
+    "runs": 37,
+    "last": "15:34",
+    "spy_chg": -0.0029,
+    "spy_vs_vwap": 0.0004,
     "max_signals": 15,
     "funnel": {
      "liquid": 168,
      "with_data": 122,
-     "breakout": 18,
-     "above_vwap": 18,
-     "stronger": 18,
-     "not_chasing": 17,
-     "signals": 15
+     "breakout": 17,
+     "above_vwap": 17,
+     "stronger": 17,
+     "not_chasing": 16,
+     "signals": 14
     },
     "block": "שעה וחצי אחרונה – בלי כניסות חדשות",
     "first_signal": "10:10"
