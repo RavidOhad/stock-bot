@@ -1,7 +1,7 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-29T09:30-05:00",
+ "generated_at": "2026-12-29T09:40-05:00",
  "mode": "paper",
  "paused": false,
  "market_open": true,
@@ -1348,7 +1348,164 @@
    "exit_reason": "מעבר למסחר יומי"
   }
  ],
- "candidates": [],
+ "candidates": [
+  {
+   "symbol": "APLD",
+   "name": "Applied Digital",
+   "group": "US",
+   "price": 12.43,
+   "chg": 0.04149203688181058,
+   "rs": 0.04176280844538105,
+   "or_high": 12.63,
+   "or_low": 11.87,
+   "vwap": 12.41,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "OKLO",
+   "name": "Oklo",
+   "group": "US",
+   "price": 20.96,
+   "chg": 0.026193390452876386,
+   "rs": 0.026464162016446857,
+   "or_high": 21.21,
+   "or_low": 20.3,
+   "vwap": 20.88,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "CRWV",
+   "name": "CoreWeave",
+   "group": "US",
+   "price": 59.26,
+   "chg": 0.02561439944617505,
+   "rs": 0.025885171009745522,
+   "or_high": 60.25,
+   "or_low": 59.03,
+   "vwap": 59.53,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "AKAM",
+   "name": "Akamai",
+   "group": "US",
+   "price": 119.97,
+   "chg": 0.022718554196325735,
+   "rs": 0.022989325759896206,
+   "or_high": 120.16,
+   "or_low": 118.18,
+   "vwap": 119.35,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "DOCN",
+   "name": "DigitalOcean",
+   "group": "US",
+   "price": 83.06,
+   "chg": 0.017019713481082333,
+   "rs": 0.017290485044652804,
+   "or_high": 83.38,
+   "or_low": 82.38,
+   "vwap": 82.9,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "RDWR",
+   "name": "Radware",
+   "group": "IL",
+   "price": 49.66,
+   "chg": 0.01699774728650416,
+   "rs": 0.017268518850074632,
+   "or_high": 49.66,
+   "or_low": 48.9,
+   "vwap": 49.41,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "AAOI",
+   "name": "Applied Optoelectronics",
+   "group": "US",
+   "price": 32.36,
+   "chg": 0.01537496077816125,
+   "rs": 0.015645732341731722,
+   "or_high": 32.55,
+   "or_low": 31.6,
+   "vwap": 32.28,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "BE",
+   "name": "Bloom Energy",
+   "group": "US",
+   "price": 217.24,
+   "chg": 0.013955659276546184,
+   "rs": 0.014226430840116655,
+   "or_high": 218.14,
+   "or_low": 213.5,
+   "vwap": 216.56,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "RBRK",
+   "name": "Rubrik",
+   "group": "US",
+   "price": 145.77,
+   "chg": 0.013770081368662757,
+   "rs": 0.014040852932233228,
+   "or_high": 146.62,
+   "or_low": 144.71,
+   "vwap": 145.51,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "DDOG",
+   "name": "Datadog",
+   "group": "US",
+   "price": 197.07,
+   "chg": 0.01269270298047287,
+   "rs": 0.01296347454404334,
+   "or_high": 197.85,
+   "or_low": 195.89,
+   "vwap": 197.14,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "VG",
+   "name": "Venture Global",
+   "group": "US",
+   "price": 11.66,
+   "chg": 0.01039411000433077,
+   "rs": 0.010664881567901241,
+   "or_high": 11.69,
+   "or_low": 11.62,
+   "vwap": 11.66,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "ANET",
+   "name": "Arista Networks",
+   "group": "US",
+   "price": 236.86,
+   "chg": 0.009117246080436292,
+   "rs": 0.009388017644006763,
+   "or_high": 237.05,
+   "or_low": 234.93,
+   "vwap": 236.28,
+   "breakout": false,
+   "signal": false
+  }
+ ],
  "actions": [],
  "diag": [
   {
@@ -1356,10 +1513,24 @@
    "entries": 0,
    "net_pct": 0.0,
    "target_hit": null,
-   "market_runs": 1,
+   "market_runs": 2,
    "first_run": "09:30",
-   "last_run": "09:30",
-   "runs": 0
+   "last_run": "09:40",
+   "runs": 1,
+   "last": "09:40",
+   "spy_chg": -0.0003,
+   "spy_vs_vwap": 0.0002,
+   "max_signals": 0,
+   "funnel": {
+    "liquid": 168,
+    "with_data": 111,
+    "breakout": 0,
+    "above_vwap": 0,
+    "stronger": 0,
+    "not_chasing": 0,
+    "signals": 0
+   },
+   "block": "30 הדקות הראשונות – עדיין לא נכנסים"
   },
   {
    "date": "2026-12-28",
@@ -1526,13 +1697,13 @@
   "max_price": 250
  },
  "last_run": {
-  "at": "2026-12-29T09:30-05:00",
+  "at": "2026-12-29T09:40-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-29 09:30 NY | equity $103,776.19 cash $103,776.19 | open positions 0 | market OPEN",
+   "2026-12-29 09:40 NY | equity $103,776.19 cash $103,776.19 | open positions 0 | market OPEN",
    "Today after fees: $+0.00 (+0.00%) | fees $0.00",
-   "Opening range still forming (0 min since open).",
-   "Daily filter: 168 liquid stocks ≥ $10"
+   "Opening range still forming (10 min since open).",
+   "Funnel: liquid 168, with_data 111, breakout 0, above_vwap 0, stronger 0, not_chasing 0, signals 0"
   ]
  }
 }
