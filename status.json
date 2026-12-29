@@ -1,14 +1,14 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-29T10:10-05:00",
+ "generated_at": "2026-12-29T10:20-05:00",
  "mode": "paper",
  "paused": false,
  "market_open": true,
  "next_open": "2026-12-30T09:30:00-05:00",
  "account": {
-  "equity": 103776.19,
-  "cash": 103776.19,
+  "equity": 103764.75,
+  "cash": 101897.15,
   "last_equity": 103776.19
  },
  "start": {
@@ -18,12 +18,12 @@
  "virtual": {
   "capital": 2000,
   "since": "2026-12-09",
-  "equity": 1844.77
+  "equity": 1833.33
  },
  "eval_date": "2027-01-17",
  "perf": {
-  "total": -0.024244163420374498,
-  "day": 0.0
+  "total": -0.024351728043535803,
+  "day": -0.0001102372326445833
  },
  "stats": {
   "trades": 33,
@@ -34,15 +34,46 @@
   "avg_win": 17.7,
   "avg_loss": -11.87,
   "today_realized": 0,
-  "today_net": 0.0,
-  "today_net_pct": 0.0,
-  "today_fees": 0.0,
+  "today_net": -20.6,
+  "today_net_pct": -0.0103,
+  "today_fees": 10.0,
   "target_hit": null,
   "days_target_hit": 2,
   "today_trades": 0,
   "today_entries": 2
  },
- "positions": [],
+ "positions": [
+  {
+   "symbol": "EAT",
+   "name": "Brinker International",
+   "group": "US",
+   "qty": 4.0,
+   "avg": 221.12,
+   "price": 218.68,
+   "value": 874.72,
+   "pl": -9.76,
+   "pl_pct": -0.01103,
+   "stop": 217.86,
+   "target": 225.1,
+   "since": "10:10",
+   "why": "פריצה מעל טווח הפתיחה $218.80, חזקה מה-S&P ב-1.7%"
+  },
+  {
+   "symbol": "VG",
+   "name": "Venture Global",
+   "group": "US",
+   "qty": 84.0,
+   "avg": 11.84,
+   "price": 11.82,
+   "value": 992.88,
+   "pl": -1.68,
+   "pl_pct": -0.00169,
+   "stop": 11.71,
+   "target": 12.09,
+   "since": "10:10",
+   "why": "פריצה מעל טווח הפתיחה $11.80, חזקה מה-S&P ב-2.6%"
+  }
+ ],
  "history": [
   {
    "d": "2026-11-18",
@@ -166,7 +197,7 @@
   },
   {
    "d": "2026-12-29",
-   "eq": 103776.19
+   "eq": 103764.75
   }
  ],
  "trades": [
@@ -1355,7 +1386,7 @@
    "group": "US",
    "price": 81.2,
    "chg": 0.029803424223208808,
-   "rs": 0.03103543483745408,
+   "rs": 0.03191544241905786,
    "or_high": 80.99,
    "or_low": 80.99,
    "vwap": 81.08,
@@ -1363,28 +1394,15 @@
    "signal": true
   },
   {
-   "symbol": "VG",
-   "name": "Venture Global",
+   "symbol": "SHOP",
+   "name": "Shopify",
    "group": "US",
-   "price": 11.84,
-   "chg": 0.025119099177133064,
-   "rs": 0.026351109791378335,
-   "or_high": 11.8,
-   "or_low": 11.62,
-   "vwap": 11.74,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "EAT",
-   "name": "Brinker International",
-   "group": "US",
-   "price": 220.27,
-   "chg": 0.015654178674351593,
-   "rs": 0.016886189288596865,
-   "or_high": 218.8,
-   "or_low": 216.91,
-   "vwap": 219.14,
+   "price": 177.29,
+   "chg": 0.012882769652650783,
+   "rs": 0.014994787848499835,
+   "or_high": 177.02,
+   "or_low": 173.32,
+   "vwap": 176.37,
    "breakout": true,
    "signal": true
   },
@@ -1392,25 +1410,12 @@
    "symbol": "CVX",
    "name": "Chevron",
    "group": "US",
-   "price": 215.96,
-   "chg": 0.01289808170348472,
-   "rs": 0.014130092317729992,
+   "price": 215.62,
+   "chg": 0.011303409783781193,
+   "rs": 0.013415427979630246,
    "or_high": 215.34,
    "or_low": 213.92,
-   "vwap": 214.82,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "HAL",
-   "name": "Halliburton",
-   "group": "US",
-   "price": 31.56,
-   "chg": 0.012349639133921286,
-   "rs": 0.013581649748166558,
-   "or_high": 31.53,
-   "or_low": 31.24,
-   "vwap": 31.41,
+   "vwap": 215.08,
    "breakout": true,
    "signal": true
   },
@@ -1418,51 +1423,12 @@
    "symbol": "CHKP",
    "name": "Check Point Software",
    "group": "IL",
-   "price": 188.34,
-   "chg": 0.011139743383260736,
-   "rs": 0.012371753997506008,
+   "price": 188.24,
+   "chg": 0.01054920277017235,
+   "rs": 0.012661220966021403,
    "or_high": 188.13,
    "or_low": 186.13,
-   "vwap": 187.14,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "FSLR",
-   "name": "First Solar",
-   "group": "US",
-   "price": 150.84,
-   "chg": 0.005968855246923921,
-   "rs": 0.007200865861169192,
-   "or_high": 150.75,
-   "or_low": 149.64,
-   "vwap": 150.03,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "HWM",
-   "name": "Howmet Aerospace",
-   "group": "US",
-   "price": 249.85,
-   "chg": 0.0016838391532694175,
-   "rs": 0.002915849767514689,
-   "or_high": 249.58,
-   "or_low": 248.82,
-   "vwap": 249.16,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "PERI",
-   "name": "Perion Network",
-   "group": "IL",
-   "price": 11.1,
-   "chg": 0.0013537906137184308,
-   "rs": 0.002585801227963702,
-   "or_high": 11.09,
-   "or_low": 11.08,
-   "vwap": 11.09,
+   "vwap": 187.29,
    "breakout": true,
    "signal": true
   },
@@ -1470,12 +1436,25 @@
    "symbol": "TMUS",
    "name": "T-Mobile US",
    "group": "US",
-   "price": 171.13,
-   "chg": -0.000788252123901545,
-   "rs": 0.0004437584903437264,
+   "price": 171.4,
+   "chg": 0.000788252123901767,
+   "rs": 0.0029002703197508195,
    "or_high": 171.09,
    "or_low": 170.23,
-   "vwap": 170.79,
+   "vwap": 170.94,
+   "breakout": true,
+   "signal": true
+  },
+  {
+   "symbol": "GXO",
+   "name": "GXO Logistics",
+   "group": "US",
+   "price": 58.78,
+   "chg": -0.0015287922541191712,
+   "rs": 0.0005832259417298813,
+   "or_high": 58.76,
+   "or_low": 58.7,
+   "vwap": 58.75,
    "breakout": true,
    "signal": true
   },
@@ -1483,12 +1462,51 @@
    "symbol": "OKLO",
    "name": "Oklo",
    "group": "US",
-   "price": 21.44,
-   "chg": 0.04969400244798039,
-   "rs": 0.05092601306222566,
+   "price": 21.31,
+   "chg": 0.04332925336597304,
+   "rs": 0.045441271561822094,
    "or_high": 21.55,
    "or_low": 20.3,
-   "vwap": 21.25,
+   "vwap": 21.27,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "APLD",
+   "name": "Applied Digital",
+   "group": "US",
+   "price": 12.32,
+   "chg": 0.032690695725063,
+   "rs": 0.034802713920912054,
+   "or_high": 12.65,
+   "or_low": 11.87,
+   "vwap": 12.41,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "VG",
+   "name": "Venture Global",
+   "group": "US",
+   "price": 11.83,
+   "chg": 0.0246860112602858,
+   "rs": 0.026798029456134853,
+   "or_high": 11.8,
+   "or_low": 11.62,
+   "vwap": 11.75,
+   "breakout": true,
+   "signal": false
+  },
+  {
+   "symbol": "AKAM",
+   "name": "Akamai",
+   "group": "US",
+   "price": 120.09,
+   "chg": 0.023784152423170335,
+   "rs": 0.025896170619019387,
+   "or_high": 120.83,
+   "or_low": 118.18,
+   "vwap": 119.81,
    "breakout": false,
    "signal": false
   },
@@ -1496,42 +1514,52 @@
    "symbol": "AVAV",
    "name": "AeroVironment",
    "group": "US",
-   "price": 134.3,
-   "chg": 0.028724626579854418,
-   "rs": 0.02995663719409969,
+   "price": 133.29,
+   "chg": 0.020988127154346836,
+   "rs": 0.02310014535019589,
    "or_high": 135.01,
    "or_low": 129.65,
-   "vwap": 132.11,
+   "vwap": 132.16,
+   "breakout": false,
+   "signal": false
+  },
+  {
+   "symbol": "RDWR",
+   "name": "Radware",
+   "group": "IL",
+   "price": 49.84,
+   "chg": 0.020684005734179944,
+   "rs": 0.022796023930028997,
+   "or_high": 50.02,
+   "or_low": 48.9,
+   "vwap": 49.74,
    "breakout": false,
    "signal": false
   }
  ],
- "actions": [
-  "קנייה VG 84 מניות ~$11.84 | סטופ $11.71 | יעד $12.09",
-  "קנייה EAT 4 מניות ~$220.27 | סטופ $217.86 | יעד $225.10"
- ],
+ "actions": [],
  "diag": [
   {
    "date": "2026-12-29",
    "entries": 2,
-   "net_pct": 0.0,
+   "net_pct": -0.0103,
    "target_hit": null,
-   "market_runs": 5,
+   "market_runs": 6,
    "first_run": "09:30",
-   "last_run": "10:10",
-   "runs": 4,
-   "last": "10:10",
-   "spy_chg": -0.0012,
-   "spy_vs_vwap": -0.0006,
+   "last_run": "10:20",
+   "runs": 5,
+   "last": "10:20",
+   "spy_chg": -0.0021,
+   "spy_vs_vwap": -0.0012,
    "max_signals": 10,
    "funnel": {
     "liquid": 168,
     "with_data": 121,
-    "breakout": 16,
-    "above_vwap": 16,
-    "stronger": 10,
-    "not_chasing": 10,
-    "signals": 10
+    "breakout": 10,
+    "above_vwap": 8,
+    "stronger": 7,
+    "not_chasing": 7,
+    "signals": 6
    },
    "block": "",
    "first_signal": "10:10"
@@ -1701,15 +1729,12 @@
   "max_price": 250
  },
  "last_run": {
-  "at": "2026-12-29T10:10-05:00",
+  "at": "2026-12-29T10:20-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-29 10:10 NY | equity $103,776.19 cash $103,776.19 | open positions 0 | market OPEN",
-   "Today after fees: $+0.00 (+0.00%) | fees $0.00",
-   "Funnel: liquid 168, with_data 121, breakout 16, above_vwap 16, stronger 10, not_chasing 10, signals 10",
-   "order LEU rejected: POST https://paper-api.alpaca.markets/v2/orders -> 422: {\"base_price\":\"80.3\",\"code\":42210000,\"message\":\"stop_loss.stop_price must be \\u003c= base_price - 0.01\"}",
-   "BUY VG x84 @~11.84 stop 11.71 target 12.09",
-   "BUY EAT x4 @~220.27 stop 217.86 target 225.10"
+   "2026-12-29 10:20 NY | equity $103,765.59 cash $101,897.15 | open positions 2 | market OPEN",
+   "Today after fees: $-20.60 (-1.03%) | fees $10.00",
+   "Funnel: liquid 168, with_data 121, breakout 10, above_vwap 8, stronger 7, not_chasing 7, signals 6"
   ]
  }
 }
