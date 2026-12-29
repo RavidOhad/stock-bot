@@ -1,13 +1,13 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-29T15:34-05:00",
+ "generated_at": "2026-12-29T15:40-05:00",
  "mode": "paper",
  "paused": false,
  "market_open": true,
  "next_open": "2026-12-30T09:30:00-05:00",
  "account": {
-  "equity": 103768.51,
+  "equity": 103765.26,
   "cash": 101987.75,
   "last_equity": 103776.19
  },
@@ -18,12 +18,12 @@
  "virtual": {
   "capital": 2000,
   "since": "2026-12-09",
-  "equity": 1832.09
+  "equity": 1828.84
  },
  "eval_date": "2027-01-17",
  "perf": {
-  "total": -0.0243163746359234,
-  "day": -7.400541492230683e-05
+  "total": -0.024346932767503326,
+  "day": -0.00010532281055997128
  },
  "stats": {
   "trades": 34,
@@ -34,8 +34,8 @@
   "avg_win": 17.7,
   "avg_loss": -12.03,
   "today_realized": -15.92,
-  "today_net": -22.68,
-  "today_net_pct": -0.01134,
+  "today_net": -25.93,
+  "today_net_pct": -0.01296,
   "today_fees": 15.0,
   "target_hit": null,
   "days_target_hit": 2,
@@ -49,10 +49,10 @@
    "group": "US",
    "qty": 4.0,
    "avg": 221.12,
-   "price": 221.375,
-   "value": 885.5,
-   "pl": 1.02,
-   "pl_pct": 0.00115,
+   "price": 220.75,
+   "value": 883.0,
+   "pl": -1.48,
+   "pl_pct": -0.00167,
    "stop": 217.86,
    "target": 225.1,
    "since": "10:10",
@@ -64,10 +64,10 @@
    "group": "US",
    "qty": 6.0,
    "avg": 148.84,
-   "price": 149.21,
-   "value": 895.26,
-   "pl": 2.22,
-   "pl_pct": 0.00249,
+   "price": 149.085,
+   "value": 894.51,
+   "pl": 1.47,
+   "pl_pct": 0.00165,
    "stop": 145.51,
    "target": 155.17,
    "since": "10:50",
@@ -197,7 +197,7 @@
   },
   {
    "d": "2026-12-29",
-   "eq": 103768.51
+   "eq": 103765.26
   }
  ],
  "trades": [
@@ -1382,174 +1382,20 @@
    "exit_reason": "מעבר למסחר יומי"
   }
  ],
- "candidates": [
-  {
-   "symbol": "AKAM",
-   "name": "Akamai",
-   "group": "US",
-   "price": 122.2,
-   "chg": 0.04172882656323251,
-   "rs": 0.04461254371525725,
-   "or_high": 120.83,
-   "or_low": 118.18,
-   "vwap": 120.9,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "CHKP",
-   "name": "Check Point Software",
-   "group": "IL",
-   "price": 189.11,
-   "chg": 0.015246684919740128,
-   "rs": 0.018130402071764862,
-   "or_high": 188.13,
-   "or_low": 186.13,
-   "vwap": 188.87,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "NICE",
-   "name": "NICE",
-   "group": "IL",
-   "price": 87.77,
-   "chg": 0.01321865619949203,
-   "rs": 0.016102373351516763,
-   "or_high": 87.58,
-   "or_low": 87.58,
-   "vwap": 87.28,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "SUPN",
-   "name": "Supernus Pharmaceuticals",
-   "group": "US",
-   "price": 33.98,
-   "chg": 0.011006990926669458,
-   "rs": 0.013890708078694192,
-   "or_high": 33.72,
-   "or_low": 33.48,
-   "vwap": 33.76,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "ALLE",
-   "name": "Allegion",
-   "group": "US",
-   "price": 183.53,
-   "chg": 0.00804657677203191,
-   "rs": 0.010930293924056644,
-   "or_high": 182.9,
-   "or_low": 182.26,
-   "vwap": 182.56,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "BALL",
-   "name": "Ball Corporation",
-   "group": "US",
-   "price": 65.6,
-   "chg": 0.004594180704440953,
-   "rs": 0.007477897856465687,
-   "or_high": 65.41,
-   "or_low": 65.23,
-   "vwap": 65.46,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "INCY",
-   "name": "Incyte",
-   "group": "US",
-   "price": 114.52,
-   "chg": 0.0041209995615958395,
-   "rs": 0.0070047167136205735,
-   "or_high": 113.67,
-   "or_low": 113.15,
-   "vwap": 114.05,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "TMUS",
-   "name": "T-Mobile US",
-   "group": "US",
-   "price": 171.73,
-   "chg": 0.002715090648994334,
-   "rs": 0.005598807801019068,
-   "or_high": 171.09,
-   "or_low": 170.23,
-   "vwap": 171.35,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "BYD",
-   "name": "Boyd Gaming",
-   "group": "US",
-   "price": 78.11,
-   "chg": 0.002052597819114821,
-   "rs": 0.004936314971139555,
-   "or_high": 77.53,
-   "or_low": 77.36,
-   "vwap": 77.86,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "WM",
-   "name": "Waste Management",
-   "group": "US",
-   "price": 243.34,
-   "chg": 0.0012755626877340998,
-   "rs": 0.004159279839758834,
-   "or_high": 242.81,
-   "or_low": 241.61,
-   "vwap": 242.94,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "MNDY",
-   "name": "monday.com",
-   "group": "IL",
-   "price": 66.72,
-   "chg": -0.0008235998802037514,
-   "rs": 0.0020601172718209826,
-   "or_high": 66.66,
-   "or_low": 66.53,
-   "vwap": 66.03,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "FE",
-   "name": "FirstEnergy",
-   "group": "US",
-   "price": 45.89,
-   "chg": -0.001088376142794889,
-   "rs": 0.001795341009229845,
-   "or_high": 45.73,
-   "or_low": 45.51,
-   "vwap": 45.65,
-   "breakout": true,
-   "signal": true
-  }
+ "candidates": [],
+ "actions": [
+  "מכירה EAT – סגירת סוף יום",
+  "מכירה RBRK – סגירת סוף יום"
  ],
- "actions": [],
  "diag": [
   {
    "date": "2026-12-29",
    "entries": 3,
-   "net_pct": -0.01134,
+   "net_pct": -0.01296,
    "target_hit": null,
-   "market_runs": 38,
+   "market_runs": 39,
    "first_run": "09:30",
-   "last_run": "15:34",
+   "last_run": "15:40",
    "runs": 37,
    "last": "15:34",
    "spy_chg": -0.0029,
@@ -1732,13 +1578,13 @@
   "max_price": 250
  },
  "last_run": {
-  "at": "2026-12-29T15:34-05:00",
+  "at": "2026-12-29T15:40-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-29 15:34 NY | equity $103,768.51 cash $101,987.75 | open positions 2 | market OPEN",
-   "Today after fees: $-22.68 (-1.13%) | fees $15.00",
-   "Too close to the close for new entries.",
-   "Funnel: liquid 168, with_data 122, breakout 17, above_vwap 17, stronger 17, not_chasing 16, signals 14"
+   "2026-12-29 15:40 NY | equity $103,765.26 cash $101,987.75 | open positions 2 | market OPEN",
+   "Today after fees: $-25.93 (-1.30%) | fees $15.00",
+   "CLOSE EAT | סגירת סוף יום",
+   "CLOSE RBRK | סגירת סוף יום"
   ]
  }
 }
