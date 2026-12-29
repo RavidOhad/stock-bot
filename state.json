@@ -1464,18 +1464,16 @@
   },
   {
    "d": "2026-12-29",
-   "eq": 103758.23
+   "eq": 103763.82
   }
  ],
  "last_run": {
-  "at": "2026-12-29T10:50-05:00",
+  "at": "2026-12-29T11:00-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-29 10:50 NY | equity $103,758.23 cash $102,880.79 | open positions 1 | market OPEN",
-   "CLOSED VG 84 @ 11.71 (in 11.84) P/L -15.92 | סטופ-לוס",
-   "Today after fees: $-27.96 (-1.40%) | fees $10.00",
-   "Funnel: liquid 168, with_data 121, breakout 12, above_vwap 12, stronger 11, not_chasing 11, signals 10",
-   "BUY RBRK x6 @~148.73 stop 145.51 target 155.17"
+   "2026-12-29 11:00 NY | equity $103,764.42 cash $101,987.75 | open positions 2 | market OPEN",
+   "Today after fees: $-26.77 (-1.34%) | fees $15.00",
+   "Funnel: liquid 168, with_data 121, breakout 12, above_vwap 12, stronger 11, not_chasing 10, signals 9"
   ]
  },
  "swing_trades": [
@@ -3089,16 +3087,17 @@
     "10:20",
     "10:30",
     "10:40",
-    "10:50"
+    "10:50",
+    "11:00"
    ],
-   "net": -27.96,
-   "net_pct": -0.01398,
-   "fees": 10.0,
+   "net": -26.77,
+   "net_pct": -0.01339,
+   "fees": 15.0,
    "diag": {
-    "runs": 8,
-    "last": "10:50",
-    "spy_chg": -0.0021,
-    "spy_vs_vwap": -0.0009,
+    "runs": 9,
+    "last": "11:00",
+    "spy_chg": -0.0031,
+    "spy_vs_vwap": -0.0016,
     "max_signals": 11,
     "funnel": {
      "liquid": 168,
@@ -3106,8 +3105,8 @@
      "breakout": 12,
      "above_vwap": 12,
      "stronger": 11,
-     "not_chasing": 11,
-     "signals": 10
+     "not_chasing": 10,
+     "signals": 9
     },
     "block": "",
     "first_signal": "10:10"
