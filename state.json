@@ -1371,6 +1371,22 @@
    "why": "פריצה מעל טווח הפתיחה $146.62, חזקה מה-S&P ב-3.6%",
    "exit_reason": "סגירת סוף יום",
    "pl_net": -4.04
+  },
+  {
+   "date": "2026-12-30",
+   "in": "10:10",
+   "symbol": "AVAV",
+   "name": "AeroVironment",
+   "qty": 7.0,
+   "entry": 132.59,
+   "exit": 128.38,
+   "pl": -34.47,
+   "pl_gross": -29.47,
+   "fees": 5.0,
+   "pl_pct": -0.0318,
+   "why": "פריצה מעל טווח הפתיחה $130.30, חזקה מה-S&P ב-1.9%",
+   "exit_reason": "סטופ-לוס",
+   "pl_net": -34.47
   }
  ],
  "history": [
@@ -1500,17 +1516,18 @@
   },
   {
    "d": "2026-12-30",
-   "eq": 103736.1
+   "eq": 103732.04
   }
  ],
  "last_run": {
-  "at": "2026-12-30T14:10-05:00",
+  "at": "2026-12-30T14:20-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-30 14:10 NY | equity $103,736.62 cash $102,175.66 | open positions 2 | market OPEN",
-   "Today after fees: $-36.73 (-1.84%) | fees $10.00",
-   "Market filter (soft): SPY -1.00% today – no new long entries.",
-   "Funnel: liquid 168, with_data 119, breakout 6, above_vwap 4, stronger 4, not_chasing 4, signals 3"
+   "2026-12-30 14:20 NY | equity $103,732.04 cash $103,074.32 | open positions 1 | market OPEN",
+   "CLOSED AVAV 7 @ 128.38 (in 132.59) P/L -34.47 | סטופ-לוס",
+   "Today after fees: $-41.31 (-2.07%) | fees $10.00",
+   "Market filter (soft): SPY -1.09% today – no new long entries.",
+   "Funnel: liquid 168, with_data 119, breakout 6, above_vwap 2, stronger 2, not_chasing 2, signals 2"
   ]
  },
  "swing_trades": [
@@ -1624,15 +1641,6 @@
    "stop": 159.97,
    "target": 172.28,
    "why": "פריצה מעל טווח הפתיחה $163.42, חזקה מה-S&P ב-9.8%"
-  },
-  "AVAV": {
-   "date": "2026-12-30",
-   "time": "10:10",
-   "entry": 130.68,
-   "qty": 7,
-   "stop": 128.46,
-   "target": 135.12,
-   "why": "פריצה מעל טווח הפתיחה $130.30, חזקה מה-S&P ב-1.9%"
   }
  },
  "days": {
@@ -3210,27 +3218,28 @@
     "13:40",
     "13:50",
     "14:00",
-    "14:10"
+    "14:10",
+    "14:20"
    ],
-   "net": -36.73,
-   "net_pct": -0.01837,
+   "net": -41.31,
+   "net_pct": -0.02065,
    "fees": 10.0,
    "diag": {
-    "runs": 28,
-    "last": "14:10",
-    "spy_chg": -0.01,
-    "spy_vs_vwap": -0.005,
+    "runs": 29,
+    "last": "14:20",
+    "spy_chg": -0.0109,
+    "spy_vs_vwap": -0.0056,
     "max_signals": 12,
     "funnel": {
      "liquid": 168,
      "with_data": 119,
      "breakout": 6,
-     "above_vwap": 4,
-     "stronger": 4,
-     "not_chasing": 4,
-     "signals": 3
+     "above_vwap": 2,
+     "stronger": 2,
+     "not_chasing": 2,
+     "signals": 2
     },
-    "block": "השוק חלש היום (S&P -1.0%) – לא נכנסים",
+    "block": "השוק חלש היום (S&P -1.1%) – לא נכנסים",
     "first_signal": "10:10"
    }
   }
