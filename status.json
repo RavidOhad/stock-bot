@@ -1,10 +1,10 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-29T15:50-05:00",
+ "generated_at": "2026-12-29T20:32-05:00",
  "mode": "paper",
  "paused": false,
- "market_open": true,
+ "market_open": false,
  "next_open": "2026-12-30T09:30:00-05:00",
  "account": {
   "equity": 103763.42,
@@ -1358,10 +1358,7 @@
   }
  ],
  "candidates": [],
- "actions": [
-  "הפסד EAT: $-8 (סגירת סוף יום)",
-  "הפסד RBRK: $-4 (סגירת סוף יום)"
- ],
+ "actions": [],
  "diag": [
   {
    "date": "2026-12-29",
@@ -1553,14 +1550,11 @@
   "max_price": 250
  },
  "last_run": {
-  "at": "2026-12-29T15:50-05:00",
+  "at": "2026-12-29T20:32-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-29 15:50 NY | equity $103,763.42 cash $103,763.42 | open positions 0 | market OPEN",
-   "CLOSED EAT 4 @ 220.42 (in 221.12) P/L -7.81 | סגירת סוף יום",
-   "CLOSED RBRK 6 @ 149.00 (in 148.84) P/L -4.04 | סגירת סוף יום",
-   "Today after fees: $-27.77 (-1.39%) | fees $15.00",
-   "End of day – already flat."
+   "2026-12-29 20:32 NY | equity $103,763.42 cash $103,763.42 | open positions 0 | market closed",
+   "Market closed – snapshot only."
   ]
  }
 }
