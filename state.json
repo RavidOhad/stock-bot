@@ -1572,12 +1572,12 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-31T14:10-05:00",
+  "at": "2026-12-31T14:20-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-31 14:10 NY | equity $103,709.94 cash $103,709.94 | open positions 0 | market OPEN",
+   "2026-12-31 14:20 NY | equity $103,709.94 cash $103,709.94 | open positions 0 | market OPEN",
    "Today after fees: $-30.41 (-1.52%) | fees $10.00",
-   "Market filter (soft): SPY -1.12% today – no new long entries.",
+   "Market filter (soft): SPY -1.15% today – no new long entries.",
    "Funnel: liquid 168, with_data 119, breakout 9, above_vwap 8, stronger 8, not_chasing 8, signals 8"
   ]
  },
@@ -3325,16 +3325,17 @@
     "13:40",
     "13:50",
     "14:00",
-    "14:10"
+    "14:10",
+    "14:20"
    ],
    "net": -30.41,
    "net_pct": -0.0152,
    "fees": 10.0,
    "diag": {
-    "runs": 28,
-    "last": "14:10",
-    "spy_chg": -0.0112,
-    "spy_vs_vwap": -0.0016,
+    "runs": 29,
+    "last": "14:20",
+    "spy_chg": -0.0115,
+    "spy_vs_vwap": -0.0018,
     "max_signals": 9,
     "funnel": {
      "liquid": 168,
