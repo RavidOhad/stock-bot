@@ -1403,6 +1403,22 @@
    "why": "פריצה מעל טווח הפתיחה $163.42, חזקה מה-S&P ב-9.8%",
    "exit_reason": "סגירת סוף יום",
    "pl_net": -8.48
+  },
+  {
+   "date": "2026-12-31",
+   "in": "10:10",
+   "symbol": "EGO",
+   "name": "Eldorado Gold",
+   "qty": 36.0,
+   "entry": 27.67,
+   "exit": 27.43,
+   "pl": -13.64,
+   "pl_gross": -8.64,
+   "fees": 5.0,
+   "pl_pct": -0.0087,
+   "why": "פריצה מעל טווח הפתיחה $27.62, חזקה מה-S&P ב-4.4%",
+   "exit_reason": "סטופ-לוס",
+   "pl_net": -13.64
   }
  ],
  "history": [
@@ -1536,17 +1552,18 @@
   },
   {
    "d": "2026-12-31",
-   "eq": 103718.37
+   "eq": 103713.02
   }
  ],
  "last_run": {
-  "at": "2026-12-31T10:50-05:00",
+  "at": "2026-12-31T11:00-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-31 10:50 NY | equity $103,718.01 cash $101,834.65 | open positions 2 | market OPEN",
-   "Today after fees: $-22.34 (-1.12%) | fees $10.00",
-   "Market filter (soft): SPY -0.90% today – no new long entries.",
-   "Funnel: liquid 168, with_data 119, breakout 8, above_vwap 5, stronger 3, not_chasing 3, signals 3"
+   "2026-12-31 11:00 NY | equity $103,713.02 cash $102,822.13 | open positions 1 | market OPEN",
+   "CLOSED EGO 36 @ 27.43 (in 27.67) P/L -13.64 | סטופ-לוס",
+   "Today after fees: $-27.33 (-1.37%) | fees $10.00",
+   "Market filter (soft): SPY -0.87% today – no new long entries.",
+   "Funnel: liquid 168, with_data 119, breakout 6, above_vwap 4, stronger 4, not_chasing 4, signals 4"
   ]
  },
  "swing_trades": [
@@ -1652,15 +1669,6 @@
  ],
  "archived_swing": true,
  "open": {
-  "EGO": {
-   "date": "2026-12-31",
-   "time": "10:10",
-   "entry": 27.67,
-   "qty": 36,
-   "stop": 27.45,
-   "target": 28.1,
-   "why": "פריצה מעל טווח הפתיחה $27.62, חזקה מה-S&P ב-4.4%"
-  },
   "ALB": {
    "date": "2026-12-31",
    "time": "10:10",
@@ -3292,25 +3300,26 @@
     "10:20",
     "10:30",
     "10:40",
-    "10:50"
+    "10:50",
+    "11:00"
    ],
-   "net": -22.34,
-   "net_pct": -0.01117,
+   "net": -27.33,
+   "net_pct": -0.01367,
    "fees": 10.0,
    "diag": {
-    "runs": 8,
-    "last": "10:50",
-    "spy_chg": -0.009,
-    "spy_vs_vwap": -0.0033,
+    "runs": 9,
+    "last": "11:00",
+    "spy_chg": -0.0087,
+    "spy_vs_vwap": -0.0027,
     "max_signals": 9,
     "funnel": {
      "liquid": 168,
      "with_data": 119,
-     "breakout": 8,
-     "above_vwap": 5,
-     "stronger": 3,
-     "not_chasing": 3,
-     "signals": 3
+     "breakout": 6,
+     "above_vwap": 4,
+     "stronger": 4,
+     "not_chasing": 4,
+     "signals": 4
     },
     "block": "השוק חלש היום (S&P -0.9%) – לא נכנסים",
     "first_signal": "10:10"
