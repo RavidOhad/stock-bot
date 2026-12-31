@@ -1,14 +1,14 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-31T10:10-05:00",
+ "generated_at": "2026-12-31T10:20-05:00",
  "mode": "paper",
  "paused": false,
  "market_open": true,
  "next_open": "2027-01-04T09:30:00-05:00",
  "account": {
-  "equity": 103730.35,
-  "cash": 103730.35,
+  "equity": 103732.91,
+  "cash": 101834.65,
   "last_equity": 103730.35
  },
  "start": {
@@ -18,12 +18,12 @@
  "virtual": {
   "capital": 2000,
   "since": "2026-12-09",
-  "equity": 1774.05
+  "equity": 1776.61
  },
  "eval_date": "2027-01-17",
  "perf": {
-  "total": -0.024675174113181764,
-  "day": 0.0
+  "total": -0.024651103707998834,
+  "day": 2.4679373008984484e-05
  },
  "stats": {
   "trades": 38,
@@ -34,15 +34,46 @@
   "avg_win": 17.7,
   "avg_loss": -12.25,
   "today_realized": 0,
-  "today_net": 0.0,
-  "today_net_pct": 0.0,
-  "today_fees": 0.0,
+  "today_net": -7.44,
+  "today_net_pct": -0.00372,
+  "today_fees": 10.0,
   "target_hit": null,
   "days_target_hit": 2,
   "today_trades": 0,
   "today_entries": 2
  },
- "positions": [],
+ "positions": [
+  {
+   "symbol": "ALB",
+   "name": "Albemarle",
+   "group": "US",
+   "qty": 11.0,
+   "avg": 81.78,
+   "price": 81.62,
+   "value": 897.82,
+   "pl": -1.76,
+   "pl_pct": -0.00196,
+   "stop": 80.86,
+   "target": 82.54,
+   "since": "10:10",
+   "why": "פריצה מעל טווח הפתיחה $81.13, חזקה מה-S&P ב-2.7%"
+  },
+  {
+   "symbol": "EGO",
+   "name": "Eldorado Gold",
+   "group": "US",
+   "qty": 36.0,
+   "avg": 27.67,
+   "price": 27.79,
+   "value": 1000.44,
+   "pl": 4.32,
+   "pl_pct": 0.00434,
+   "stop": 27.45,
+   "target": 28.1,
+   "since": "10:10",
+   "why": "פריצה מעל טווח הפתיחה $27.62, חזקה מה-S&P ב-4.4%"
+  }
+ ],
  "history": [
   {
    "d": "2026-11-18",
@@ -174,7 +205,7 @@
   },
   {
    "d": "2026-12-31",
-   "eq": 103730.35
+   "eq": 103732.91
   }
  ],
  "trades": [
@@ -1373,54 +1404,15 @@
  ],
  "candidates": [
   {
-   "symbol": "EGO",
-   "name": "Eldorado Gold",
+   "symbol": "NTNX",
+   "name": "Nutanix",
    "group": "US",
-   "price": 27.67,
-   "chg": 0.03983464862833519,
-   "rs": 0.04359023403363693,
-   "or_high": 27.62,
-   "or_low": 27.29,
-   "vwap": 27.49,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "ALB",
-   "name": "Albemarle",
-   "group": "US",
-   "price": 81.42,
-   "chg": 0.02337858220211153,
-   "rs": 0.027134167607413273,
-   "or_high": 81.13,
-   "or_low": 80.59,
-   "vwap": 80.94,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "MNDY",
-   "name": "monday.com",
-   "group": "IL",
-   "price": 66.55,
-   "chg": 0.005894800483675855,
-   "rs": 0.009650385888977597,
-   "or_high": 66.3,
-   "or_low": 65.82,
-   "vwap": 66.18,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "RSI",
-   "name": "Rush Street Interactive",
-   "group": "US",
-   "price": 12.75,
-   "chg": 0.002358490566037652,
-   "rs": 0.006114075971339394,
-   "or_high": 12.73,
-   "or_low": 12.68,
-   "vwap": 12.72,
+   "price": 52.62,
+   "chg": 0.00400725121648704,
+   "rs": 0.009037542617018945,
+   "or_high": 52.61,
+   "or_low": 52.16,
+   "vwap": 52.5,
    "breakout": true,
    "signal": true
   },
@@ -1428,25 +1420,12 @@
    "symbol": "BYD",
    "name": "Boyd Gaming",
    "group": "US",
-   "price": 76.67,
-   "chg": 0.001567602873938645,
-   "rs": 0.005323188279240387,
+   "price": 76.64,
+   "chg": 0.0011757021554539282,
+   "rs": 0.006205993555985834,
    "or_high": 76.21,
    "or_low": 76.21,
-   "vwap": 76.6,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "ZM",
-   "name": "Zoom Communications",
-   "group": "US",
-   "price": 88.2,
-   "chg": 0.0003402517863217991,
-   "rs": 0.004095837191623541,
-   "or_high": 87.9,
-   "or_low": 87.56,
-   "vwap": 87.95,
+   "vwap": 76.61,
    "breakout": true,
    "signal": true
   },
@@ -1456,7 +1435,7 @@
    "group": "US",
    "price": 57.07,
    "chg": -0.0002627660506262508,
-   "rs": 0.0034928193546754915,
+   "rs": 0.004767525349905655,
    "or_high": 56.78,
    "or_low": 56.78,
    "vwap": 56.94,
@@ -1464,99 +1443,148 @@
    "signal": true
   },
   {
-   "symbol": "PERI",
-   "name": "Perion Network",
+   "symbol": "IONS",
+   "name": "Ionis Pharmaceuticals",
+   "group": "US",
+   "price": 26.25,
+   "chg": -0.0007611798287344707,
+   "rs": 0.004269111571797435,
+   "or_high": 26.25,
+   "or_low": 26.1,
+   "vwap": 26.22,
+   "breakout": true,
+   "signal": true
+  },
+  {
+   "symbol": "ROST",
+   "name": "Ross Stores",
+   "group": "US",
+   "price": 195.83,
+   "chg": -0.0020892784345698523,
+   "rs": 0.002941012965962053,
+   "or_high": 195.53,
+   "or_low": 194.47,
+   "vwap": 195.46,
+   "breakout": true,
+   "signal": true
+  },
+  {
+   "symbol": "URGN",
+   "name": "UroGen Pharma",
    "group": "IL",
-   "price": 11.1,
-   "chg": -0.00045045045045033483,
-   "rs": 0.0033051349548514075,
-   "or_high": 11.09,
-   "or_low": 11.06,
-   "vwap": 11.08,
+   "price": 27.94,
+   "chg": -0.003210845522654271,
+   "rs": 0.0018194458778776346,
+   "or_high": 27.79,
+   "or_low": 27.73,
+   "vwap": 27.79,
    "breakout": true,
    "signal": true
   },
   {
-   "symbol": "NBIX",
-   "name": "Neurocrine Biosciences",
+   "symbol": "FSLR",
+   "name": "First Solar",
    "group": "US",
-   "price": 160.08,
-   "chg": -0.003051628573207843,
-   "rs": 0.0007039568320938994,
-   "or_high": 160.01,
-   "or_low": 159.81,
-   "vwap": 159.97,
+   "price": 146.12,
+   "chg": -0.0033422003956075086,
+   "rs": 0.001688091004924397,
+   "or_high": 146.08,
+   "or_low": 145.15,
+   "vwap": 145.7,
    "breakout": true,
    "signal": true
   },
   {
-   "symbol": "AU",
-   "name": "AngloGold Ashanti",
+   "symbol": "LKQ",
+   "name": "LKQ",
    "group": "US",
-   "price": 74.58,
-   "chg": 0.02424117566268369,
-   "rs": 0.027996761067985432,
-   "or_high": 74.93,
-   "or_low": 74.27,
-   "vwap": 74.62,
-   "breakout": false,
+   "price": 18.64,
+   "chg": -0.0037413148049171285,
+   "rs": 0.001288976595614777,
+   "or_high": 18.55,
+   "or_low": 18.44,
+   "vwap": 18.56,
+   "breakout": true,
+   "signal": true
+  },
+  {
+   "symbol": "EGO",
+   "name": "Eldorado Gold",
+   "group": "US",
+   "price": 27.75,
+   "chg": 0.04284103720405863,
+   "rs": 0.047871328604590535,
+   "or_high": 27.62,
+   "or_low": 27.29,
+   "vwap": 27.51,
+   "breakout": true,
+   "signal": false
+  },
+  {
+   "symbol": "ALB",
+   "name": "Albemarle",
+   "group": "US",
+   "price": 81.78,
+   "chg": 0.02790346907993957,
+   "rs": 0.032933760480471475,
+   "or_high": 81.13,
+   "or_low": 80.59,
+   "vwap": 81.04,
+   "breakout": true,
    "signal": false
   },
   {
    "symbol": "RBRK",
    "name": "Rubrik",
    "group": "US",
-   "price": 168.15,
-   "chg": 0.021505376344086002,
-   "rs": 0.025260961749387745,
+   "price": 168.33,
+   "chg": 0.02259887005649719,
+   "rs": 0.027629161457029094,
    "or_high": 170.12,
    "or_low": 164.32,
-   "vwap": 167.81,
+   "vwap": 167.87,
    "breakout": false,
    "signal": false
   },
   {
-   "symbol": "DDOG",
-   "name": "Datadog",
+   "symbol": "AU",
+   "name": "AngloGold Ashanti",
    "group": "US",
-   "price": 206.59,
-   "chg": 0.019869674680357496,
-   "rs": 0.02362526008565924,
-   "or_high": 210.96,
-   "or_low": 203.56,
-   "vwap": 208.44,
+   "price": 74.43,
+   "chg": 0.02224969097651419,
+   "rs": 0.027279982377046097,
+   "or_high": 74.93,
+   "or_low": 74.27,
+   "vwap": 74.61,
    "breakout": false,
    "signal": false
   }
  ],
- "actions": [
-  "קנייה EGO 36 מניות ~$27.67 | סטופ $27.45 | יעד $28.10",
-  "קנייה ALB 11 מניות ~$81.42 | סטופ $80.86 | יעד $82.54"
- ],
+ "actions": [],
  "diag": [
   {
    "date": "2026-12-31",
    "entries": 2,
-   "net_pct": 0.0,
+   "net_pct": -0.00372,
    "target_hit": null,
-   "market_runs": 5,
+   "market_runs": 6,
    "first_run": "09:30",
-   "last_run": "10:10",
-   "runs": 4,
-   "last": "10:10",
-   "spy_chg": -0.0038,
-   "spy_vs_vwap": 0.0006,
+   "last_run": "10:20",
+   "runs": 5,
+   "last": "10:20",
+   "spy_chg": -0.005,
+   "spy_vs_vwap": -0.0007,
    "max_signals": 9,
    "funnel": {
     "liquid": 168,
     "with_data": 119,
-    "breakout": 19,
-    "above_vwap": 19,
-    "stronger": 9,
-    "not_chasing": 9,
-    "signals": 9
+    "breakout": 16,
+    "above_vwap": 16,
+    "stronger": 10,
+    "not_chasing": 10,
+    "signals": 8
    },
-   "block": "",
+   "block": "השוק חלש היום (S&P -0.5%) – לא נכנסים",
    "first_signal": "10:10"
   },
   {
@@ -1724,14 +1752,13 @@
   "max_price": 250
  },
  "last_run": {
-  "at": "2026-12-31T10:10-05:00",
+  "at": "2026-12-31T10:20-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-31 10:10 NY | equity $103,730.35 cash $103,730.35 | open positions 0 | market OPEN",
-   "Today after fees: $+0.00 (+0.00%) | fees $0.00",
-   "Funnel: liquid 168, with_data 119, breakout 19, above_vwap 19, stronger 9, not_chasing 9, signals 9",
-   "BUY EGO x36 @~27.67 stop 27.45 target 28.10",
-   "BUY ALB x11 @~81.42 stop 80.86 target 82.54"
+   "2026-12-31 10:20 NY | equity $103,732.91 cash $101,834.65 | open positions 2 | market OPEN",
+   "Today after fees: $-7.44 (-0.37%) | fees $10.00",
+   "Market filter (soft): SPY -0.50% today – no new long entries.",
+   "Funnel: liquid 168, with_data 119, breakout 16, above_vwap 16, stronger 10, not_chasing 10, signals 8"
   ]
  }
 }
