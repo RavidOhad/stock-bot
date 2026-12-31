@@ -1536,13 +1536,11 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-30T15:50-05:00",
+  "at": "2026-12-30T19:55-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-30 15:50 NY | equity $103,730.40 cash $103,730.40 | open positions 0 | market OPEN",
-   "CLOSED RBRK 4 @ 164.02 (in 164.89) P/L -8.48 | סגירת סוף יום",
-   "Today after fees: $-42.95 (-2.15%) | fees $10.00",
-   "End of day – already flat."
+   "2026-12-30 19:55 NY | equity $103,730.40 cash $103,730.40 | open positions 0 | market closed",
+   "Market closed – snapshot only."
   ]
  },
  "swing_trades": [
