@@ -1,7 +1,7 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-31T15:30-05:00",
+ "generated_at": "2026-12-31T15:40-05:00",
  "mode": "paper",
  "paused": false,
  "market_open": true,
@@ -1377,164 +1377,7 @@
    "exit_reason": "מעבר למסחר יומי"
   }
  ],
- "candidates": [
-  {
-   "symbol": "MNDY",
-   "name": "monday.com",
-   "group": "IL",
-   "price": 67.37,
-   "chg": 0.018288996372430644,
-   "rs": 0.02670479724416508,
-   "or_high": 66.3,
-   "or_low": 65.82,
-   "vwap": 66.29,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "NTNX",
-   "name": "Nutanix",
-   "group": "US",
-   "price": 52.95,
-   "chg": 0.010495181757465888,
-   "rs": 0.018910982629200324,
-   "or_high": 52.61,
-   "or_low": 52.16,
-   "vwap": 52.54,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "FSLR",
-   "name": "First Solar",
-   "group": "US",
-   "price": 147.83,
-   "chg": 0.008321396903349099,
-   "rs": 0.016737197775083534,
-   "or_high": 146.08,
-   "or_low": 145.15,
-   "vwap": 146.04,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "CPNG",
-   "name": "Coupang",
-   "group": "US",
-   "price": 18.27,
-   "chg": 0.007997793712079426,
-   "rs": 0.016413594583813862,
-   "or_high": 18.1,
-   "or_low": 17.89,
-   "vwap": 18.02,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "LQDA",
-   "name": "Liquidia",
-   "group": "US",
-   "price": 61.59,
-   "chg": 0.004894762604013669,
-   "rs": 0.013310563475748105,
-   "or_high": 60.93,
-   "or_low": 60.64,
-   "vwap": 60.86,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "DASH",
-   "name": "DoorDash",
-   "group": "US",
-   "price": 172.87,
-   "chg": 0.002522689709165693,
-   "rs": 0.010938490580900129,
-   "or_high": 171.46,
-   "or_low": 170.2,
-   "vwap": 170.85,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "ZETA",
-   "name": "Zeta Global",
-   "group": "US",
-   "price": 36.49,
-   "chg": 0.0019220208676551387,
-   "rs": 0.010337821739389574,
-   "or_high": 36.29,
-   "or_low": 35.73,
-   "vwap": 36.21,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "GH",
-   "name": "Guardant Health",
-   "group": "US",
-   "price": 174.01,
-   "chg": 0.0018135237053455988,
-   "rs": 0.010229324577080035,
-   "or_high": 172.59,
-   "or_low": 171.19,
-   "vwap": 172.18,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "RSI",
-   "name": "Rush Street Interactive",
-   "group": "US",
-   "price": 12.74,
-   "chg": 0.0015723270440251014,
-   "rs": 0.009988127915759537,
-   "or_high": 12.73,
-   "or_low": 12.68,
-   "vwap": 12.68,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "TRMB",
-   "name": "Trimble",
-   "group": "US",
-   "price": 57.16,
-   "chg": 0.0012262415695891704,
-   "rs": 0.009642042441323606,
-   "or_high": 56.78,
-   "or_low": 56.78,
-   "vwap": 56.79,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "NFLX",
-   "name": "Netflix",
-   "group": "US",
-   "price": 62.29,
-   "chg": 0.0011250401800064758,
-   "rs": 0.009540841051740911,
-   "or_high": 62.19,
-   "or_low": 61.61,
-   "vwap": 61.85,
-   "breakout": true,
-   "signal": true
-  },
-  {
-   "symbol": "UBER",
-   "name": "Uber Technologies",
-   "group": "US",
-   "price": 58.27,
-   "chg": 0.00017164435290095703,
-   "rs": 0.008587445224635393,
-   "or_high": 58.16,
-   "or_low": 57.8,
-   "vwap": 57.79,
-   "breakout": true,
-   "signal": true
-  }
- ],
+ "candidates": [],
  "actions": [],
  "diag": [
   {
@@ -1542,9 +1385,9 @@
    "entries": 2,
    "net_pct": -0.0152,
    "target_hit": null,
-   "market_runs": 38,
+   "market_runs": 39,
    "first_run": "09:30",
-   "last_run": "15:30",
+   "last_run": "15:40",
    "runs": 37,
    "last": "15:30",
    "spy_chg": -0.0084,
@@ -1727,13 +1570,12 @@
   "max_price": 250
  },
  "last_run": {
-  "at": "2026-12-31T15:30-05:00",
+  "at": "2026-12-31T15:40-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-31 15:30 NY | equity $103,709.94 cash $103,709.94 | open positions 0 | market OPEN",
+   "2026-12-31 15:40 NY | equity $103,709.94 cash $103,709.94 | open positions 0 | market OPEN",
    "Today after fees: $-30.41 (-1.52%) | fees $10.00",
-   "Too close to the close for new entries.",
-   "Funnel: liquid 168, with_data 119, breakout 24, above_vwap 23, stronger 22, not_chasing 21, signals 20"
+   "End of day – already flat."
   ]
  }
 }
