@@ -1,10 +1,10 @@
 {
  "version": 2,
  "strategy": "daytrade",
- "generated_at": "2026-12-31T15:50-05:00",
+ "generated_at": "2026-12-31T20:29-05:00",
  "mode": "paper",
  "paused": false,
- "market_open": true,
+ "market_open": false,
  "next_open": "2027-01-04T09:30:00-05:00",
  "account": {
   "equity": 103709.94,
@@ -1570,12 +1570,11 @@
   "max_price": 250
  },
  "last_run": {
-  "at": "2026-12-31T15:50-05:00",
+  "at": "2026-12-31T20:29-05:00",
   "log": [
    "=== day-trading run on PAPER ===",
-   "2026-12-31 15:50 NY | equity $103,709.94 cash $103,709.94 | open positions 0 | market OPEN",
-   "Today after fees: $-30.41 (-1.52%) | fees $10.00",
-   "End of day – already flat."
+   "2026-12-31 20:29 NY | equity $103,709.94 cash $103,709.94 | open positions 0 | market closed",
+   "Market closed – snapshot only."
   ]
  }
 }
